@@ -1,0 +1,41 @@
+{
+ "date": "2026-11-29",
+ "groups": [
+  {
+   "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+   "summary": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
+   "summary": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AI音声による虚偽通報が深刻化",
+   "summary": "人間の声色と変わらないAI音声が登場したことで、警察への虚偽通報が相次いでいることがアメリカで問題視されていると、海外メディアのNPRが報じています。続きを読む...",
+   "link": "https://gigazine.net/news/20261128-fake-911-call-ai/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "一億総“標的”時代　Googleアカウントを「高度な保護」で死守する",
+   "summary": "膨大な規模の個人情報の漏えいが相次いでおり、多くの国民がフィッシング詐欺などの攻撃に晒される危険性が出てきています。攻撃者はAIを駆使しているとされ、その手法や表現も進化していて、例えば「不審なメールには気をつける」といった“人間の注意力”",
+   "link": "https://www.watch.impress.co.jp/docs/topic/2158618.html",
+   "source": "Impress Watch",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
