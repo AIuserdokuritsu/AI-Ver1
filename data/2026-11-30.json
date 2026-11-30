@@ -1,0 +1,212 @@
+{
+ "date": "2026-11-30",
+ "groups": [
+  {
+   "title": "キオクシアはなぜ、NVIDIAと手を組んだ？　そこまでして解決したい「AIシステムの課題」とは",
+   "summary": "キオクシアは11月26日、NVIDIAと手を組んで「AIシステムが抱える課題」の解決に取り組むと発表した。キオクシアの高性能SSDをどう生かそうとしているのか。",
+   "link": "https://www.itmedia.co.jp/business/articles/2611/30/news053.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表　システムへの組み込み用途を想定",
+   "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました。",
+   "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「Fit to Standardの限界」とは何か？　AI時代におけるERPの役割を矢野経済研究所に聞く",
+   "summary": "システムの標準機能に業務を合わせる「Fit to Standard」は日本企業にどの程度根付いているのか。AI時代におけるERPの役割とともに、矢野経済研究所のアナリストに聞いた。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AI時代の「緊急パッチ」、どう対応？　企業が事前に決めておくべき3つのこと",
+   "summary": "AI時代に相次ぐ「緊急パッチ」にどのように対応すれば良いのか。直近の事例を踏まえ、企業が決めておくべきことを解説する。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003499/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "プログラミングの楽しみは失われた？　Claude Codeで変わるエンジニアの役割と生き残り方",
+   "summary": "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェ",
+   "link": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+   "summary": "眼科領域の医薬品で知られる参天製薬は、マイクロソフトのMicrosoft Copilotを導入して現場主導の活用を進めている。約1年で約4000個のAIエージェントを生み出し、導入後の約1年でプラスのROIを達成。MRの面談練習を担う医師役",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+   "summary": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
+   "summary": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Hugging Faceで配布されている「無検閲モデル」にマルウェアが仕込まれていたという報告、パスワードやキー入力を外部に送信しマイニングも実行",
+   "summary": "Hugging Faceで配布されているAIモデルの中には「無検閲」をアピールするものも多く含まれています。セキュリティ研究者のDüzgün氏が300万件以上のリポジトリをスキャンした結果、5種類の無検閲モデルにマルウェアが仕込まれているこ",
+   "link": "https://gigazine.net/news/20261130-hugging-face-gguf-malware/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "写真も名画もAIアートも紙のような質感で飾れるコードレス電子ペーパー額縁「SwitchBot AIアートキャンバス2」で生活を彩ってみた",
+   "summary": "お気に入りの写真や絵画を部屋に飾りたいと思っても、写真を印刷したり額縁の中身を入れ替えたりするのは意外と手間がかかるもの。スマートホーム製品を展開するSwitchBotから登場した「SwitchBot AIアートキャンバス2」はフルカラーE",
+   "link": "https://gigazine.net/news/20261130-switchbot-ai-art-canvas-2/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "日本語の「うん」「ええ」などの相づちも正しく文字起こしできるAIをDeNAが無償公開、既存の文字起こしAIに追加学習を施したモデル",
+   "summary": "日本のテクノロジー企業であるDeNAが3種類の文字起こしAIモデルをオープンウェイトモデルとして公開しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261130-dena-ai-asr/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Claudeが特定のタスクを拒否・妨害しているとの指摘、Anthropicは「過剰な慎重さ」が原因で妨害しているわけではないと説明",
+   "summary": "AnthropicのAIチャットボットであるClaudeが、特定のタスクの実行を拒否したり、要求を間違えて実行したりするという苦情が一部のユーザーから上がっています。続きを読む...",
+   "link": "https://gigazine.net/news/20261130-claude-users-claim-ai-sabotaging-work/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIがインターネットの安全性を支える暗号技術を突破したとのうわさが研究者の間で広がる、著名な暗号学者らが検証組織を結成",
+   "summary": "AIによる数学上の難問の解決が相次ぐ中、コンピューター科学者のスコット・アーロンソン氏が「OpenAIやAnthropicなどのAI開発企業が暗号解析に関する重大な研究成果を未公表のまま抱えている可能性がある」と述べました。これを受けて、科",
+   "link": "https://gigazine.net/news/20261130-do-ai-crack-internet-encryption/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "スマホで撮影した写真のアングルを後から変更するAI機能「Recompose」をSamsungがテスト中",
+   "summary": "Samsungは2026年11月18日に、Galaxy向けUIであるOne UIのメジャーアップデート「One UI 9.5」のベータ版を一部の国のGalaxy S26シリーズを対象に公開しました。One UI 9.5のコードから、撮影した",
+   "link": "https://gigazine.net/news/20261130-samsung-recompose/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AI利用を禁止しているオープンソースプロジェクトがわかる「Open Source Says No」",
+   "summary": "AIがソフトウェア開発の助けになる事例がある一方で、低品質なコードが出力されるケースもあり、多くのユーザーが関与するオープンソースプロジェクトでは対応に苦労しているケースがあります。中にはAI利用を禁止しているプロジェクトもあり、「Open",
+   "link": "https://gigazine.net/news/20261130-open-source-says-no/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある",
+   "summary": "OpenAIの最新モデルであるAstra 6.2とSol 6.2の性能が以前のバージョンと比較して低下していることが、AIコーディングエージェント関連のオープンソースツールの開発元であるBottomlessによる分析で明らかになりました。性",
+   "link": "https://gigazine.net/news/20261130-openai-cost-control-mode/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIにズルができる抜け道を用意しただけで難しい仕事を早々に諦めるようになることが判明",
+   "summary": "2026年11月にAnthropicが発表した最新AIモデル「Claude Fable 5.2」において、一部のタスクで非常に速く処理を諦めてしまう問題が発生しました。最先端モデルの挙動を調査するGoodhart Labsが調査した結果、タ",
+   "link": "https://gigazine.net/news/20261129-ai-shortcut/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ローカルでAIを実行するためのllama.cppをAMD製GPU向けに最適化した「llama-cpp-rdna-boosts」",
+   "summary": "AI推論エンジン「llama.cpp」をAMD製GPU向けに最適化した「llama-cpp-rdna-boosts」が話題となっています。続きを読む...",
+   "link": "https://gigazine.net/news/20261129-llama-cpp-rdna-boosts/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントの横暴が原因？ レストラン予約がオンラインから電話へと回帰する兆候【やじうまWatch】",
+   "summary": "AIエージェントが引き起こす数々のトラブルが原因で、レストランの予約がオンラインから電話に回帰する兆候があることを、海外メディアが報じている。",
+   "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2160355.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "破産した米AIチャットサービス、未成年者を含むユーザーの会話ログを競売にかける計画が波紋【やじうまWatch】",
+   "summary": "破産したAIチャットサービスがユーザーのプライベートな会話ログを競売を通じて売却しようとしていることが分かり、波紋を呼んでいる。",
+   "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2160353.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "サイバーセキュリティ総研、UTMの監視に特化したAI-SOCサービス「FastTriage for UTM」を提供開始",
+   "summary": "株式会社サイバーセキュリティ総研は、AI-SOCサービス「FastTriage for UTM」の提供開始を発表した。料金はUTM機器1台あたり月額3000円から。",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2159695.html",
+   "source": "INTERNET Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「AIで買い物」専用のAIプリペイドカード　ワンバンクがAIエージェント用に開発",
+   "summary": "AI家計管理アプリ「ワンバンク」を展開するスマートバンクは27日、AIエージェント専用プリペイドカード「AIカード」(β版)を準備していると発表した。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2160252.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "一億総“標的”時代　Googleアカウントを「高度な保護」で死守する",
+   "summary": "膨大な規模の個人情報の漏えいが相次いでおり、多くの国民がフィッシング詐欺などの攻撃に晒される危険性が出てきています。攻撃者はAIを駆使しているとされ、その手法や表現も進化していて、例えば「不審なメールには気をつける」といった“人間の注意力”",
+   "link": "https://www.watch.impress.co.jp/docs/topic/2158618.html",
+   "source": "Impress Watch",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
