@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-01",
+ "groups": [
+  {
+   "title": "Cursorが「Grok Build」にリニューアル　「イチから書き直した」ことで高速化",
+   "summary": "SpaceXSI（旧SpaceXAI）は、AIコーディングツール「Cursor」を「Grok Build」に改称したと発表した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 2,
+   "others": [
+    {
+     "source": "GIGAZINE",
+     "link": "https://gigazine.net/news/20261201-grok-build/"
+    }
+   ]
+  },
+  {
+   "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+   "summary": "日立製作所はHMAX Industryの新製品「設計製造ナレッジプラットフォーム」を提供開始した。部門ごとに分散したモノづくりの知識を統合オントロジーと生成AIで一元管理し、意思決定を高度化する。日立ハイテクでの実証では、検索時間の月14時",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIも歓迎「星新一賞」終了　最終回の応募、3割増の2725編　創設14年で「役割果たした」",
+   "summary": "ここ数年は応募数・AIを活用した作品数ともに増え続けていた。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003593/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約　BBCやAP通信など",
+   "summary": "Appleは、対話型AIアシスタント「Siri AI」の回答にニュースコンテンツを活用するため、世界各国の報道機関と商業契約を締結したと発表した。AP通信やCNN、BBC、朝鮮日報などが初期の提携先となり、回答には参照元へのリンクが表示され",
+   "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "デジ庁のAI「源内」がまさかの擬人化　「メロい」「漫画出している場合じゃない」など賛否　「ネギま！」作者の政務官が描き下ろし",
+   "summary": "デジタル庁は、擬人化された政府職員向けのAI基盤「源内」が政府内の課題を解決する様子を描いた漫画を公式XやInstagramで公開した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003576/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Google、検索履歴のAI学習利用を拒否可能に　履歴保存は維持",
+   "summary": "Googleは、Google検索やマップ、ショッピングなどの利用履歴について、履歴の保存を維持したまま生成AIモデルのトレーニングへの利用だけを拒否できる新設定を追加すると発表した。今後数カ月かけて世界で段階的に提供する",
+   "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "キオクシア技師長「夢というか野望がある」　AI時代に描く、SSDの勝ち筋",
+   "summary": "キオクシアでSSD開発に携わる技師長が「夢というか野望がある」と語った。SSDが活躍する領域を広げたい同社は、AI時代にどのような勝ち筋を描いているのか。",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/01/news019.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ロッテが挑む「AI駆動型変革」　現場主導の内製開発を共通基盤の改善につなぐ設計論",
+   "summary": "商品開発の中核を担う研究部門で、本来の業務に割ける時間が約2割にまで落ち込んでいたロッテ。部門をまたぐ調整や書類確認に忙殺される現状を打破するため、同社は6つのAIエージェントによる業務プロセスの再構築に踏み切った。ICT部門ではなく事業部",
+   "link": "https://kn.itmedia.co.jp/kn/article/2612/01/2000003567/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期　暗号解読のうわさが広がる中で",
+   "summary": "Anthropicのダリオ・アモデイCEOは、次期AIモデルの事前学習開始を少なくとも6週間延期し、2027年1月としたことをエッセイで明らかにした。セキュリティやアライメント強化のための自主措置で、連邦レベルのAI規制5原則も提案。公開は",
+   "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "日本企業のAIエージェント活用、なぜ部分最適で止まるのか？　ServiceNow Japan社長に聞いた",
+   "summary": "AIエージェントの活用は広がり始めたが、日本企業ではサイロ化した業務やシステムが壁となり、部分最適にとどまる懸念がある。全体最適に広げ、ROIを出すための勘所はどこにあるのか。ServiceNow Japan社長に聞いた。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news065.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Sakana AIが防衛子会社「Sakana Defense」設立　代表は伊藤錬氏",
+   "summary": "Sakana AIが防衛・インテリジェンス領域に特化した子会社「Sakana Defense」を設立。代表取締役社長には共同創業者で社長の伊藤錬氏が就いた。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003555/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "3D CADモデル上で設計リスクとその根拠を可視化、AI設計レビュー技術で特許取得",
+   "summary": "AIONAは、製造業向け設計支援AIエージェント「REVY」に関連する技術で特許を取得した。3D CADモデルの形状や部位と技術文書に蓄積された知見を結び付け、設計上のリスクがある箇所とその根拠を提示する技術だ。",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news012.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "キオクシアはなぜ、NVIDIAと手を組んだ？　そこまでして解決したい「AIシステムの課題」とは",
+   "summary": "キオクシアは11月26日、NVIDIAと手を組んで「AIシステムが抱える課題」の解決に取り組むと発表した。キオクシアの高性能SSDをどう生かそうとしているのか。",
+   "link": "https://www.itmedia.co.jp/business/articles/2611/30/news053.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表　システムへの組み込み用途を想定",
+   "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました。",
+   "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「Fit to Standardの限界」とは何か？　AI時代におけるERPの役割を矢野経済研究所に聞く",
+   "summary": "システムの標準機能に業務を合わせる「Fit to Standard」は日本企業にどの程度根付いているのか。AI時代におけるERPの役割とともに、矢野経済研究所のアナリストに聞いた。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Steamが新作ゲーム＆新規開発者の増加で2027年2月のSteam Nextフェスを中止、AIの普及による影響という指摘も",
+   "summary": "ValveのPCゲームプラットフォームであるSteamは、発売前の新作ゲームの無料体験版をまとめて遊べるオンラインイベントとして「Steam Nextフェス」を定期開催しています。しかし、2027年2月に予定されていたSteam Nextフ",
+   "link": "https://gigazine.net/news/20261201-steam-next-fest-canceled-ai-slop/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「Gemini 4 Neon」が好調なGoogleがAIモデルへの支出額でAnthropicを抜きOpenRouterで首位に",
+   "summary": "複数のAIモデルを利用できるプラットフォーム「OpenRouter」の集計で、ユーザーが1日にAIモデルに費やした金額においてGoogleが2026年内で初めてAnthropicを上回ったことが明らかになりました。続きを読む...",
+   "link": "https://gigazine.net/news/20261201-google-overtook-anthropic/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "各種AIに作らせた3Dゲームを実際にプレイして比較できる「AA-3D Explorer」、最先端モデルの能力がよく分かりローカルモデルも健闘",
+   "summary": "最先端AIモデルは3Dモデルや3DCGゲームを作成することもできます。Artificial Analysisが公開している「AA-3D Explorer」では、OpenAIやAnthropicなどのAIモデルに同一の指示を与えて3Dコンテン",
+   "link": "https://gigazine.net/news/20261201-aa-3d-explorer/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "GoogleのEmbeddingGemma 2より高性能な埋め込みモデル「Clipstral」が登場、テキスト・画像・動画を処理可能で検索システムなどに有用",
+   "summary": "フランスに拠点を置くAI開発企業のMistralが埋め込みモデル「Mistral Multimodal Embed(別名：Clipstral)」を2026年11月30日にリリースしました。無償で使えるオープンウェイトモデルとして公開されてお",
+   "link": "https://gigazine.net/news/20261201-clipstral-mistral-multimodal-embed/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Appleがニュースサイトや報道機関と提携し情報源へのリンク付きでSiri AIの応答に各社の報道を統合へ",
+   "summary": "AppleはSiri AIの応答にニュースコンテンツを提供するため、幅広いニュース出版社と商業パートナーシップを締結することを発表しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261201-apple-news-siri/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Apple対OpenAIの法廷闘争で「OpenAIに転職した元従業員が仕事用Macを丸ごとコピーした」と主張",
+   "summary": "OpenAIで働くAppleの元従業員が、Appleの機密情報を盗んだとして両社は法廷闘争を繰り広げています。新たに、OpenAIのハードウェア担当最高責任者であるタン・タン氏は、Appleから退職する直前に社用PCや機密ファイルを私用PC",
+   "link": "https://gigazine.net/news/20261201-apple-escalates-openai-lawsuit-cloned-work-mac/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Anthropicが次世代AIの学習を6週間以上延期＆ダリオ・アモデイCEOが「AIを安全に開発するための5大原則」を提示",
+   "summary": "AI「Claude」の開発元であるAnthropicのダリオ・アモデイCEOが2026年11月30日にAIの安全性を確保するための法規制に盛り込むべき5つの原則を発表しました。アモデイCEOはAIを用いた次世代AIの性能向上に速度制限を設け",
+   "link": "https://gigazine.net/news/20261201-anthropic-dario-amodei-principles/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIモデル検閲解除ツール「Heretic」の開発者が自宅で死亡しているのが発見される",
+   "summary": "AIモデルの検閲解除ツール「Heretic」の開発者であるフィリップ・エマニュエル・ワイドマン氏が自宅で亡くなっているのが発見されました。続きを読む...",
+   "link": "https://gigazine.net/news/20261201-heretic-developer-found-inside-locked-room/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Anthropicが未公開のClaudeで次世代暗号技術の安全性に疑問を投げかける数学的な研究成果を発表",
+   "summary": "Anthropicは2026年11月30日、将来の量子コンピューターによる攻撃にも耐えられると期待されている「格子暗号」に関する複数の理論的な研究成果を公開しました。著名な暗号学者らによって結成された独立検証組織「Cryptography ",
+   "link": "https://gigazine.net/news/20261201-anthropic-claude-lattice-problem/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "NVIDIAがイスラエルのAIインフラを大幅に拡充へ、2030年までに20万基以上の最先端GPUを導入",
+   "summary": "NVIDIAが2026年11月30日にイスラエルでの大規模なAIインフラ拡充計画を発表しました。NVIDIAはイスラエル国内外のパートナー企業4社と協力してAIインフラを拡充する計画で、4社は2030年までに合計20万基以上のNVIDIA製",
+   "link": "https://gigazine.net/news/20261201-nvidia-israel-ai-infrastructure/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAIのサム・アルトマンCEOが「人類は高性能AIがどれだけ賢くなれるか決める必要がある」「AI開発に共通の制限基準を設ける必要がある」とする声明を発表",
+   "summary": "OpenAIのサム・アルトマンCEOとグレッグ・ブロックマン社長が連名で「People must remain in control of the future(人類は未来をコントロールし続けるべきだ)」と題した声明を発表しました。続きを読",
+   "link": "https://gigazine.net/news/20261201-openai-ai-control/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AmazonがMicrosoftやGoogleに対抗すべくAIエージェントと共同編集できるオフィスアプリを「AWS Quick」に追加",
+   "summary": "Amazon Web Services(AWS)がビジネス向けAIワークスペース「AWS Quick」の新機能として、文書作成アプリ「Quick Docs」、表計算アプリ「Quick Sheets」、プレゼンテーション作成アプリ「Quick",
+   "link": "https://gigazine.net/news/20261201-amazon-aws-quick-office-suite/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "プーチン大統領が「ロシアのAI」について言及、労働力不足と戦争がAI推進の妨げとなっているとの指摘も",
+   "summary": "ロシアでAIに関するカンファレンスが行われ、ウラジーミル・プーチン大統領も姿を見せました。大統領は「経済と、人々の生活のあらゆる場面にAIを導入したい」との考えを示しましたが、アメリカメディアはいくつかの課題を指摘しています。続きを読む..",
+   "link": "https://gigazine.net/news/20261201-russia-ai-putin/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「GeminiがきっかけでGoogleアカウント全体の凍結はない」Googleの見解に総ツッコミ【やじうまWatch】",
+   "summary": "GeminiやAntigravityでポリシーに違反した場合、利用停止は原則としてそのサービスに限るとしたGoogleの見解に対し、ネット上で総ツッコミが入る事態となっている。",
+   "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2160728.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントをマネジメントするための「AIを部下にする技術」がAmazon日替わりセールに",
+   "summary": "Amazon.co.jpKindleストアの日替わりセールで、「AIを部下にする技術」がセール対象になっている。",
+   "link": "https://internet.watch.impress.co.jp/docs/shopping/2160694.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントの横暴が原因？ レストラン予約がオンラインから電話へと回帰する兆候【やじうまWatch】",
+   "summary": "AIエージェントが引き起こす数々のトラブルが原因で、レストランの予約がオンラインから電話に回帰する兆候があることを、海外メディアが報じている。",
+   "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2160355.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "破産した米AIチャットサービス、未成年者を含むユーザーの会話ログを競売にかける計画が波紋【やじうまWatch】",
+   "summary": "破産したAIチャットサービスがユーザーのプライベートな会話ログを競売を通じて売却しようとしていることが分かり、波紋を呼んでいる。",
+   "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2160353.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "アップル、Siri AIの回答で報道機関のニュースコンテンツに対応",
+   "summary": "アップルは30日(米国時間)、AIアシスタント「Siri AI」の回答においてニュースコンテンツを提供開始する。まずは米国の報道機関から開始し、AP通信やAxios、BBCなどが対応する。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2160982.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "NVIDIA、米国外のAIクラウドにGPUの所在地確認ツールを義務化",
+   "summary": "NVIDIAは、先端AI半導体の輸出管理体制を強化すると発表した。米国外のAI特化型クラウド事業者(ネオクラウド)に、GPUの個体と設置場所を確認するツール「Fleet Intelligence」の利用を義務付ける。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2160848.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "アンソロピック、次世代モデルの事前学習を6週延期　ペース調整や規制を提案",
+   "summary": "Anthropicのダリオ・アモデイCEOは30日、AI開発の「減速」について説明するブログ記事「We Must Pace the Frontier, Part 2」(フロンティアの歩みを調整しなければならない Part 2)を投稿した。A",
+   "link": "https://www.watch.impress.co.jp/docs/news/2160837.html",
+   "source": "Impress Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "アマゾン、AIと共同作業できるオフィスツール　文書・表計算・スライド作成",
+   "summary": "AWSは11月30日(米国時間)、ビジネス向けAIワークスペース「AWS Quick」の新機能として、AIエージェントとの共同作業を前提とした文書作成ツール「Quick Docs」、表計算ツール「Quick Sheets」、プレゼンテーショ",
+   "link": "https://www.watch.impress.co.jp/docs/news/2160839.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIコードエディタ「Cursor」改め「Grok Build」に　チーム開発を強化",
+   "summary": "SpaceX Super Intelligence(SpaceXSI)は30日(現地時間)、AIコードエディタ「Cursor」を「Grok Build」に名称変更した。SpaceXSIとCursorのAIコーディング製品を同ブランドに統合す",
+   "link": "https://www.watch.impress.co.jp/docs/news/2160834.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ChatGPT誕生から4年 12億人が使うプラットフォームの歩みと問われる課題",
+   "summary": "ChatGPTが誕生から4周年を迎えた。",
+   "link": "https://www.watch.impress.co.jp/docs/topic/2160637.html",
+   "source": "Impress Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
