@@ -1,0 +1,325 @@
+{
+ "date": "2026-12-03",
+ "groups": [
+  {
+   "title": "AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開",
+   "summary": "AWSは、AIエージェントが企業の定めたルールに従って動作するよう制御する新サービス「AWS Greenlight」をプレビュー公開した。数理論理を用いる自動推論でルールの有効性を検証し、実行時に違反するツール呼び出しを外部からブロックする",
+   "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003614/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 2,
+   "others": [
+    {
+     "source": "GIGAZINE",
+     "link": "https://gigazine.net/news/20261202-aws-greenlight/"
+    }
+   ]
+  },
+  {
+   "title": "MCPサーバがスキルも提供する「Skills over MCP」　ClaudeとClaude Codeで何ができる？",
+   "summary": "Anthropicは、「Claude」と「Claude Code」でMCPサーバの幾つかの新機能が利用できるようになったと発表した。発表されたのは、MCPサーバがスキルも提供できる「Skills over MCP」機能のパブリックβ版と、M",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントの利用量・コスト、IDまでを一元管理　「Kong Konnect」に6つの新機能",
+   "summary": "Kongは、API・AI接続管理プラットフォーム「Kong Konnect」のAI管理機能を拡充した。AIエージェントやMCPサーバなどが複雑に連携する環境において、アクセス権限や認証情報、AIの利用コスト、個々の処理の実行状況を一元的に管",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AWSからAIネイティブなオフィススイート　「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+   "summary": "米Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表し",
+   "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+   "summary": "Googleは、無料分析ツール「Google Search Console」の機能を拡充し、「AIモード」や「AI Overviews」など生成AI検索機能からのクリック数とクリック率（CTR）を世界で確認できるようにしたと発表した。また、",
+   "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "現場の3Dデータとデジタルツインをつなぎ、フィジカルAI導入へ",
+   "summary": "bestatは、アイ・ディー・クロスリンクと産業現場における3Dデータ活用の推進に向けた協業を開始した。現場の計測からデジタルツイン上での検証、最適化までを一貫して支援し、製造現場におけるフィジカルAIの導入を見据えた取り組みを進める。",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news023.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "みずほFGが構想する「数千体のAIエージェント」、アクセス権限から利用コストまでをどう管理？",
+   "summary": "AIエージェントの市民開発が広がると、業務システムへのアクセス権限や大規模言語モデル（LLM）の利用コストなどをどう管理するかが課題になる。将来的に数千規模のAIエージェントの活用を構想するみずほフィナンシャルグループは、どのような仕組みを",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Oxford今年の言葉は「スロパガンダ」　AIが量産する“質の低いプロパガンダ”",
+   "summary": "この1年で使用頻度が1300％増加したという。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003629/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「AIを月200回使え、未達なら罰金」　社員5000人に義務付けた企業の結末",
+   "summary": "香港大学に所属する研究者らが発表した論文「When Less Is More: Managing AI Adoption with Adaptive Incentive Design」は、従業員に社内AIの利用ノルマを与えた場合、現場の利用",
+   "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AI生成の“修正パッチ”、4回に3回は「欠陥あり」　1PasswordがChatGPT＆Claudeで6080件検証",
+   "summary": "パスワード管理ツール「1Password」のセキュリティ研究チーム「Off-by-1 Labs」が8月に発表した論文「LLM-Generated Patches for Complex, Novel Vulnerabilities are ",
+   "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開　商用利用可、コーディングやAIエージェント向け",
+   "summary": "Amazonは、総パラメータ数1.1兆のオープンウェイトAIモデル「Ergo」を発表した。コーディングやAIエージェント向けで、Hugging Faceで重みを公開しており、商用利用も可能だ。Amazon Bedrockでは独自チップ「Tr",
+   "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "今年の新語大賞は「ギュられる」　例文：私の仕事もギュられそうだ",
+   "summary": "国語辞典編集者による例文：「そんなんじゃ、AIにまた仕事をギュられるぞ」「いくらプログラミングを学んで手に職付けたとしても詰まるところギュられるだけだ」",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003620/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Sakana AIがモバイルアプリを配信　現行機能は無料　有料プランの提供も予定",
+   "summary": "Sakana AIがモバイルアプリ「Sakana AI アプリ」の配信を開始した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003610/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Metaのたまごっちのような「Muse Charm」、299ドルで発売",
+   "summary": "Metaは、パーソナルAIエージェント「Muse」を搭載した小型ガジェット「Muse Charm」を米国で発売した。価格は299ドル（約4万8000円）。小型タッチスクリーンやカメラ、指紋センサーを備え、Verizonの5G通信が1年間無料",
+   "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003618/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Excel、Word、パワポの牙城崩すか――AWS Quick、「AIと共同編集」できるOffice製品群追加",
+   "summary": "AWSはAIワークスペース「AWS Quick」のアップデートを発表した。「AIエージェントとの共同編集」ができる「Quick Docs」といったオフィスツール群や7業界向け特化型カタログ、HPと連携したオフラインAI機能などを追加する。",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news039.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "IT部門の半数超、「AIのROI目標未達」　Forrester予測",
+   "summary": "2027年には半数超のCIOがAI関連のROI目標を達成できないと、Forresterは予測する。AI関連の意思決定者の45％は1年以内にプラスのリターンを見込むが、何が成果を阻むのか。同社が指摘する要因を整理する。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news021.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIに「人間性」や「道徳」は宿るか、東大・國吉氏が語るフィジカルAIの未来",
+   "summary": "東京大学AIセンター長の國吉康夫氏（ムーンショット目標3のPD）が、フィジカルAIの未来について特別講演を行った。膨大な資源で先行する米中に対し、日本が探るべき独自の「勝ち筋」とは何か。本稿では、國吉氏が次世代ロボットの鍵として掲げる「身体",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news004.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "いちいちスマホのアプリを表示する手間が消え超ラクラクになるスマートリモコン「SwitchBot ハブ4」で手元の家電を音声操作してみたよレビュー",
+   "summary": "家電ごとにそれぞれ分かれているリモコンを1つにまとめることができるスマートリモコン「SwitchBot ハブ」シリーズに、スマートスピーカーがなくても単体でAI音声操作が可能な「SwitchBot ハブ4」が2026年12月20日(日)から",
+   "link": "https://gigazine.net/news/20261202-switchbot-hub4/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "高性能GPUを搭載したPC1台で複数人がローカルAIを使えるように「Open WebUI」を設定してみた",
+   "summary": "1回目の記事ではGPUを搭載したWindows PCに「Ollama」と「Open WebUI」をインストールしてローカルAIを使える環境を構築し、2回目の記事では外部のPCからもローカルAIを利用できるようにしました。今回はOpen We",
+   "link": "https://gigazine.net/news/20261202-open-webui-multi-user/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "大規模言語モデルにコードを書かせて生成する画像は専用の画像生成AIが作る画像より有用だとの指摘",
+   "summary": "ソフトウェアエンジニアでありブロガーとしても活動するサイモン・ウィリソン氏が、「大規模言語モデル(LLM)が出力するコード駆動型AIイラスト(ベクター画像)は、専用の画像生成モデルが出力するラスター画像(ビットマップ画像)より有用だ」とブロ",
+   "link": "https://gigazine.net/news/20261202-code-driven-ai-illustrations/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「ボーダーランズ3」に組み込まれた医学研究支援ミニゲームで炎症性腸疾患に関連する細菌を特定することに成功",
+   "summary": "シューティングゲーム「ボーダーランズ3」には、大学との協力で「プレイすることでAIを訓練する」というミニゲームが2020年から実装されています。これまで何百万人ものプレイヤーがミニゲームで遊んだ結果、ついに一定の成果を挙げたことが報告されま",
+   "link": "https://gigazine.net/news/20261202-borderlands-science-link-bacteria/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "世界初の無料・データセンター不要・100％オープンなAIを構築する「CrowdGPT」、みんなのPCでアプリを実行してAIモデルの精度向上",
+   "summary": "データセンターを使わずにAIをトレーニングすることを目的としたオープンソースのフレームワーク「CrowdGPT」が公開されました。大きく話題を集めたことでユーザー数が爆増し、サーバーがクラッシュする事態にまでなっています。続きを読む...",
+   "link": "https://gigazine.net/news/20261202-crowdgpt/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "メルセデス・ベンツがMetaと提携し車載システムにAIグラスを統合、特定の音声をAIグラスに直接配信",
+   "summary": "メルセデス・ベンツとMetaが戦略的提携関係を結ぶことを発表しました。提携は、MetaのAIグラスを車載インフォテインメントシステムに直接統合することを目指すもので、これによりメルセデス・ベンツは「MetaのAIグラスを車内体験に直接統合す",
+   "link": "https://gigazine.net/news/20261202-mercedes-benz-meta-strategic-collaboration/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "候補となる治療法に対する細胞の反応を予測するオープンウェイトAIモデル「CellGemma」をGoogle DeepMindがリリース、甲状腺がん細胞の除去に成功",
+   "summary": "Google DeepMindが、AIによって細胞の反応を予測する「CellGemma」を発表しました。Hugging Faceからダウンロードできます。続きを読む...",
+   "link": "https://gigazine.net/news/20261202-google-deepmind-cellgemma/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "GoogleがFavorites(お気に入り)機能を発表、検索の優先ソースとDiscoverのフォローを統合＆Google Search ConsoleでAI検索経由のクリック数も確認可能に",
+   "summary": "GoogleがGoogle検索における新機能「Favorites(お気に入り)」を2026年12月1日に発表しました。ユーザーが好みのウェブサイトやクリエイターを登録することで、通常の検索結果やAIによる回答などで登録したサイトのコンテンツ",
+   "link": "https://gigazine.net/news/20261202-google-search-favorite/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Googleがアカウント停止騒動を受けてAntigravityの利用規約を更新、外部ツールと連携する際に守るべき4つのルールとは？",
+   "summary": "GoogleがAIエージェントを活用した開発ツール「Google Antigravity」の利用規約を2026年12月1日に更新しました。Antigravityの利用規約に違反してもGoogleアカウント全体には影響が及ばないことが明記され",
+   "link": "https://gigazine.net/news/20261202-google-antigravity-terms/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "NVIDIAが処理速度5倍の次世代オープンウェイトAIモデル「Nemotron 4 Super」発表、さらに初の意思決定モデル「Nemotron 3.5 Decision」や表形式データの予測を行う「NVIDIA Kumo」などローカルAIモデルを続々発表",
+   "summary": "NVIDIAがアメリカで現地時間の2026年12月1日に開催した「GTC Washington, D.C.」で、最先端のオープンウェイトAIモデル「NVIDIA Nemotron 4 Super」を発表しました。さらに、AIエージェントの意",
+   "link": "https://gigazine.net/news/20261202-nvidia-nemotron-4-super/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "爆速でAIモデルを動かす専用システム「Trainium3SR」をAmazonが発表、AIモデル「Ergo」で毎秒最大2200トークンの処理能力を実現",
+   "summary": "AmazonがAIの推論処理を高速化する新システム「Trainium3SR」を2026年12月1日に発表しました。既存のAI向けチップ「Trainium3」とSRAMをベースとした新開発のチップを組み合わせることで、同日に発表されたAIモデ",
+   "link": "https://gigazine.net/news/20261202-amazon-trainium-3sr/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "NVIDIAがSpaceXと共同で宇宙データセンター向けのAIコンピューティング基盤「Kyber Galaxy」を発表",
+   "summary": "NVIDIAが宇宙空間でAIの演算処理を行うためのプラットフォーム「NVIDIA Space Computing」を2026年12月1日に発表しました。プラットフォームの中核となる「NVIDIA Kyber Galaxy」はSpaceXと共",
+   "link": "https://gigazine.net/news/20261202-nvidia-space-computing-kyber-galaxy/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Amazonが1兆1000億パラメーターのオープンウェイトAIモデル「Ergo」を発表、毎秒2200トークンの高速生成も可能",
+   "summary": "日本時間の2026年12月2日にAmazonがソフトウェア開発やAIエージェントによる業務の自動化に特化したAIモデル「Amazon Ergo」を発表しました。Ergoは1兆1000億個のパラメーターを備えたオープンウェイトモデルで、処理速",
+   "link": "https://gigazine.net/news/20261202-amazon-ergo/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Sakana AI、スマホ向けAIチャットアプリ公開　今後は有料プランも",
+   "summary": "Sakana AIは2日、iOS・Android向けの公式モバイルアプリ「Sakana AIアプリ」を提供開始した。これまでWebで提供してきた対話型AIサービス「Sakana Chat」をスマートフォンアプリで利用できる。ダウンロードおよ",
+   "link": "https://www.watch.impress.co.jp/docs/news/2161289.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ZOZOTOWN、商品選びをAIに相談　サイズや素材、商品比較も",
+   "summary": "ZOZOは2日、ファッションEC「ZOZOTOWN」において、商品選びをサポートする生成AI機能を提供開始した。素材やサイズに関する質問、購入者レビューの要約、類似商品の検索など、購入前の疑問をAIに会話形式で相談できる。ブラウザ版(PC・",
+   "link": "https://www.watch.impress.co.jp/docs/news/2161255.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "グーグル、AI検索からの流入をサイト運営者が確認できる新機能",
+   "summary": "Googleは1日(米国時間)、Google 検索における新しいオーディエンスロイヤリティ機能を発表したほか、「Search Console」の新機能を発表した。これにより、自社のサイトが検索のAIモードやAI Overviews(AIによ",
+   "link": "https://www.watch.impress.co.jp/docs/news/2161196.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "クアルコム、日本にロボット開発拠点　フィジカルAIの社会実装へ",
+   "summary": "クアルコムは12月1日、日本にロボティクス開発拠点「Qualcomm Japan Robotics Center」(QJRC)を2027年初頭までに開設すると発表した。日本で培われてきたロボティクスや製造業の知見と、クアルコムのAI・半導体",
+   "link": "https://www.watch.impress.co.jp/docs/news/2161216.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "メルカリ、AI新サービスの実験場「mercari0」　商品提案やトレカ査定など",
+   "summary": "メルカリは2日、AIを前提としたサービスを開発・公開する取り組み「mercari0(メルカリゼロ)」を始動した。第1弾として、AIとの会話を通じて商品を探せる「Q by mercari0」と、トレーディングカードの市場価格を確認できる「T ",
+   "link": "https://www.watch.impress.co.jp/docs/news/2161199.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
