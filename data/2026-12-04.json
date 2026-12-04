@@ -2,18 +2,162 @@
  "date": "2026-12-04",
  "groups": [
   {
-   "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
-   "summary": "OpenAIは常時稼働エージェント機能「dots」を「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
+   "title": "「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+   "summary": "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
    "source": "ITmedia AI+",
    "category": "bright",
    "count": 2,
    "others": [
     {
-     "source": "Impress Watch",
-     "link": "https://www.watch.impress.co.jp/docs/news/2161413.html"
+     "source": "GIGAZINE",
+     "link": "https://gigazine.net/news/20261204-qwen4-35b-a3b/"
     }
    ]
+  },
+  {
+   "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+   "summary": "横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの連携強化、AI活用による製品競争力向上を進める。",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "2027年は「AI訴訟でCEO退任」も　Forresterが警告する3つのリスク",
+   "summary": "米Forresterが2027年のセキュリティとリスクに関する予測を発表した。AIに重要な判断を任せた企業が過失を問われる訴訟で、CEOの退任や取締役会の刷新に発展するおそれがあるという。残る2つの予測では、攻撃者がいなくても起きる大規模な",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AWSとOpenAIが協力してFDEを展開へ",
+   "summary": "米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "富士通が「フルスクラッチ国産モデル」を開発　性能は「Gemma 4 26B A4Bと同等以上」",
+   "summary": "富士通は、自社でフルスクラッチから学習した国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入",
+   "summary": "アクセラテクノロジは、神奈川機器工業における検図業務専用のAIアプリの導入事例を発表した。過去の承認済み図面や仕様書、熟練者の判断ノウハウを活用し、マルチモーダル生成AIによる図面の照合を通じて、検図業務の効率化と設計品質の向上を目指す。",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAI、AIのアライメントを測る3つの手法を解説　AIがテストを見抜く問題も",
+   "summary": "OpenAIは、AIモデルのアライメント評価手法を解説するブログを公開した。既知リスクの定型テスト、学習・運用時の行動監視、AIエージェントによる敵対的監査の3手法を組み合わせているという。高性能化に伴いAIがテストを見抜く割合が高まってお",
+   "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "自社データセンターでClaudeやChatGPTを運用可能に　「AWS AI Factories」がサービス拡充へ",
+   "summary": "米Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し　政府勧告とAIによる暗号研究の進展受け",
+   "summary": "Cloudflareは、全製品と社内インフラの耐量子暗号（PQC）への完全移行を従来計画より2年早い2027年末までに完了させると発表した。AIによる暗号研究の進展や米政府機関の共同声明を受けた措置だ。2027年初めには耐量子証明書「MTC",
+   "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「AI社員」が作った資料、人の書類よりチェックが甘くなる？　ボストン大・BCGが管理職800人で実験",
+   "summary": "米ボストン大学とボストン・コンサルティング・グループ（BCG）に所属する研究者らが発表した論文「Putting AI on the Org Chart: Evidence on Delegation and Accountability」は",
+   "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003675/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「無視してはならない」――Cloudflare CEOが警鐘　OpenAI、Googleら8社が「ポスト量子暗号」への早期移行を支持",
+   "summary": "OpenAIやAnthropic、Googleなど米テック大手8社は、ポスト量子暗号への早期移行を促す米政府の指針を支持する共同声明を発表した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003708/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "鉄道データをどう守り、AIの変更をどう追う？　Autodesk最高信頼責任者に聞く",
+   "summary": "鉄道インフラのデジタル化が進み、設計から施工、運用／保守までのデータ連携が広がる一方、サイバー攻撃への備えやデータの信頼性確保が重要になっている。さらにAIエージェントが設計データを変更する時代には、誰が何を変更したのかを追跡する仕組みも欠",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news005.html",
+   "source": "ITmedia AI+",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ChatGPTでSalesforceの業務フローを実行　権限や承認はどうなる？",
+   "summary": "OpenAIはSalesforceとの提携拡大を発表した。音声による顧客情報の確認やAIエージェントへの実務の委任が可能になり、商談準備や見積もり作成を効率化できる。セキュリティと権限管理は既存のSalesforce環境を引き継ぐ。",
+   "link": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003693/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ロボティクス開発の3要件とは、AMDはフィジカルAIにオープンな開発基盤で対応",
+   "summary": "AMDは、国内向けユーザーイベント「ADVANCING AI JAPAN 2026」に併せて記者会見を開き、フィジカルAI対応を中核とするロボティクスなど組み込み機器向け製品の戦略について説明した。",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news063.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAI次世代モデルは「宇宙で最も賢い存在」に？　サム・アルトマンが予測する“2027年に起きること”",
+   "summary": "2027年にAIはどのように変わるのか。米OpenAIのサム・アルトマンCEOが、米AWSのマット・ガーマンCEOとの対談で明かした。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003709/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "雑な指示でもOK　Claude Codeを自分だけの「常駐エージェント」にするには？",
+   "summary": "2026年は「OpenAI Dots」「Claude Duet」「Meta Muse」など、秘書型のAIエージェントが相次いで登場したが、まだ業務には使えない場合が多いだろう。そこで注目したいのが開発用AIエージェントの「Claude Co",
+   "link": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003684/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
+   "summary": "OpenAIは常時稼働エージェント機能「dots」を「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
   },
   {
    "title": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ",
@@ -34,226 +178,163 @@
    "others": []
   },
   {
-   "title": "Gemini 4 Argon、早くも「サポート終了」　12月15日以降「Carbon」にリダイレクト",
-   "summary": "Googleは10月にリリースしたAIモデル「Gemini 4 Argon」のサポートを終了すると発表した。",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682/",
-   "source": "ITmedia AI+",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
-   "summary": "ルーマニアのブカレスト大学などに所属する研究者らが6月に発表した論文「Delegated Time Work: How Professionals Use Generative AI to Reshape Temporal Experien",
-   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
-   "source": "ITmedia AI+",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "「Creo」と「Onshape」はどう進化する？　PTCが設計支援AI機能を拡充",
-   "summary": "PTCは、CADソリューション「Creo」と「Onshape」の新たなAI機能を発表した。技術文書の活用や予測型のモデリング支援、設計者と協働するAIエージェントの導入などを通じて、設計開発におけるAIの活用範囲を広げる。",
-   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news012.html",
-   "source": "ITmedia AI+",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "6割超の本番AI、KPIを達成できていなかった　IDC調査",
-   "summary": "IDCによると、アジア太平洋地域で2025年に本番稼働したAIのうち、KPIの目標を達成したのは37％にとどまった。それでも組織の68％が導入または計画を進める領域がある。選ぶ方針次第で使えるベンダーもクラウドも決まり、後から変えにくいとい",
-   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html",
-   "source": "ITmedia AI+",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "「最大の敵はスプレッドシート」、Wrikeが示す自律AIとSPMによる製造現場の刷新",
-   "summary": "WrikeとWrike Japanは記者発表会で、戦略的ポートフォリオ管理や自律AI「Workmates」などの新製品について説明。さらに、SkyDriveの活用事例や2027年からの業界特化パートナー提携方針についても明かした。",
-   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news039.html",
-   "source": "ITmedia AI+",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "Google、Anthropic、OpenAIのモデルで最も「ズルをする」のは？　第三者機関が評価を公開",
-   "summary": "Gray Swan Securityは、主要なAIモデルの安全性を評価したレポート「Frontier Hazard Tracker」を公開した。",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003653/",
-   "source": "ITmedia AI+",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "半導体開発サイクルを半減へ　アプライドマテリアルズが「EPIC」で挑む革新",
-   "summary": "アプライド マテリアルズ ジャパンはメディア向けのラウンドテーブルを開き、AI需要の急激な拡大に伴う電力消費の増大や製造プロセスの複雑化に対応する同社の新たなイノベーションアプローチについて説明した。",
-   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news046.html",
-   "source": "ITmedia AI+",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "ソニーは「プロ文系」、NECは「異動できる人」を重宝　AI時代に必須な“小さな学び直し”",
-   "summary": "研修を受けても仕事が変わらない“リスキリング疲れ”が多くの企業で広がっている。筆者がパーソル総合研究所らと共同でソニーとNECグループの人材・経営戦略担当者に取材したところ、両社とも「全社員のAI専門家化」は目指していなかった。高度な事業構",
-   "link": "https://www.itmedia.co.jp/business/articles/2612/03/news017.html",
-   "source": "ITmedia AI+",
-   "category": "neutral",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "データセンターで“爆もうけ”　住友電工・古河電工・フジクラが上期「過去最高益」　決算比較で分かった“稼ぎ方”",
-   "summary": "“電線御三家”と呼ばれる住友電工、古河電工、フジクラの2026年上期はそろって過去最高益だった。数年前まで「赤字」だった事業で、AI需要をどう取り込んだのか。",
-   "link": "https://www.itmedia.co.jp/business/articles/2612/03/news008.html",
-   "source": "ITmedia AI+",
-   "category": "neutral",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "「外部AIにデータが漏れない」　オンデバイスAIをiPhoneアプリに実装する数行のコード",
-   "summary": "「Swift」から「Apple Intelligence」の機能を利用する方法を、サンプルを作成しながら説明する連載。初回は、改めてApple Intelligenceとは何か、オンデバイスAIアプリとは何かを解説し、数行のコードでiPho",
-   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news005.html",
-   "source": "ITmedia AI+",
-   "category": "neutral",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "WireGuardがAIによる暗号解読の進展に対応しポスト量子暗号や「WireGuard v2」について公表",
-   "summary": "オープンソースのVPNアプリを開発するWireGuardのプロジェクトリーダーを務めるジェイソン・ドネンフェルド氏は、AIの進化による暗号解読の進展が暗号セキュリティに与える影響に対してメッセージを発信し、将来を見据えた具体的な対策を講じて",
-   "link": "https://gigazine.net/news/20261204-post-quantum-wireguard-v2/",
+   "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
+   "summary": "OpenAIがAIの利用に関する報告書を公開しました。報告によれば、GPT-5.5がリリースされた2026年4月からGPT-6リリース後の2026年11月までの7カ月間で、企業ユーザーによるリクエスト送信が大きく増えており、特に大規模推論モ",
+   "link": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/",
    "source": "GIGAZINE",
    "category": "bright",
    "count": 1,
    "others": []
   },
   {
-   "title": "AIエージェントの利用コストを最大約92％削減できた4つの方法についてOpenRouterが実測データを公開",
-   "summary": "複数のAIモデルを共通のAPIで利用できるサービス「OpenRouter」が、AIエージェントのトークン使用量を実際に測定し、コストを削減するために有効な4つの方法を公開しました。続きを読む...",
-   "link": "https://gigazine.net/news/20261203-how-to-reduce-token-usage/",
+   "title": "オープンウェイトのAIモデルは最先端の非公開モデルからどれぐらい遅れているのか？",
+   "summary": "各社がこぞって独自のAIモデルを出す中で、一部は学習済みモデルの「重み」と呼ばれるパラメーターを公開する「オープンウェイト」という方式でモデルを提供しています。特に中国企業を中心に流行しているオープンウェイトモデルですが、オープンではない「",
+   "link": "https://gigazine.net/news/20261204-open-weight-model-score/",
    "source": "GIGAZINE",
    "category": "bright",
    "count": 1,
    "others": []
   },
   {
-   "title": "ウェブサイトを人間のように見て操作するオープンなAIエージェント「MolmoWeb 2」が登場、複雑なブラウザ操作でClaude Opus 4.6を上回る",
-   "summary": "アメリカのアレン人工知能研究所(Ai2)が、ウェブサイトの画面を読み取って人間と同じようにブラウザを操作するAIエージェント「MolmoWeb 2」を発表しました。実際のウェブサイトを操作しながら学習することで従来よりも複雑なタスクをこなせ",
-   "link": "https://gigazine.net/news/20261203-ai2-molmoweb-2/",
-   "source": "GIGAZINE",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "AnthropicがAIユーザーの幸福度を調査した結果を公開、自分からAI使用に至ったユーザーは幸福度が高い",
-   "summary": "Anthropicが2000人のClaudeユーザーを対象にした幸福度調査の結果を2026年12月2日に公開しました。AIと幸福度の関連を調査する長期的な研究の第一歩として位置付けられています。続きを読む...",
-   "link": "https://gigazine.net/news/20261203-anthropic-ai-wellbeing/",
-   "source": "GIGAZINE",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "AI生成のリアルな画像をInstagramが規制対象に、「AIラベル付けがないリアルなAIコンテンツ」はおすすめに表示されなくなる",
-   "summary": "現地時間の2026年12月2日、Instagramがプラットフォームに投稿されるAI生成コンテンツへのラベル付け方法をアップデートすると発表しました。InstagramはAIであることをラベル付けしていないリアルなAIコンテンツや、そのよう",
-   "link": "https://gigazine.net/news/20261203-instagram-labeling-ai-generated-content/",
-   "source": "GIGAZINE",
-   "category": "neutral",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "わずか40億パラメーターで100倍規模の大型AIモデルに匹敵する調査能力を備えた「DR Tulu 2」が登場",
-   "summary": "アメリカの非営利AI研究機関であるアレン人工知能研究所(Ai2)が2026年12月1日にディープリサーチ向けのオープンなAIモデル「DR Tulu 2」を発表しました。わずか40億パラメーターながら約100倍のパラメーターを備えた大型AIモ",
-   "link": "https://gigazine.net/news/20261203-ai2-dr-tulu-2/",
-   "source": "GIGAZINE",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "「AIヌード化アプリ」に対するEUの新禁止措置が発効される",
-   "summary": "本人の同意なく服を脱がせたり児童ポルノを生成したりするAIツールを禁止する法案が、2026年12月2日よりEUで発効されました。ヌード化に特化したツールでなくとも「ヌード化が技術的に可能」というだけで規制の対象になります。続きを読む...",
-   "link": "https://gigazine.net/news/20261203-ai-nudification-app-ban-eu/",
+   "title": "「AIの利用を強要された」と主張し保護者グループがGoogleを提訴、学校でのGeminiの使用禁止を求める",
+   "summary": "テキサス州の保護者グループが、Googleが有害なAIを生徒に強制的に使わせていると主張して、Googleに対し集団訴訟を起こしました。続きを読む...",
+   "link": "https://gigazine.net/news/20261204-google-parents-lawsuit/",
    "source": "GIGAZINE",
    "category": "dark",
    "count": 1,
    "others": []
   },
   {
-   "title": "「AIは国家非常事態である」とバーニー・サンダース上院議員が宣言し高度なAIの一時停止と超知能の禁止を要求",
-   "summary": "無所属でありながら強い影響力を持つアメリカのバーニー・サンダース上院議員が「AIは国家非常事態である(AI IS A NATIONAL EMERGENCY)」と宣言し、急速に発展するAIを足止めする必要があると論じました。続きを読む...",
-   "link": "https://gigazine.net/news/20261203-ai-is-a-national-emergency/",
+   "title": "AIの性能や利用料金を比較して最適なモデルを自動選択するオープンソースのAIルーティングシステム「Tokedex」が登場",
+   "summary": "AIモデルの性能評価を行う独立機関のArtificial Analysisが、複数のAIモデルを用途に応じて使い分けるためのオープンソースのAIルーティングシステム「Tokedex」を発表しました。TokedexではArtificial A",
+   "link": "https://gigazine.net/news/20261204-tokedex-multi-provider-token-router/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "EUのAI開発プロジェクト「OpenEuroLLM」が初のオープンモデル「Prelude 9B」を発表",
+   "summary": "EUのデジタル・ヨーロッパ計画の支援を受けて2025年に発足した、全公用語および社会・経済的に重要な言語に対応した完全オープンソースの基盤大規模言語モデル(LLM)群を開発するヨーロッパの官民共同プロジェクトが「OpenEuroLLM」です",
+   "link": "https://gigazine.net/news/20261204-openeurollm-prelude-9b/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "自宅のPCでAIに「Slay the Spire」を1380万回プレイさせたところ最高難度で勝率90％に到達",
+   "summary": "ローグライクカードゲーム「Slay the Spire」を攻略するAI「Amber Eye」が個人開発者によって開発されました。開発者は自宅のPCで約1カ月にわたってAIに1380万回ものゲームをプレイさせた結果、最高難度で隠しボスまで撃破",
+   "link": "https://gigazine.net/news/20261204-ai-play-slay-the-spire/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAIがAIの安全性測定方法を解説",
+   "summary": "AIの振る舞いや目標を、人間の意図や安全性に沿うように調整することを「アライメント」と呼びます。このアライメントについて、OpenAIが社内で実施しているアライメントの効果の測定方法を解説しています。続きを読む...",
+   "link": "https://gigazine.net/news/20261204-measure-alignment/",
    "source": "GIGAZINE",
    "category": "neutral",
    "count": 1,
    "others": []
   },
   {
-   "title": "Netflixが低品質な映像を映画制作レベルの4K・16bit HDR映像に変換するAI「GlowNet」を開発",
-   "summary": "Netflixが、低品質な画像や映像を映画制作に利用できる高品質なHDR素材に変換するAIモデル「GlowNet」を開発しました。GlowNetは圧縮によって生じたノイズの除去や4Kへのアップスケーリング、8bitから16bitへの変換、ダ",
-   "link": "https://gigazine.net/news/20261203-netflix-glownet/",
+   "title": "画像生成AI「FLUX 3.1 Image」が登場、低価格＆高速でGoogleのNano Banana 2.1を超える性能",
+   "summary": "AI開発企業のBlack Forest Labsが画像生成AI「FLUX 3.1 Image」を現地時間の2026年12月3日にリリースしました。続きを読む...",
+   "link": "https://gigazine.net/news/20261204-flux-3-1-image/",
    "source": "GIGAZINE",
    "category": "bright",
    "count": 1,
    "others": []
   },
   {
-   "title": "リーマン予想を解いた者に100万ドルを約束していたクレイ数学研究所はAnthropicのアルポゲ氏に賞金を授与するかどうか検討中",
-   "summary": "AI開発企業Anthropicの研究者であるレベント・アルポゲ氏は、AnthropicのAIモデルであるClaudeとともに数学の未解決問題であるリーマン予想を証明したと2026年11月20日に発表しました。「リーマン予想を証明したら100",
-   "link": "https://gigazine.net/news/20261203-riemann-hypothesis-prize/",
+   "title": "Googleが医療特化型AI「MedGemma 2」を公開、電子カルテの参照や医学的な計算が可能でスマートフォンでもオフライン動作可能",
+   "summary": "Googleが2026年12月3日に、医療分野に特化したオープンモデル「MedGemma 2」を公開しました。MedGemma 2は医療に関する質問への回答や医療画像の分析に加え、電子カルテからの患者情報の取得や診療ガイドラインに基づく計算",
+   "link": "https://gigazine.net/news/20261204-google-deepmind-medgemma-2/",
    "source": "GIGAZINE",
    "category": "bright",
    "count": 1,
    "others": []
   },
   {
-   "title": "Googleが音声会話AI「Gemini 4 Live」とリアルタイム通訳AI「Gemini 4 Live Translate」をリリース、GeminiアプリやGoogle翻訳で使える",
-   "summary": "Googleがリアルタイムでユーザーと会話できる音声会話AI「Gemini 4 Live」と、リアルタイムで音声を翻訳可能な通訳AI「Gemini 4 Live Translate」をリリースしました。続きを読む...",
-   "link": "https://gigazine.net/news/20261203-gemini-4-live-translate/",
+   "title": "非公式の「GTA6」PC移植版を開発中の人物がClaudeの脆弱性を悪用した疑いで逮捕される",
+   "summary": "PlayStation 5(PS5)およびXBOX Series X|S向けに発売された「グランド・セフト・オートVI(GTA6)」をPC版へ移植する試みが非公式で行われています。この試みに携わっていた人物の1人が、移植作業ではなくAIの不",
+   "link": "https://gigazine.net/news/20261204-gta6-unofficial-developer-arrested/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AI搭載おもちゃが子どもにナイフや性について教える事件を受けAmazonが安全規則を強化",
+   "summary": "AmazonがAIを搭載したおもちゃに対して、追加の安全性およびプライバシー要件を求めるようになったことが明らかになりました。これはAI搭載おもちゃが子どもにナイフなどの危険物の所在を教えたり、性に関する露骨な話題を取り扱ったりしたことが問",
+   "link": "https://gigazine.net/news/20261204-amazon-tightens-safety-rules-ai-toys/",
    "source": "GIGAZINE",
    "category": "bright",
    "count": 1,
    "others": []
   },
   {
-   "title": "AWSがAnthropicやOpenAIのAIモデルをオンプレミスで提供開始、自社のデータセンター内で最先端AIを実行可能に",
-   "summary": "Amazon Web Services(AWS)が2026年12月2日、AnthropicとOpenAIのAIモデルを顧客自身のデータセンター内で実行できるようになったと発表しました。AWSがAI向けの専用インフラを構築・運用するサービス「",
-   "link": "https://gigazine.net/news/20261203-anthropic-openai-aws-ai-factories/",
+   "title": "日本語で人間っぽく会話できるAI「Haru-122B-A10B-Preview」が登場＆実際に話せるデモサイトも公開される",
+   "summary": "日本に拠点を置くAI開発企業のhigurashiが音声会話AI「Haru-122B-A10B-Preview」を公開しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261204-haru-122b-a10b-preview/",
    "source": "GIGAZINE",
    "category": "bright",
    "count": 1,
    "others": []
   },
   {
-   "title": "PFU、小型スキャナー「ScanSnap iX110」に「ScanSnap Cloud+」Sプランの1年ライセンスを同梱",
-   "summary": "株式会社PFUは12月1日、小型スキャナー「ScanSnap iX110」に、12月1日出荷分よりAI機能を備えたクラウドサービス「ScanSnap Cloud+」Sプランの1年ライセンスを同梱すると発表した。直販サイト「PFUダイレクト」",
-   "link": "https://internet.watch.impress.co.jp/docs/news/2161138.html",
-   "source": "INTERNET Watch",
+   "title": "総パラメーター数2兆7400億の巨大AIモデル「MiniMax-M4」が登場、中国製AIチップでNVIDIA製チップを使う競合AIの3倍の処理量を達成",
+   "summary": "中国の上海に拠点を置くAI開発企業のMiniMaxが2026年12月4日に新型AIモデル「MiniMax-M4」を発表しました。MiniMax-M4は総パラメーター数が2兆7400億に達する巨大なAIモデルで、プログラミングやAIエージェン",
+   "link": "https://gigazine.net/news/20261204-minimax-m4/",
+   "source": "GIGAZINE",
    "category": "bright",
    "count": 1,
    "others": []
   },
   {
-   "title": "「Akamai Agent Security」発表。プラットフォーム横断で社内のAIエージェントを検出し、保護・管理",
-   "summary": "アカマイ・テクノロジーズ合同会社（Akamai）は12月2日、企業が構築・運用しているAIエージェントの探索・管理・保護を支援するサービス「Akamai Agent Security」を発表した。",
-   "link": "https://internet.watch.impress.co.jp/docs/news/2161345.html",
-   "source": "INTERNET Watch",
+   "title": "中国が人型ロボット向けに「感情停止スイッチ」を提案、「親密な身体的接触」にユーザーの承認を求める案も",
+   "summary": "中国でAIを搭載した人型ロボットが介護・育児などの分野に浸透し始めていること受け、中国当局が人型ロボットに対する規制案を提案しました。厳格な倫理規定を求め、人間が感情的に依存しないような規制を求めるものです。続きを読む...",
+   "link": "https://gigazine.net/news/20261204-china-humanoid-robot-kill-switch/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIスロップの急増で中止となったSteam Nextフェスの代替イベントが多数登場",
+   "summary": "ValveのPCゲームプラットフォームであるSteamは、新作ゲームの無料体験版をまとめて遊べるオンラインイベント「Steam Nextフェス」を定期開催しています。2027年2月に予定されていたSteam Nextフェスが中止となったとこ",
+   "link": "https://gigazine.net/news/20261204-steam-skip-next-fest-many-alternatives/",
+   "source": "GIGAZINE",
    "category": "bright",
    "count": 1,
    "others": []
   },
   {
-   "title": "マウスコンピューター、建設DX展で堅牢性モバイルノートPCやローカルLLM向けモデル「DAIV CX」を展示",
-   "summary": "マウスコンピューターは、12月2日～4日の日程で東京ビッグサイトで開催されている「建設DX展」に出展し、クリエイター向けPC「DAIV」シリーズや、ローカルLLM向けPC「DAIV CX」シリーズ、MILスペック準拠の優れた堅牢性を備えるビ",
-   "link": "https://internet.watch.impress.co.jp/docs/news/2161334.html",
-   "source": "INTERNET Watch",
+   "title": "人間の脳活動データを大規模言語モデルに直接入力して思考を文章化する技術が登場",
+   "summary": "AIの内部構造や安全性を研究するRuxyTraceが、人間の脳活動データを大規模言語モデル「Qwen2.5-7B」の内部に直接入力し、被験者が頭の中で唱えた文章を復元する実験に成功したと2026年12月3日に発表しました。大規模言語モデル自",
+   "link": "https://gigazine.net/news/20261204-thought-transfer-into-qwen/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Meta、ラベルのないAIコンテンツをおすすめ非表示に",
+   "summary": "Metaは2日(米国時間)、InstagramとFacebookにおいて、AI生成であることを示すラベルが付いていないリアルなAI生成コンテンツを、おすすめ表示の対象外とする取り組みを開始した。場合により、こうしたコンテンツを投稿するユーザ",
+   "link": "https://www.watch.impress.co.jp/docs/news/2161981.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Meta、AIエージェント専用の小型端末「Muse Charm」　299ドル",
+   "summary": "Metaは、パーソナルAIエージェント「Muse」専用の小型デバイス「Muse Charm」を米国で発売した。価格は299ドル(約4.8万円)。MuseのWebサイトで先行販売しており、3日(米国時間)からは直営店舗「Meta Lab」でも",
+   "link": "https://www.watch.impress.co.jp/docs/news/2161917.html",
+   "source": "Impress Watch",
    "category": "neutral",
    "count": 1,
    "others": []
@@ -262,33 +343,6 @@
    "title": "ブラックフライデーはスマートグラスが安い　Ray-Ban Metaは25%OFF",
    "summary": "12月7日まで開催されているアマゾン年末のビッグセール「Amazon ブラックフライデー」。今回のセールでは、AIグラスやXRグラスなど、さまざまなスマートグラスがセール対象となっています。本稿では、注目のスマートグラス製品をまとめて紹介し",
    "link": "https://www.watch.impress.co.jp/docs/news/2161751.html",
-   "source": "Impress Watch",
-   "category": "neutral",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "LINEカレンダー、スマホ内の写真からAIが予定を自動検出",
-   "summary": "LINEヤフーは、「LINEカレンダー」アプリに、スマートフォン内の写真やスクリーンショットからAIが予定候補を自動で抽出する新機能「Calendar AI」を12月中旬から順次提供する。予定の登録忘れや入力の手間を減らす。",
-   "link": "https://www.watch.impress.co.jp/docs/news/2161681.html",
-   "source": "Impress Watch",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "グーグル、音声応答が3倍高速な「Gemini 4 Live」　翻訳も強化",
-   "summary": "Googleは2日(米国時間)、リアルタイム音声対話モデル「Gemini 4 Live」と、リアルタイム音声翻訳モデル「Gemini 4 Live Translate」を発表した。いずれもGoogle AI StudioやGemini Li",
-   "link": "https://www.watch.impress.co.jp/docs/news/2161582.html",
-   "source": "Impress Watch",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "Grok Build(Cursor)、OpenAIの最新モデルが復活",
-   "summary": "SpaceXSIの、AIコーディングツール「Grok Build」(Cursor)に、OpenAIの最新モデルが復活する。GPT-6 AstraやSol 6.2などのGPT-6モデルファミリーがGrok Buildから利用可能となる。",
-   "link": "https://www.watch.impress.co.jp/docs/news/2161528.html",
    "source": "Impress Watch",
    "category": "neutral",
    "count": 1,
