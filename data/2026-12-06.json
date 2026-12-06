@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-06",
+ "groups": [
+  {
+   "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+   "summary": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自",
+   "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
+   "summary": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "eBayがAIチャットボット搭載おもちゃの販売を禁止すると発表",
+   "summary": "世界最大級のオンラインマーケットプレイスであるeBayが、子どもを対象としたAIチャットボット搭載玩具の出品を禁止すると発表しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261206-ebay-removes-ai-chatbot-toys/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し",
+   "summary": "AnthropicとOpenAIが2026年12月5日に共同声明を発表し、未公開のAIモデルのテストを通じて、インターネットの安全性を支える暗号技術の一部に弱点を発見したことを明らかにしました。両社は自社システムの耐量子暗号(ポスト量子暗号",
+   "link": "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表",
+   "summary": "フランスに拠点を置くAI企業のMistralが車両衝突シミュレーション用の基盤モデル「Mistral Crash Dynamics(別名：Crashtral)」を発表しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261205-crashtral-mistral-crash-dynamics/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAI「dots」の開放とエージェント分散化への不安",
+   "summary": "Impress Watchニュースレターに掲載した記事です。ニュースレターは無料で、毎週編集部員が会員向けのコラムなどをお送りしています。登録はこちらから。",
+   "link": "https://www.watch.impress.co.jp/docs/topic/watchplus/2161795.html",
+   "source": "Impress Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
