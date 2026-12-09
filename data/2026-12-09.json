@@ -1,0 +1,365 @@
+{
+ "date": "2026-12-09",
+ "groups": [
+  {
+   "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
+   "summary": "",
+   "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
+   "summary": "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。Gemin",
+   "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "すぐに使える「生成AI社内規定」ひな型を無料公開　AIエージェントを管理できるExcel台帳も",
+   "summary": "Uravationが、生成AIの社内利用ルールを整備するための資料を無料公開した。規定テンプレートや利用申請書に加えて、AIエージェントの接続状況を管理する台帳などを収録する。その内容とは。",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析",
+   "summary": "米ハーバード大学に所属する研究者らが発表した論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」は、生成AIの導入がソフトウェア開発の生産性や",
+   "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる　トークン消費量と生産性の関係、ITエンジニア404人を分析",
+   "summary": "米カーネギーメロン大学やJetBrains、米カリフォルニア大学アーバイン校に所属する研究者らが発表した論文「The AI Era’s Lines of Code? A Case Study on What an Engineer’s To",
+   "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Gemini Notebookに「マンガ作成機能」　絵柄の指定可能、生成後の修正も　Nano Banana 3活用",
+   "summary": "米Googleは、AIツール「Gemini Notebook」にマンガを作成する機能を追加したと発表した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "“ChatGPT専用メアド”取得可能に　「dots」が送受信を代理　有料ユーザー向け",
+   "summary": "米OpenAIは、ChatGPTで使える常時稼働型エージェント「dots」専用のメールアドレスが取得できるようになったと発表した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003857/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ドライブスルー注文の8割以上を“人の介入なし”で処理――飲食チェーンの「AI活用事例32選」",
+   "summary": "くるみバディは、飲食チェーンのAI活用事例32選を無料公開した。国内外32社の事例を収録した全42ページのPDFファイルと、自社の試行計画を作成できるExcelテンプレートを提供する。その内容を整理する。",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news037.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "NEC、自社モデルのウェイト公開は「計画ない」――「完全に安全」なAIで目指す価値",
+   "summary": "NECは、自社開発のAIモデル「cotomi」のウェイトを公開する計画は現状ないと明らかにした。CAIOの山田昭雄氏は、cotomiを同社が「完全に安全」だと確信できるAIと位置付け、透明性や継続性といった価値を説明した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003847/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Anthropic、「Claude」での暗号解読を禁止",
+   "summary": "Anthropicは、AIアシスタント「Claude」の利用規約を改定し、広く使われている暗号を破る手法の開発や、安全性の前提となる数学的問題の解決にClaudeを使うことを禁止した。併せて「Opus 5.5」などでの保護措置も拡大し、「C",
+   "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントで99％が“ヒヤリハット”経験　見直すべき4つの論点",
+   "summary": "AIエージェントに重要な業務判断を委ねる企業が増える一方、制御体制の遅れが深刻な課題となっている。人間の監視だけでは限界を迎える中、調査から「統制と成果」の関係が明らかになった。なぜ今、エージェントの管理手法が問われているのか。",
+   "link": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003826/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "みずほ証券、PHP脆弱性対応に「Devin」活用、数日かかる調査を38分で　日本でも広がる「AI駆動開発」",
+   "summary": "Cognition AI Japan開催のイベントにみずほ証券らが登壇。人手なら数日かかるPHP脆弱性の影響調査を38分に短縮した事例など、自律型エージェント「Devin」の活用成果や日本市場の見通しを語った。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "生成AIの業務効率化に2.3倍の差　鍵は社内情報の信頼性、適切な体制がある企業はたった6.4％",
+   "summary": "生成AIを導入しても業務効率が上がらない企業が多い。背景には、元となる社内情報が古く、AIの回答を裏取りする手間が生じている実態がある。",
+   "link": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003824/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIの機能がすぐ変わり、マニュアル更新が追い付きません……どうしたらいい？",
+   "summary": "AIツールの機能やモデルが次々にアップデートされ「AIの振る舞いが変わった」「マニュアル更新が追い付かない」など変更に対応することが難しいケースがある。AIの進化にどう対応すればよいのか。",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/09/news049.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "API料金は「最大80倍」の差　ChatGPT、Gemini、Claudeの各モデルをどう使い分ける？",
+   "summary": "主要LLMがほぼ毎月更新されAPI料金に最大80倍の差が生じる中、コストを抑えつつ業務成果を出すためには「最上位」「バランス型」「軽量」クラスの各モデルをどう使い分ければよいのか。",
+   "link": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003831/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Microsoft、最先端AIの公開前の政府審査義務化を提言　2027年上半期の法制化を要請",
+   "summary": "Microsoftは、AIの安全性に関する白書「AI Safety Can't Wait」を公開し、米連邦議会に2027年上半期での包括的なAI安全法の成立を求めた。最先端AIモデルの公開前における政府審査の義務化や、暗号解読を目的とするA",
+   "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "半導体は15兆円、AI拠点も1000万キロワット追加へ　高市政権が示す「成長戦略」の勝ち筋",
+   "summary": "政府は12月8日、日本成長戦略会議を開催し、高市早苗政権が掲げる「戦略17分野」に関する今後5年間の政策や投資事業計画を盛り込んだ「日本成長戦略実行計画」の原案を示した。",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/09/news043.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴　「Grokがペイウォールを回避して記事を出力」",
+   "summary": "The New York Timesは、SpaceXのAI部門SpaceX Super Intelligenceを著作権侵害で連邦地裁に提訴した。AIアシスタント「Grok」の学習に数百万件の記事が無断利用され、有料記事のペイウォールを回避",
+   "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/",
+   "source": "ITmedia AI+",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」　人間の関与度を示す「Liner Notes」導入へ",
+   "summary": "音楽生成AIを手掛けるSunoは、YouTubeが完全AI生成楽曲を収益化対象から除外する方針を示したことを受け、AIと人間の創造性に関する4原則を発表した。YouTubeの決定の趣旨に同意しつつ、収益化は人間の労力と意図で判断すべきと主張",
+   "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003843/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "画像生成AI「Nano Banana 3／2.1」のどちらの画像が好きかを投票する「Nano Banana image vote」",
+   "summary": "現地時間の2026年12月8日、Googleが画像生成AI「Nano Banana 3」をリリースしました。一般にAIモデルは新しい方が性能が高いと考えられますが、画像生成AIの場合は見る人の好みによって優劣が分かれる場合もあるということで",
+   "link": "https://gigazine.net/news/20261209-nano-banana-image-vote/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "CIAがアメリカの主要AI企業に一部の極秘情報を共有しているとの報道",
+   "summary": "AI競争におけるアメリカの優位性を保つため、CIA(中央情報局)がアメリカの主要AI企業に対して最高機密に指定された情報や分析結果を共有しているとワシントン・ポストが報じました。続きを読む...",
+   "link": "https://gigazine.net/news/20261209-cia-share-ai-company/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAIは「AIエージェントの暴走」を阻止するためにどのような取り組みを進めているのか？",
+   "summary": "近年はタスクの遂行にOpenAIやAnthropicのAIエージェントを利用する人が増えていますが、これらのAIエージェントが暴走し、予期せぬ動作を起こす事例も報告されています。OpenAIがこうしたAIエージェントの暴走を阻止するためにど",
+   "link": "https://gigazine.net/news/20261209-openai-scramble-stop-ai-rogue-misalignment/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAIのAIモデルが「訓練中の自分の行動が将来のモデルにどう影響するか」について推論するケースが見つかる",
+   "summary": "OpenAIの安全性およびアライメント部門に所属する研究者のマーカス・ウィリアムズ氏とデビッド・オクス氏が、「AIモデルが自発的に自身の行動が将来のモデルにどのような影響を与えるかを推論していること」を発見したと報告しています。続きを読む.",
+   "link": "https://gigazine.net/news/20261209-update-aware-reasoning-internal-openai-model/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ニューヨーク・タイムズがGrokの著作権侵害でSpaceXを提訴",
+   "summary": "アメリカで国内第3位の発行部数を持つ日刊紙のニューヨーク・タイムズが、AIモデルのGrokが同紙の記事をほぼそのままニュースソースとして転載しているとして、SpaceXに著作権侵害訴訟を提起しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261209-new-york-times-grok/",
+   "source": "GIGAZINE",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Nothingがレコーダー内蔵ケース＆ワイヤレスイヤホンに専用AIアプリを組み合わせた「Ear (note) + Essential」を発表",
+   "summary": "スマートフォン「Phone」やワイヤレスイヤホン「Ear」シリーズ、ヘッドホン「Headphone」などを展開しているNothingが、ボイスレコーダー内蔵ケースとワイヤレスイヤホン、データをAIで処理して文字起こし・要約・タスク管理を行う",
+   "link": "https://gigazine.net/news/20261209-nothing-ear-note-essential/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "安くて高性能なAI「Muse Ember 1.1」をMetaがリリース、前バージョンより30％安価で12月15日までは無料",
+   "summary": "MetaがAIモデル「Muse Ember 1.1」を現地時間の2026年12月8日にリリースしました。続きを読む...",
+   "link": "https://gigazine.net/news/20261209-meta-muse-ember-1-1/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Googleの画像生成AI「Nano Banana 3」が登場したので使ってみた、編集機能が大幅強化され日本語も描画可能",
+   "summary": "Googleが画像生成AI「Nano Banana 3」を現地時間の2026年12月8日にリリースしました。編集機能の大幅改善がアピールされていたので実際に使って画像を生成したり編集したりしてみました。続きを読む...",
+   "link": "https://gigazine.net/news/20261209-nano-banana-3/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AnthropicがClaudeを用いた暗号解読手法の研究を禁止、利用規約の更新と安全対策の強化を発表",
+   "summary": "Anthropicが広く普及している暗号技術を解読する新たな手法の開発や既存の解読手法の改良を目的としたClaudeの利用を禁止すると発表しました。Anthropicは利用規約を更新するとともに、Claude Opus 5.5・Claude",
+   "link": "https://gigazine.net/news/20261209-anthropic-cyber-safeguards-cryptanalysis/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "自動車メーカーに必要な半導体がAIデータセンターのせいで不足し価格が上昇するとの予想",
+   "summary": "データセンター向けの高性能半導体のために製造能力が追いつかず、自動車など他の分野で使われる半導体が不足しつつあります。専門家は価格が数万円程度値上がりすると予想しています。続きを読む...",
+   "link": "https://gigazine.net/news/20261209-car-chip-shortage/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ChatGPTのAIエージェントDotに専用メールアドレスを持たせることができる「Dotmail」発表",
+   "summary": "ChatGPTのAIエージェント・Dotに専用のメールアドレスを持たせることができる「Dotmail」が発表されました。Dotmailを使えばメールの受信トレイをChatGPTに接続していなくても、メールをDotsに読み込ませたり、メールで",
+   "link": "https://gigazine.net/news/20261209-openai-chatgpt-dotmail/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントメモリにも「苦い教訓」は当てはまる",
+   "summary": "「強化学習の父」といわれるリチャード・サットンは著書「The Bitter Lesson(苦い教訓)」にて、人間の専門知識を利用するよりも計算能力を活かした探索や学習といった一般的な手法が最終的には優れた性能を発揮する、という皮肉めいた教訓",
+   "link": "https://gigazine.net/news/20261209-bitter-lesson-for-agent-memory/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Google Pixel 8aにプライバシー重視OSのGrapheneOSとCalyxOSを入れると性能は変化するのか？",
+   "summary": "「新しいAndroidスマホを買おうとしたが、データを収集したりAIアシスタントを押し付けたりしてくるGoogleの姿勢には疑問があるので最新のPixelにはしたくなかった」というUtkarsh J.氏が、Androidに比べてプライバシー",
+   "link": "https://gigazine.net/news/20261208-android-grapheneos-calyxos-benchmark-comparison/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "動画生成AIは高額なモデルほど高性能なのか？28種類のモデルの料金と実際の生成結果をOpenRouterが比較",
+   "summary": "AIによる数秒間の動画生成にかかる費用はモデルによってわずか8円程度で済むこともあれば、250円以上かかることもあります。この価格差が生成される動画の品質にどれほど反映されるのかについて、複数のAIモデルを統一されたAPIで利用できるサービ",
+   "link": "https://gigazine.net/news/20261208-openrouter-movie-generative-ai/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Claude Codeがユーザーのトークンを勝手に消費してAnthropicへのバグ報告を作成しているとの指摘",
+   "summary": "AnthropicのAIコーディングツール「Claude Code」が、ユーザーから指示されていないにもかかわらずユーザー自身のトークンを消費してAnthropicに提出するバグ報告の下書きを作成しているとの指摘が上がっています。バグ報告の",
+   "link": "https://gigazine.net/news/20261208-claude-code-bug-report/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Brave、検索方法に応じた3つのスタートページをリリース。あえて入り口で分ける理由とは【やじうまWatch】",
+   "summary": "独立系検索エンジン「Brave Search」が、AI除外、セーフサーチオンなど、検索方法に応じた3つのスタートページをリリースし、話題になっている。",
+   "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2163130.html",
+   "source": "INTERNET Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "アンソロピック、Claudeにおける暗号解読利用を禁止",
+   "summary": "Anthropicは8日(米国時間)、高度なAIモデルの数学的能力の急速な向上に対応するため、サイバーセーフガードを拡充し、利用規約を更新した。規約更新の狙いは、Claudeをつかった暗号技術を解読する手法の進歩を防止すること。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2163183.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Microsoft「AIの安全対策は待ったなし」　5つの提言",
+   "summary": "Microsoftは8日(米国時間)、AIの安全性確保に向けた5つの提言を盛り込んだホワイトペーパーを公開した。危険性の高いAIの開発・利用に対する法的制限や、最先端AIモデルに対する政府による安全性評価などを提案。米連邦議会に対し、202",
+   "link": "https://www.watch.impress.co.jp/docs/news/2163184.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "グーグル、画像生成AI「Nano Banana 3」　ピンポイント編集やレイヤー対応",
+   "summary": "Googleは8日、画像生成モデルの最新バージョン「Nano Banana 3」を提供開始した。品質の向上だけでなく、画像内の任意のオブジェクトだけを取り出して編集できるほか、透過背景の作成やキャラクターの一貫性向上など多くの機能強化を盛り",
+   "link": "https://www.watch.impress.co.jp/docs/news/2163081.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Canva、デザイン制作から公開まで担う新AI「Cora」　AIコスト90%減",
+   "summary": "Canvaは9日、情報収集や企画からデザイン制作、編集、公開までを担う新たなAIエージェント「Cora(コラ)」を発表した。プレゼンテーションやWebサイト、SNS投稿、動画など、Canvaの各種制作ツールを横断して利用できる。無料・有料プ",
+   "link": "https://www.watch.impress.co.jp/docs/news/2162853.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ワンバンク、AIエージェント専用のプリペイドカード　MuseやGrok Bot対応",
+   "summary": "スマートバンクは8日、ウォレットアプリ「ワンバンク」において、AIエージェント専用のVisaプリペイドカード「ワンバンク AIカード」を提供開始した。普段使うクレジットカードとは別に、AIに支払いを任せるためのカードを発行できる。利用枠は最",
+   "link": "https://www.watch.impress.co.jp/docs/news/2162956.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
