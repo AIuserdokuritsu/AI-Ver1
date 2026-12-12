@@ -1,0 +1,235 @@
+{
+ "date": "2026-12-12",
+ "groups": [
+  {
+   "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+   "summary": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、A",
+   "link": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 2,
+   "others": [
+    {
+     "source": "Impress Watch",
+     "link": "https://www.watch.impress.co.jp/docs/news/2164298.html"
+    }
+   ]
+  },
+  {
+   "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
+   "summary": "成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
+   "summary": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業",
+   "summary": "",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
+   "summary": "TOPPANは、システムのライフサイクル全体を支援するAI活用セキュリティ対策ソリューションを提供開始した。開発時の脆弱性診断から運用監視、インシデント対応まで5つのメニューを展開する。",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
+   "summary": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向",
+   "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　デンマーク2.5万人対象、2025年の調査",
+   "summary": "米シカゴ大学とデンマークのコペンハーゲン大学に所属する研究者らが2025年5月に発表した論文「Still Waters, Rapid Currents: Early Labor Market Transformation Under Gen",
+   "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "キヤノンフォトコン入賞作に“AI疑惑”→公式が否定する事態に　「中傷控えて」",
+   "summary": "キヤノンマーケティングジャパンは、「第60回キヤノンフォトコンテスト」の入賞作品について、生成AIを利用したものではないとする声明を出した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003949/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
+   "summary": "Metaは、中小企業向けAI機能「Muse for Small Business」にAdobeなど7社のサービスと連携するコネクタを発表した。Adobeは米国を皮切りに「Adobe for Muse」を提供し、PhotoshopやAcrob",
+   "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1",
+   "summary": "Artificial Analysisは、MicrosoftのAIモデル「MAI Code 2.1」のコーディング性能が、OpenAIの「GPT-6.2 Astra」並みだと報告した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "タスクフレーミングはClaude Codeの動作を変えるのか？",
+   "summary": "2026年11月下旬、Claudeモデルがコード生成において意図的に非効率な動作をするのではないかという報告が2件ありました。報告を受けてテキサス大学ダラス校のコンピュータサイエンス学准教授であるXinya Du氏らは、AIエージェントであ",
+   "link": "https://gigazine.net/news/20261212-claude-sabotages/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
+   "summary": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。続きを読む..",
+   "link": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "無料で日本語の文章をAIコーディングエージェントに執筆意図と文機能つきで一文ずつ執筆・レビューさせるスキルと閲覧アプリ「tsuzuri」",
+   "summary": "AIに日本語の文章をまとめて書かせると、細かな違和感があってもどこをどう直すべきか伝えて修正させるのに手間がかかります。そこで一文ごとにAIが何を考えて書いたかを確認できる無料のスキルと閲覧アプリ「tsuzuri」を導入し、AIコーディング",
+   "link": "https://gigazine.net/news/20261212-tsuzuri/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Windows・macOS・LinuxでローカルとクラウドのAIを使い分け会議の文字起こし・複数話者認識・音声文字入力・音声や動画ファイルの書き起こしができるオープンソースアプリ「OpenWhispr」",
+   "summary": "音声文字入力・会議の文字起こし・録音ファイルのテキスト化を1つのアプリで完結させたい場合、課金やプライバシーが課題になります。そこで、Windows・macOS・Linuxで無料で利用でき、ローカルとクラウドのAIを切り替えて複数話者認識に",
+   "link": "https://gigazine.net/news/20261211-openwhispr/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "小型かつ高性能なエージェント対応AIモデル「ZAYA1.5-8B-Diffusion」が登場",
+   "summary": "アメリカに拠点を置くAI企業のZyphraがAIモデル「ZAYA1.5-8B-Diffusion」を公開しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261211-zaya1-5-8b-diffusion/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Googleのスマートグラス「Google Intelligent Eyewear」販売開始、実物はどんな感じか？",
+   "summary": "GoogleがSamsungやメガネブランドのGentle Monster、Warby Parkerと共同で開発したスマートグラス「Google Intelligent Eyewear」が2026年12月10日に発売されました。AIアシスタ",
+   "link": "https://gigazine.net/news/20261211-google-intelligent-eyewear-reviews/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ChatGPTは電気と水をどれくらい消費するのか？",
+   "summary": "OpenAIが「AIが質問に答えるためにどれほどの水と電力が必要なのか？」について調査し、その結果を公表しています。続きを読む...",
+   "link": "https://gigazine.net/news/20261211-how-much-water-electricity-ai-use/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」をリリース、日本語対応でノイズに強い",
+   "summary": "Googleが文字起こしAI「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を現地時間の2026年12月10日にリリースしました。Gemini Audioシリーズの一部として新たな命名規則を適",
+   "link": "https://gigazine.net/news/20261211-google-gemini-transcribe/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "画像・動画・テキスト・音声をすべてコードで生成して1つのSVGファイルにまとめられるAI「Qwen-SVG」をAlibabaが発表",
+   "summary": "中国のAlibabaのAI開発チームであるQwenチームが、画像や動画、テキスト、音声をすべてコードとして生成するAI「Qwen-SVG」を発表しました。Qwen-SVGは異なる種類のメディアを1つのSVGファイルにまとめることが可能で、生",
+   "link": "https://gigazine.net/news/20261211-qwen-svg/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Google DeepMindが細胞の動作を予測できるAI「AlphaFold Kinome」を発表",
+   "summary": "現地時間の2026年12月10日、AI研究開発組織であるGoogle DeepMindが、キナーゼがタンパク質のオンオフを切り替えて細胞の意思決定を調整する仕組みを予測し、疾患の理解を深めるのに役立つAI「AlphaFold Kinome」",
+   "link": "https://gigazine.net/news/20261211-alphafold-kinome/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Kindle本1万冊以上が最大75％OFF！　Amazonでクリスマスセール実施中　「Gemini完全マニュアル」が1069円など",
+   "summary": "Amazon.co.jpでは現在、12月24日までの期間限定で「Kindle本 クリスマスセール」を開催中だ。1万冊以上の電子書籍が最大75％OFF。コンピュータ・IT関連書籍なども多数ラインアップされている。",
+   "link": "https://internet.watch.impress.co.jp/docs/shopping/2163893.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ChatGPTとCodex、1回利用での電力消費は「テレビ15秒分」 OpenAIが調査",
+   "summary": "OpenAIは9日、AIが質問に答えるために「どれほどの水と電力を使うのか」を調査した結果を発表した。ChatGPTとCodexが1件の質問への回答に使う電力は、中央値で0.33ワット時(テレビ約15秒分)という。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2164275.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Museにアドビの画像編集・PDF機能 Photoshopで明るさ調整",
+   "summary": "アドビは11日、MetaのAIエージェント「Muse」向けに、画像編集やPDF作成ができるコネクタ「Adobe for Muse」を米国で提供開始したと発表した。今後、ほかの地域にも順次展開する予定。あわせて、Microsoft Copil",
+   "link": "https://www.watch.impress.co.jp/docs/news/2164066.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "アンソロピック、常時稼働AI「Claude Duet」一般提供　日本でも利用可能",
+   "summary": "Anthropicは10日(米国時間)、仕事向けの自律型AIエージェント「Claude Duet」の一般提供を開始した。リサーチプレビューを終了し、日本を含む150カ国以上で利用可能になった。対象はPro(20ドル/月)、Max(110ドル",
+   "link": "https://www.watch.impress.co.jp/docs/news/2164081.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "グーグル、8時間の録音を文字起こしできる「Gemini Transcribe 1」",
+   "summary": "Googleは10日(米国時間)、音声文字起こし向けの新たなAIモデル「Gemini Transcribe Live 1」と「Gemini Transcribe 1」を発表した。リアルタイムの音声文字起こしと、録音済み音声の一括文字起こしに",
+   "link": "https://www.watch.impress.co.jp/docs/news/2164059.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
