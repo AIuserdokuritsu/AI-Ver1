@@ -1,0 +1,284 @@
+{
+ "date": "2026-12-14",
+ "groups": [
+  {
+   "title": "Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
+   "summary": "現業部門の従業員が、AIで自部署の仕組みを作れるようにするには、どうすればよいのか。「Gem」から「スキル」への移行にどう備えるか。こうした疑問に答える資料の無料提供を、AIworkerが始めた。その中身とは。",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？",
+   "summary": "マルチベンダーのAIエージェント活用にはガバナンスが十分に効いていることが大前提だ。権限逸脱や情報漏えい、予算超過などの「新たな経営リスク」を防ぐためにどうすればよいか。アクセンチュアのAI事業責任者である保科学世氏に聞いてみた。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIが性能を確かめながらCADを修正",
+   "summary": "FAIは、構造設計向けAIエージェント「Φ-DesignAgent」について発表した。既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返し、設計要件を満たす複数の設計案を生成する。製法ごとの制約を考慮した編集可能なC",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「Instagram」「Muse」などで障害か　不具合の報告相次ぐ",
+   "summary": "米Metaが提供する「Instagram」やAIサービス「Muse」などで不具合が生じているとの報告が、12月14日午後1時ごろからX上で相次いでいる。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/",
+   "source": "ITmedia AI+",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか　法人向けAIクラウド「PFCP」停止",
+   "summary": "開発者向けシステムのアカウントが第三者に不正取得され、情報を窃取されたという。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "生成AIの影響が大きい職種、初任給が11%減……中途も　転職も減り、賃金交渉で企業側有利　米国雇用データ分析",
+   "summary": "スペインのナバーラ大学などに所属する研究者らが発表した論文「The Wage Effects of Generative AI *」は、生成AIの影響を受けやすい（曝露度が高い）職種で、ChatGPT公開後に賃金や転職行動がどう変化したかを",
+   "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開",
+   "summary": "OpenAIは、GitHubの「openai/math」リポジトリを更新し、「拡張リーマン予想」や「abc予想」「シャヌエル予想」などを証明したとする論文原稿12本と、Leanによる形式化資料を追加した。未公開の社内AIモデルが「算術的テン",
+   "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ　第三者機関の性能評価は",
+   "summary": "OpenAIのプロダクト責任者、ティボー・ソティオ氏（通称Tibo）は自身のXで、「GPT-6.3 Astra」をlowかmediumで使うよう勧めた。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」",
+   "summary": "Anthropicは、180カ国のClaudeユーザー約49万人を対象にした大規模AIインタビュー調査の結果を公開した。Anthropicに望むことでは、北米や欧州、東アジアで「より安全なAI」が最多だった一方、アフリカや中南米では料金引き",
+   "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AVEVAが産業用AIビジョンを発表、自動車やデータセンター4分野への参入強化",
+   "summary": "AVEVAは事業戦略と産業用AIビジョンを発表した。データ基盤CONNECTを軸に、BASFのプラント自律運転などの事例を紹介。日本市場では2027年に向け、食品やデータセンターなど新規4領域への注力を進める。",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news027.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "経産省「日本の競争力を決める」――5年後、10年後の“差”を生むものとは",
+   "summary": "AI時代、日本の競争力をどう伸ばせばよいのか。経産省の担当者が「5年、10年後の競争力を決める」「競争力の大きな差になる」と語ったものとは。",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/14/news017.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【12月第2週のAIニュース】Gemini agent法人展開など実務直結のAI更新まとめ",
+   "summary": "2026年12月第2週は、複数ツールを横断して業務を代行するGoogle Cloudの「Gemini agent」が展開を開始した他、チームで共同操作できるCursorのクラウドエージェントなどが登場した。日本語対応した「Sheets ca",
+   "link": "https://kn.itmedia.co.jp/kn/article/2612/14/2000003958/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+   "summary": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（",
+   "link": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントを悪用してマルウェアを実行させる攻撃が拡散中、わずか44分間で345件のGitHubリポジトリが改ざんされる",
+   "summary": "AIコーディングツールが読み込む設定ファイルを改ざんし、マルウェアを実行させる攻撃「AI Hulud」がセキュリティ企業のAIRによって報告されました。Claude CodeやGemini CLI、Cursor、Visual Studio ",
+   "link": "https://gigazine.net/news/20261214-ai-hulud/",
+   "source": "GIGAZINE",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAI元CTOの企業がベースモデル「Inkling 2 Mini Base」を公開、ファインチューニング前の基盤モデルで独自の学習技術を試せる",
+   "summary": "OpenAIの元CTOであるミラ・ムラティ氏が設立したAI企業のThinking Machines Labが、ベースモデル(基盤モデル)「Inkling 2 Mini Base」を現地時間の2026年12月11日に公開しました。続きを読む.",
+   "link": "https://gigazine.net/news/20261214-inkling-2-mini-base/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAIがAIで数学の難問「ABC予想」「シャヌエル予想」「拡張リーマン予想」を証明したとする論文を公開、e＋πはやはり超越数なのか",
+   "summary": "OpenAIが2026年12月12日、社内のAIモデルを使って数学の難問として知られる「ABC予想」や「拡張リーマン予想」などを証明したとする論文を公開しました。今回の研究には、OpenAIが2026年11月に行列乗算の計算量に関する難問を",
+   "link": "https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "NVIDIAのAIチップがMegaspeed経由で中国に密輸されていると分析した組織が「これは氷山の一角に過ぎない」と語る",
+   "summary": "アメリカは最先端のAIチップが中国に渡ることを規制することでAI開発競争を優位に進めようとしていますが、中国はさまざまな手でNVIDIAの最新AIチップを密輸しており、この疑惑の中心にいるのがシンガポールの企業であるMegaspeedです。",
+   "link": "https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「サイバーセキュリティの観点でAIは長期的には防衛側有利に働く」とAnthropicが主張",
+   "summary": "AIの性能向上によってソフトウェアなどの脆弱性の報告数が劇的に増加しています。こうした状況は攻撃者に悪用されかねないと危惧するところですが、Anthropicは「長期的には防衛側有利に働く」と主張しています。続きを読む...",
+   "link": "https://gigazine.net/news/20261214-anthropic-ai-transition-defenders-advantage/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "DeepSeek-V4.1-Flashをサイバー防御向けに強化学習したモデル「Forge-cyber-1」が登場、OpenAIやGoogleの最先端モデルに並ぶ性能",
+   "summary": "AI企業のFireworksが、「オープンモデルをトレーニングすることで柔軟性の高い脆弱(ぜいじゃく)性修正モデルを開発する」という概念を実証するため、「DeepSeek-V4.1-Flash」追加学習を施したモデル「Forge-cyber",
+   "link": "https://gigazine.net/news/20261214-forge-cyber-1/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ローカルで実行可能な音楽生成AI「ACE Music v1 Flash」が登場したので使ってみた、商用モデルを超える性能で日本語ボーカル付き楽曲を数秒で作成可能",
+   "summary": "PCでローカル実行可能な音楽生成AI「ACE Music v1 Flash」が日本時間の2026年12月12日に公開されました。無料で使えるオープンウェイトモデルでありながら商用モデルを上回る性能を発揮するとのこと。実際に使ってみたら短時間",
+   "link": "https://gigazine.net/news/20261214-ace-music-v1-flash/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Googleが電力網の効率化のためのAI「CANOS-PST」と「CANOS-Switch」を発表",
+   "summary": "送配電網では電力を各所へ適切に振り分けるという作業が行われていますが、この作業には多大なコストがかかります。これを効率化するというAIモデル「CANOS-PST」と「CANOS-Switch」をGoogle DeepMindが発表しました。",
+   "link": "https://gigazine.net/news/20261214-google-canos-pst-switch/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIが日常タスクにどれだけ役立つかを測定するベンチマーク「PSIVal」をMetaが発表、数年にわたって持続するタスクでの性能を測定可能",
+   "summary": "個別のタスクを数カ月から数年かけて実行することを想定したベンチマーク「PSIVal」をMetaが発表しました。住宅の購入、親の介護、転職といった長期間考える必要があるタスクをAIエージェントがどれだけこなせるかを測定できます。続きを読む..",
+   "link": "https://gigazine.net/news/20261214-meta-psival/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Seagateの2027年分のHDDが早くも完売、値上げを繰り返しても需要は衰えず",
+   "summary": "大手ストレージメーカーのSeagateが2027年に生産を予定しているデータセンター向けHDDの供給枠がすでに埋まっていることが明らかになりました。AIの普及に伴うストレージ需要の拡大を背景にHDDの供給不足が長期化しており、Seagate",
+   "link": "https://gigazine.net/news/20261214-seagate-hdd-run-out/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIでアルツハイマー病の研究論文約1万4700本を調査したら著名な17の研究グループによる画像の使い回しが発覚",
+   "summary": "アルツハイマー病に関する約1万4700本の研究論文に掲載された約8万6000枚の画像をAIなどを用いて分析した結果、論文の被引用数を基準に選ばれた上位200の研究グループのうち17グループで画像の使い回しが見つかったと、NASAの元エンジニ",
+   "link": "https://gigazine.net/news/20261214-reused-data-alzheimers-papers/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "GoogleのAI生成コンテンツ検出ツール「SynthID Detector」がC2PAに対応、画像や動画の作成元・編集履歴も確認可能に",
+   "summary": "Googleが2026年12月10日、AIで生成されたコンテンツを検出するツール「SynthID Detector」をアップデートしました。従来の電子透かしによるAI生成コンテンツの検出に加え、画像・動画・音声の作成元や編集履歴などを記録す",
+   "link": "https://gigazine.net/news/20261214-contents-credentials-google-synthid-detector/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "NVIDIA製AIサーバー「B300」の価格が中国の闇市場で高騰し4億円台に、アメリカによる規制の影響を受け",
+   "summary": "中国への輸出が制限されているNVIDIA製のAI用途向けサーバー・B300が、アメリカによる規制の影響を受けて入手が難しくなり、闇市場で270万ドル(約4億3500万円)もの高値に達していると報じられています。続きを読む...",
+   "link": "https://gigazine.net/news/20261214-nvidia-chip-prices-in-china-black-market/",
+   "source": "GIGAZINE",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Anthropicが世界中の50万人に「AIは生活を変えたか？」「AI開発企業に何を望むか？」などを聞いた調査結果を公開",
+   "summary": "AI企業のAnthropicが、180か国の約50万人の人々に「AIが生活をどのように変えているか」「AIを開発する企業に何を望んでいるのか」を調査した結果の「Your thoughts on AI」を公開しています。続きを読む...",
+   "link": "https://gigazine.net/news/20261213-anthropic-thoughts-ai/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "旧世代OS風のGUIなのにAIエージェント対応なLinuxデスクトップ環境「Olo Desktop」",
+   "summary": "LinuxではGNOMEやKDEなど自分好みのデスクトップ環境を選択できます。「Olo Desktop」は1990年代のOS「BeOS」の精神的後継システムとして開発されたLinuxデスクトップ環境で、旧世代OS風の見た目でありながら「Ru",
+   "link": "https://gigazine.net/news/20261213-olo-desktop/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Googleが「中国AI企業へのデータ提供疑惑」のデータラベリングスタートアップ・Mercorとの業務提携を一時停止",
+   "summary": "大手AI企業のGoogleが、AIの学習・評価用データを提供する「Mercor」との業務提携を一時停止したことが明らかになりました。この背景にはMercorが中国の主要AI研究所にもデータを販売しているという疑惑があります。続きを読む...",
+   "link": "https://gigazine.net/news/20261213-google-paused-work-with-mercor/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「スマートカメラで撮った映像は当社が利用可能」極端すぎる利用規約、批判を受け撤回【やじうまWatch】",
+   "summary": "スマートカメラで撮影したあらゆる映像について、AIトレーニングへの利用を含む利用権をメーカーに付与するという利用規約が物議を醸している。",
+   "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2164427.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【西田宗千佳のイマトミライ】AIの「元ネタ」を測る「貢献度判定」　ソニーコンテンツ制作新技術",
+   "summary": "ソニーグループには「STEF」と呼ばれるイベントがある。Sony Technology Exchange Fairの略で、社内・グループを横断した技術交流会である。",
+   "link": "https://www.watch.impress.co.jp/docs/series/nishida/2164379.html",
+   "source": "Impress Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
