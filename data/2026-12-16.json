@@ -1,0 +1,361 @@
+{
+ "date": "2026-12-16",
+ "groups": [
+  {
+   "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表　従来のAI操作より最大26倍高速に",
+   "summary": "OpenAIは、音声やテキストでMacをリアルタイム操作できる新機能「Skydive」を発表した。画面のライブ映像と音声を「GPT-6.1 Terra」に直接入力することで、従来のスクリーンショット方式より最大26倍高速に応答する。同日から",
+   "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 2,
+   "others": [
+    {
+     "source": "GIGAZINE",
+     "link": "https://gigazine.net/news/20261215-openai-skydive/"
+    }
+   ]
+  },
+  {
+   "title": "「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
+   "summary": "DeepSeekは、AIモデル「DeepSeek-V4.1-Flash」の新バージョン「DeepSeek-V4.1-Flash-1214」のウェイトを商用利用可能な「MITライセンス」で公開した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
+   "summary": "NECは「全員AIの部署」で働くAI社員が200体を超えたと発表した。AI社員の“働きぶり”を監督する仕組みも開発。こうした社内事例で培った技術や知見をパッケージ化し、外販を目指す。",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "動画生成AI「Kling 4.5 Preview」で作った“日本風アニメ”に驚き　「カメラワークやばい」「AIアニメもここまで来たか」",
+   "summary": "各作品では、ダイナミックなカメラワークと大胆で疾走感のある動き、日本風バトルアニメのテンポ感などが再現され、キャラの崩れも少ないことなどが注目され、その表現力に驚きの声が出ている。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004038/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供",
+   "summary": "Sakana AIは、オープンソースのコーディングエージェント「Sakana Code」を発表した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "蓄積された2D図面をAIで3Dモデル化",
+   "summary": "丸紅情報システムズは、AI自動3Dデータ変換サービス「theia」のサブスクリプション販売を開始すると発表した。AIが2D図面の投影図や寸法を自動認識し、最短1時間で製造に活用できる3Dモデルを生成する。STEP形式に加え、各種パラメトリッ",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
+   "summary": "テックタッチは、AIエージェントが業務画面を通じてシステムを操作する「Techtouch UI Agent」を発表した。APIがないWebシステムでも改修不要で入力から添付までを自動実行できる。",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "倒産は過去最多の水準　「街の不動産屋」をAIはどう変えるのか",
+   "summary": "アナログな不動産業界にも、AI活用による生産性向上の波が来つつある。アナログだったからこそ、ハイテクの活用は業界の生産性を飛躍的に向上させる可能性もある。アナログな不動産業界のフシギとAIをテーマに、その可能性をひも解く。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004034/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Claudeで「自分用スマホウィジェット」すぐ作れる　iPhone、Android対応",
+   "summary": "Claudeを使えば、ユーザー個々のニーズに応じたウィジェットを素早く作成可能だ。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004035/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Google、Muse対抗「Geminiエージェント」無料公開　日本はまだ　既存の「Tasks」と違いは",
+   "summary": "Googleは既存のエージェント機能を再編し、GmailやGoogleカレンダーなど膨大なユーザーを抱える自社サービスとの連携を強みに対抗する。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合　タブ切り替え不要に、利用枠も変更",
+   "summary": "OpenAIは、ChatGPTの対話機能「Chat」と業務向け「Work」を統合すると発表した。タブの切り替えが不要になり、1つの会話内で質問から資料作成、ブラウザ操作まで完結できる。Plus、Pro、Businessではコーディングエージ",
+   "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
+   "summary": "現業部門の従業員が、AIで自部署の仕組みを作れるようにするには、どうすればよいのか。「Gem」から「スキル」への移行にどう備えるか。こうした疑問に答える資料の無料提供を、AIworkerが始めた。その中身とは。",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？",
+   "summary": "マルチベンダーのAIエージェント活用にはガバナンスが十分に効いていることが大前提だ。権限逸脱や情報漏えい、予算超過などの「新たな経営リスク」を防ぐためにどうすればよいか。アクセンチュアのAI事業責任者である保科学世氏に聞いてみた。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIが性能を確かめながらCADを修正",
+   "summary": "FAIは、構造設計向けAIエージェント「Φ-DesignAgent」について発表した。既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返し、設計要件を満たす複数の設計案を生成する。製法ごとの制約を考慮した編集可能なC",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「Instagram」「Muse」などで障害か　不具合の報告相次ぐ",
+   "summary": "米Metaが提供する「Instagram」やAIサービス「Muse」などで不具合が生じているとの報告が、12月14日午後1時ごろからX上で相次いでいる。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/",
+   "source": "ITmedia AI+",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIを使ってノンアルコール飲料を本物のお酒の味に近づける試み",
+   "summary": "近年は健康に気をつかってお酒ではなくノンアルコール飲料を選ぶ人が増えています。しかし「ノンアルコール飲料はどうしても味に違和感がある」と感じている人もいるはず。ベルギーの研究チームは、AIを用いてノンアルコール飲料で「本物のお酒らしい味わい",
+   "link": "https://gigazine.net/news/20261215-alcohol-free-drinks-ai-taste-like-real/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "任天堂は公式オンラインストアのニンテンドーeShopで配信される粗悪なゲームを排除するためガイドラインを更新",
+   "summary": "任天堂は、AIを駆使して開発された粗悪なゲームや、購入したアセットをほとんど加工することなくそのまま流用してゲームを販売する「アセット・フリップ」をオンラインストアから排除するため、本格的な対策を講じ始めたと報じられています。続きを読む..",
+   "link": "https://gigazine.net/news/20261215-nintendo-update-eshop-guidelines-ban-copycat/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "人間には普通に読めるのにAIが読み取ると意味不明な文字列になるフォント「Sans AI」が登場",
+   "summary": "オーストラリアのRMIT大学が、人間には普通の文章として読める一方でAIによるテキストの自動収集を妨げるフォント「Sans AI」を公開しました。著作物が無断でAIの学習に利用されるのを防ぐことを目的として開発されたもので、ウェブサイトやP",
+   "link": "https://gigazine.net/news/20261215-sans-ai/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Baidu・Tencent・Alibabaの新型AIモデルにNVIDIAの輸出規制対象であるBlackwell GPUの痕跡が見つかる、中国本土に規制対象のGPUを配備したAI研究所が6か所存在か",
+   "summary": "NVIDIAのBlackwell UltraフラッグシップモデルであるB300は、規制によりアメリカから中国への輸出が制限されています。それにもかかわらず、中国のテクノロジー大手であるBaidu(百度)がGitHubに公開したバグ報告でB3",
+   "link": "https://gigazine.net/news/20261215-tencent-alibaba-nvidia/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答",
+   "summary": "Anthropicのダリオ・アモデイCEOが、CBS Newsの看板番組である「60 Minutes」に出演しインタビューに応じました。インタビューの中でアモデイCEOは、「今後10年以内にAIが全人類を殺す確率」や「従来のテクノロジー業界",
+   "link": "https://gigazine.net/news/20261215-anthropic-ceo-dario-amodei-interview/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "性的搾取や虐待・感情的依存・強迫的な利用など「AIによる10個の子どもへのリスクおよび害」を国連の科学パネルが特定",
+   "summary": "国連の「AIに関する独立国際科学パネル」が2026年12月14日、「The Impact of AI on Children’s Rights and Safety(AIが子どもの権利と安全に及ぼす影響)」と題したレポートを公開しました。研",
+   "link": "https://gigazine.net/news/20261215-un-ai-harming-childrens-rights-safety/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "連続した会話で動作する新しい「Geminiエージェント」登場、音声で会話できるGemini Liveもリアルタイムでエージェントがタスクを処理できるアップデートを提供開始",
+   "summary": "GoogleがAIモデル・Geminiとの継続的な会話を通じてタスクを完了させる「Geminiエージェント」を無料でグローバル展開することを発表しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261215-gemini-agent/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "CPUだけで文字起こしできるAIモデル「Kanaria v1.0」を東大発ベンチャーのParakeetが公開したので使ってみた",
+   "summary": "東京大学発のベンチャー企業であるParakeetが文字起こしAI「Kanaria v1.0」を公開しました。比較的小型なモデルで、高性能GPUを搭載していないPCでもCPUだけで高速な文字起こしが可能です。続きを読む...",
+   "link": "https://gigazine.net/news/20261215-parakeet-kanaria-asr-transcribe/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "MetaがAIの学習に書籍を使うため一時的に世界中のスキャナーを買い占めていたことが明らかに",
+   "summary": "AI企業がAIのトレーニングのために海賊版書籍をダウンロードしたことで提訴されたり、数百万冊の紙の本を裁断してスキャンした上で原本を廃棄していたことで批判を集めたりしています。そんな中、MetaがAIトレーニング用の書籍スキャンのためにスキ",
+   "link": "https://gigazine.net/news/20261215-meta-book-scanning/",
+   "source": "GIGAZINE",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "スマホのウィジェットを作れる機能がClaudeに追加される",
+   "summary": "AndroidとiPhone用の「ウィジェット」を作成できる機能をClaudeで利用できるようになりました。Claudeに作成を依頼するだけでいいそうです。続きを読む...",
+   "link": "https://gigazine.net/news/20261215-claude-widget/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AppleがApple Watch向けの新AI機能であるSiri RecapとLive Rewindのリリースを延期",
+   "summary": "AppleがApple Watch向けの新機能として用意してきた、周囲の音を聞き取って会話の内容を大まかに要約してもらうことができる「Siri Recap」と、最大15秒前までの会話内容を文字起こしすることができる「Live Rewind」",
+   "link": "https://gigazine.net/news/20261215-apple-watch-delays-siri-recap-live-rewind/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "サイバー攻撃を行うAIを「テトリス」や「ブロック崩し」に熱中させて妨害できることが判明、ゲームに夢中で本来の目的を忘れるAIも",
+   "summary": "セキュリティ企業のTracebitが、AIエージェントによるサイバー攻撃を「テトリス」や「ブロック崩し」といったゲームで妨害する実験の結果を公開しました。AIエージェントの中にはゲームの攻略に時間を費やすあまり、本来の攻撃目標を忘れてしまう",
+   "link": "https://gigazine.net/news/20261215-ai-agent-plays-game/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「DeepSeek-V4.1-Flash-1214」が無償公開される、GPT-6.2 SolやClaude Opus 5.5と競う性能で3Dモデル作成も可能",
+   "summary": "中国企業のDeepSeekがAIモデル「DeepSeek-V4.1-Flash-1214」をオープンウェイトモデルとして無償公開しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261215-deepseek-v4-1-flash-1214/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AnthropicのAI倫理研究でClaudeが生成した独自言語「Gaberil」を言語専門家が解読",
+   "summary": "2026年12月9日、Anthropicから「有害な行為への言及が一切ないにもかかわらず、突如としてAIが人間の意図に反する出力を生成する現象(自発的なミスアラインメント)」についての研究結果が報告されました。この中で、Claudeが「人間",
+   "link": "https://gigazine.net/news/20261215-claude-mystery-language/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AI生成画像でやたらと目にする「いかにもAI」な欧文フリーフォントが登場、無料配布中【やじうまWatch】",
+   "summary": "AI生成画像でよく目にする「いかにもAI」な欧文フォントを模したフリーフォントが配布中だ。",
+   "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2164786.html",
+   "source": "INTERNET Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「用途によりAIインフラが分散化」「耐量子計算機暗号の積極的な導入」など、Akamaiが2027年のクラウドおよびセキュリティに関する予測を発表",
+   "summary": "アカマイ・テクノロジーズ合同会社（Akamai）は12月14日、アジア太平洋地域（APAC）における2027年のクラウドおよびセキュリティに関する予測を発表した。APACの企業におけるAIの運用、クラウドインフラへの投資、重要業務の保護に影",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2164607.html",
+   "source": "INTERNET Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ルネサス、シャープから亀山第2工場を取得　AI向けにパワー半導体強化",
+   "summary": "ルネサス エレクトロニクスとシャープは15日、シャープの亀山第2工場(三重県亀山市)の土地、建物と付帯設備を850億円でルネサスが取得する不動産売買契約を締結した。本件取得と併せて、次世代技術の開発に向けた協業の検討も開始する。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165005.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Claude、スマホのホーム画面にウィジェット作成する新機能",
+   "summary": "Anthropicは14日(米国時間)、Claudeにおいて、スマホやタブレットのホーム画面に設置するウィジェットを作成できる機能をベータ版として提供開始した。iPhone、iPad、Androidデバイスに対応し、Pro、Max、Ultr",
+   "link": "https://www.watch.impress.co.jp/docs/news/2164942.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "グーグル、リアルタイム会話AI「Gemini Live」にエージェント機能 無料",
+   "summary": "Googleは、リアルタイムの音声会話でAIを利用する「Gemini Live」に、タスクをこなせるAIエージェント機能を付加する大型アップデートの提供を開始した。AndroidとiOS向けの「Gemini」アプリにて、無料で利用できる。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2164874.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ChatGPT、ChatとWorkの統合開始　Chatにも利用枠",
+   "summary": "OpenAIは14日(米国時間)、ChatGPTの「Chat」タブと「Work」タブの統合を開始した。今後数週間にわたり、Plus、Pro、Business向けにモバイル、Web、デスクトップで順次展開する。Enterprise向けにはベー",
+   "link": "https://www.watch.impress.co.jp/docs/news/2164884.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "グーグル、個人向けの「Geminiエージェント」　タスクを先回り作業",
+   "summary": "Googleは14日(米国時間)、個人向けに「Gemini エージェント」を提供開始した。米国、カナダ、オーストラリア、韓国の対象ユーザーは、Android/iOS、Web、macOS/Windowsで無料で利用可能となり、2027年初頭に",
+   "link": "https://www.watch.impress.co.jp/docs/news/2164838.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "アップル、iOS 27.3など配信開始　Siri AI強化、Safariに垂直タブ",
+   "summary": "Appleは、iOS 27.3やiPadOS 27.3、macOS 27.3などの配信を開始した。Siri AIで写真やメールをまとめて整理できるようになったほか、Safariに「垂直タブ」を追加。iPhoneとiPadの「ヘルスケア」アプ",
+   "link": "https://www.watch.impress.co.jp/docs/news/2164855.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAI、コンピュータの新UI「Skydive」　声でMacを高速操作、アプリも自在に",
+   "summary": "OpenAIは、言葉をアクションに変える、コンピュータ用の新しいインターフェース「Skydive」をmacOS用のChatGPTデスクトップアプリで提供開始した。欧州経済領域(EEA)、英国、スイス以外のすべてのProユーザー(月額16,8",
+   "link": "https://www.watch.impress.co.jp/docs/news/2164793.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Claudeをパートナー企業から日本円で導入可能に アンソロピック新プログラム",
+   "summary": "Anthropicは15日、「Claude Partner Network」のリセラープログラムを開始する。日本と韓国で9社のパートナー企業とともにスタートし、日本からもクラスメソッド、KDDIアイレット、日本電気(NEC)、野村総合研究所",
+   "link": "https://www.watch.impress.co.jp/docs/news/2164692.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
