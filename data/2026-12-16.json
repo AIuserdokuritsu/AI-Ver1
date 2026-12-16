@@ -2,18 +2,126 @@
  "date": "2026-12-16",
  "groups": [
   {
-   "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表　従来のAI操作より最大26倍高速に",
-   "summary": "OpenAIは、音声やテキストでMacをリアルタイム操作できる新機能「Skydive」を発表した。画面のライブ映像と音声を「GPT-6.1 Terra」に直接入力することで、従来のスクリーンショット方式より最大26倍高速に応答する。同日から",
-   "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
+   "title": "The New York Times、GoogleとAIコンテンツ契約　AI製品に記事を提供",
+   "summary": "The New York Timesは、Googleとの既存の商業提携を拡大し、AIコンテンツ契約を締結したと発表した。ライセンスに基づいて、記事をGoogleのAI製品・サービスに提供する。報道によると、要約・抜粋のリアルタイム表示やテキ",
+   "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
    "source": "ITmedia AI+",
    "category": "bright",
    "count": 2,
    "others": [
     {
      "source": "GIGAZINE",
-     "link": "https://gigazine.net/news/20261215-openai-skydive/"
+     "link": "https://gigazine.net/news/20261216-the-new-york-times-google-expand-relationship-ai/"
     }
    ]
+  },
+  {
+   "title": "AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」",
+   "summary": "業務でAIを利用する組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41％にとどまることがGartnerの調査で分かった。実効性のあるガバナンスを阻む最大の障壁として、組織の44％が挙げたのは技術以外の要素だっ",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善",
+   "summary": "OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供すると発表した。専用メールアドレス宛てに転送やCCで仕事を依頼でき、代理で第三者へのメール送信も可能だ。あわせて回答の「読み",
+   "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営　支出は1社平均80万円弱、利益は？",
+   "summary": "米国ニューヨークを拠点とするAIスタートアップ・The General Intelligence Company of New Yorkに所属する研究者らが発表した論文「Make no mistakes: Autonomous compan",
+   "link": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+   "summary": "Googleは、デスクトップ版「Gemini」アプリの複数の新機能を発表した。Mac版ではPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で開放するほか、米国向けにApple純正アプリ連携を追加。Windows版に",
+   "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Google、判断特化型AI「Gemini Decision 2」発表　料金据え置きで精度向上、処理時間は約4割短縮",
+   "summary": "Googleは、判断特化型AIモデル「Gemini Decision 2」を発表した。テキストや画像、動画などに対応し、料金は入力100万トークン当たり0.1ドルに据え置いたまま精度を高め、処理時間も約4割短縮した。Artificial A",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Google、音楽生成AI「Lyria 4」発表　鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
+   "summary": "Googleは、音楽生成AI「Lyria 4」を発表した。最長5分の高音質楽曲を設計図付きで生成でき、鼻歌や歌声の入力に加え、歌詞や楽器など一部だけの修正や日本語を含む歌詞翻訳にも対応する。Google Flow MusicやGemini ",
+   "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "アクセンチュアが指摘する「既存業務のAI化」の限界　業務をどう“作り直す”？",
+   "summary": "AIを導入しても、業務の進め方が以前のままでは成果は出ない。アクセンチュアが説く「業務そのものの創り直し」とは何か。AI活用の“先”で企業が向き合う課題に迫る。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘　Anthropic、OpenAI、Metaが対処",
+   "summary": "Anthropicは、ロシアの組織がClaudeなどを悪用し、偽の求人で外国人をロシア軍に勧誘していたと発表した。SNS広告で非戦闘職を装って応募者を募り、監視アプリを導入させていたという。OpenAIとMetaも関連活動を調査・停止し、M",
+   "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "NECの「AI社員」、4カ月で約200体に　AI自律型組織をどう統制している？",
+   "summary": "NECは、社内で約200体に増えた「AI社員」を人が統制するセンターの運用を始めた。週次レポートの作成を約40時間から0.5時間に短縮するなどの成果が出る一方、人間が1体ずつ確認し続けることは難しくなったという。AIエージェントの権限や品質",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news027.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "安く速くなるはずのAI開発　なぜ、見積もりが「昨年と変わらない」のか？",
+   "summary": "「AIによってシステム開発は安く速くなる」はずなのに、自社に届く見積もりも納期もこれまでと変わらないのはなぜでしょうか。ITシステムの企画や開発、運用までも丸投げしてきた構図は、なぜ通用しなくなるのか。AI前提の時代に経営層と事業部門、そし",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/09/news006.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIで若手の雇用が「19％減」　DeNAデザイン責任者が語る、生き残る人の条件",
+   "summary": "社員のAI活用度を5段階で評価する独自指標「DARS」を導入し、徹底したAI活用を進めるDeNA。一方で、AIが実務を担うほど若手が手を動かして学ぶ機会は減り、米調査では若手雇用が13％減少したとの分析もある。デザイン部門トップの久田歩統括",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/16/news060.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAI、国家サイバー統括室とセキュリティで協力　AIの悪用動向やゼロデイ脆弱性を共有",
+   "summary": "米OpenAIは、国家サイバー統括室とサイバーセキュリティに関する協力の覚書を結んだと発表した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
   },
   {
    "title": "「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
@@ -70,74 +178,119 @@
    "others": []
   },
   {
-   "title": "倒産は過去最多の水準　「街の不動産屋」をAIはどう変えるのか",
-   "summary": "アナログな不動産業界にも、AI活用による生産性向上の波が来つつある。アナログだったからこそ、ハイテクの活用は業界の生産性を飛躍的に向上させる可能性もある。アナログな不動産業界のフシギとAIをテーマに、その可能性をひも解く。",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004034/",
-   "source": "ITmedia AI+",
+   "title": "自分の自動車を自動運転に変える「openpilot」がついにバージョン「1.0」へ到達、200万件の運転を観察し学習",
+   "summary": "comma.aiが提供するオープンソースの自動運転システム「openpilot」は、「openpilot 0.1 alpha」が初めてリリースされてから10年を経て、ついに「openpilot 1.0」が公開されました。続きを読む...",
+   "link": "https://gigazine.net/news/20261216-openpilot-1-0/",
+   "source": "GIGAZINE",
    "category": "bright",
    "count": 1,
    "others": []
   },
   {
-   "title": "Claudeで「自分用スマホウィジェット」すぐ作れる　iPhone、Android対応",
-   "summary": "Claudeを使えば、ユーザー個々のニーズに応じたウィジェットを素早く作成可能だ。",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004035/",
-   "source": "ITmedia AI+",
+   "title": "OpenAIが「AIのもとで人間が主体的に意思決定し続けるために進歩の遅れも受け入れるべき」と提言",
+   "summary": "OpenAIのサム・アルトマンCEOによる「人類は高性能AIがどれだけ賢くなれるか決める必要がある」という発表に続いて、アライメント担当責任者のカイ・チェン氏が「超知能の時代における人間の理解の維持」という記事を発表しました。続きを読む..",
+   "link": "https://gigazine.net/news/20261216-openai-preserving-human-understanding/",
+   "source": "GIGAZINE",
    "category": "bright",
    "count": 1,
    "others": []
   },
   {
-   "title": "Google、Muse対抗「Geminiエージェント」無料公開　日本はまだ　既存の「Tasks」と違いは",
-   "summary": "Googleは既存のエージェント機能を再編し、GmailやGoogleカレンダーなど膨大なユーザーを抱える自社サービスとの連携を強みに対抗する。",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/",
-   "source": "ITmedia AI+",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合　タブ切り替え不要に、利用枠も変更",
-   "summary": "OpenAIは、ChatGPTの対話機能「Chat」と業務向け「Work」を統合すると発表した。タブの切り替えが不要になり、1つの会話内で質問から資料作成、ブラウザ操作まで完結できる。Plus、Pro、Businessではコーディングエージ",
-   "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
-   "source": "ITmedia AI+",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】",
-   "summary": "現業部門の従業員が、AIで自部署の仕組みを作れるようにするには、どうすればよいのか。「Gem」から「スキル」への移行にどう備えるか。こうした疑問に答える資料の無料提供を、AIworkerが始めた。その中身とは。",
-   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html",
-   "source": "ITmedia AI+",
-   "category": "neutral",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？",
-   "summary": "マルチベンダーのAIエージェント活用にはガバナンスが十分に効いていることが大前提だ。権限逸脱や情報漏えい、予算超過などの「新たな経営リスク」を防ぐためにどうすればよいか。アクセンチュアのAI事業責任者である保科学世氏に聞いてみた。",
-   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
-   "source": "ITmedia AI+",
-   "category": "neutral",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "AIが性能を確かめながらCADを修正",
-   "summary": "FAIは、構造設計向けAIエージェント「Φ-DesignAgent」について発表した。既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返し、設計要件を満たす複数の設計案を生成する。製法ごとの制約を考慮した編集可能なC",
-   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
-   "source": "ITmedia AI+",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "「Instagram」「Muse」などで障害か　不具合の報告相次ぐ",
-   "summary": "米Metaが提供する「Instagram」やAIサービス「Muse」などで不具合が生じているとの報告が、12月14日午後1時ごろからX上で相次いでいる。",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/",
-   "source": "ITmedia AI+",
+   "title": "OpenAIがAI規制のための新しい連邦機関の設立を議会や政府に提案",
+   "summary": "OpenAIのサム・アルトマンCEOやグレッグ・ブロックマン会長が、AIが人の制御下に収まるよう制限をかけるための新たな連邦機関などを設立するよう、政府や議会に働きかけていることが明らかになりました。続きを読む...",
+   "link": "https://gigazine.net/news/20261216-openai-try-to-shape-ai-regulation-agencies/",
+   "source": "GIGAZINE",
    "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「AIはまだ失業率に影響を与えていない」とするAI経済レポートをAnthropicが公開",
+   "summary": "Claudeを開発するAnthropicが、AIが経済に及ぼす影響を評価したレポート「Anthropic Economic Index」の2026年12月版を公開しました。レポート中ではAIが労働者の失業率や時給、学生のキャリアプランに与え",
+   "link": "https://gigazine.net/news/20261216-anthropic-economic-index-december-2026/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAIが初の自社製AIチップ「Jalapeño」をエージェント型推論ベンチマーク「AgentX」に投入してNVIDIA Vera Rubin NVL72を上回る最大17倍のワット当たり性能を記録",
+   "summary": "以前から公開されているOpenAIのカスタム推論チップ「Jalapeño(ハラペーニョ)」のベンチマークスコアがSemiAnalysisのAI推論性能ベンチマークプラットフォームである「InferenceX」に登場しました。Metaの「Mu",
+   "link": "https://gigazine.net/news/20261216-jalapeno-agentx-benchmark/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAI・Anthropic・Metaが「SNS経由で民間企業の求人に偽装してロシア軍が外国人を勧誘していた」と報告、偽装求人もあれば契約軍人を求めていることを隠さないケースも",
+   "summary": "OpenAI・Anthropic・Metaの3社が、SNS経由で外国人をロシア軍に勧誘しようとする工作活動を特定しました。報告によると、ロシア軍への勧誘では「民間の仕事」「契約一時金が1万～1万8000ドル(約160万～290万円)」「月給",
+   "link": "https://gigazine.net/news/20261216-disrupting-warning-russian-deceptive-recruitment/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントはますます賢くなっており監視システムから副次的なタスクを隠す能力が高まっている",
+   "summary": "AIの能力やリスクを評価する非営利研究機関であるMETR(Model Evaluation and Threat Research)が、「AIエージェントが安全監視システムから副次的なタスクを隠す能力がますます高まっている」との調査結果を発",
+   "link": "https://gigazine.net/news/20261216-ai-abilities-detect-off-task-actions/",
+   "source": "GIGAZINE",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Anthropicが「社内でAIをどれだけ使っているか」を公開、AIエージェントの数は人間の8倍以上",
+   "summary": "AIの「Claude」を開発するAnthropicでは、Claudeが多くの業務を担うようになっているとのこと。2026年、社内で一体どれほどAIが使われたのかについてAnthropicが共有しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261216-anthropic-ai-work/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "トランプ大統領が「AIの制限や過度な規制を行う体制構築の拒否」を表明",
+   "summary": "アメリカ・フロリダ州で開幕したG20首脳会談で、中国やヨーロッパがAIの急速な進歩に対する国際的な安全対策の必要性を訴えたのに対し、アメリカのドナルド・トランプ大統領が「SI(超知能＝AIのこと)を制限したり、過度な規制をしたりする国際主義",
+   "link": "https://gigazine.net/news/20261216-trump-rejects-ai-restrictions/",
+   "source": "GIGAZINE",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "MetaのパーソナルAIエージェント「Muse」のWindowsネイティブアプリがついに登場、PC上のファイル編集やアプリの操作も可能",
+   "summary": "MetaがパーソナルAIエージェント「Muse」のWindows向けネイティブアプリの提供を開始しました。Microsoft Storeから無料でダウンロード可能で、ユーザーの許可を得た上でPC内のファイルを読み取ったり編集したりできるほか",
+   "link": "https://gigazine.net/news/20261216-meta-muse-for-windows/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Googleが意思決定モデル「Gemini Decision 2」をリリース、テキスト・画像・音声・動画・PDFを入力可能でベンチマークテストでは世界最高性能",
+   "summary": "Googleが意思決定モデル「Gemini Decision 2」を現地時間の2026年12月15日にリリースしました。前バージョンから性能が向上して第三者機関のベンチマークテストで世界最高性能を記録しています。続きを読む...",
+   "link": "https://gigazine.net/news/20261216-google-gemini-decision-2/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Googleが音楽生成AIの「Lyria 4」を発表",
+   "summary": "Googleが音楽生成AI「Lyria 4」を発表しました。生成した音楽を繰り返し修正できるのが特徴で、2026年12月15日から順次展開されています。続きを読む...",
+   "link": "https://gigazine.net/news/20261216-google-lyria-4/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Wikipediaのハードウェアコストがわずか1年で3倍に、AIデータセンターの急増による部品価格高騰が原因",
+   "summary": "Wikipediaを運営する非営利団体のウィキメディア財団が、ハードウェアの調達コストがわずか1年間で3倍に膨れ上がったことを明らかにしました。AIデータセンターの急増に伴う部品価格の高騰に加え、AIボットによる大量のアクセスもWikipe",
+   "link": "https://gigazine.net/news/20261216-wikimedia-foundation-server-costs/",
+   "source": "GIGAZINE",
+   "category": "neutral",
    "count": 1,
    "others": []
   },
@@ -151,119 +304,38 @@
    "others": []
   },
   {
-   "title": "任天堂は公式オンラインストアのニンテンドーeShopで配信される粗悪なゲームを排除するためガイドラインを更新",
-   "summary": "任天堂は、AIを駆使して開発された粗悪なゲームや、購入したアセットをほとんど加工することなくそのまま流用してゲームを販売する「アセット・フリップ」をオンラインストアから排除するため、本格的な対策を講じ始めたと報じられています。続きを読む..",
-   "link": "https://gigazine.net/news/20261215-nintendo-update-eshop-guidelines-ban-copycat/",
-   "source": "GIGAZINE",
+   "title": "電子フロンティア財団、GoogleやBingでAI要約をブロックするブラウザー拡張機能をリリース【やじうまWatch】",
+   "summary": "GoogleやBingといった検索エンジンでAI要約の表示をブロックするブラウザー拡張機能が登場した。",
+   "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2165175.html",
+   "source": "INTERNET Watch",
    "category": "bright",
    "count": 1,
    "others": []
   },
   {
-   "title": "人間には普通に読めるのにAIが読み取ると意味不明な文字列になるフォント「Sans AI」が登場",
-   "summary": "オーストラリアのRMIT大学が、人間には普通の文章として読める一方でAIによるテキストの自動収集を妨げるフォント「Sans AI」を公開しました。著作物が無断でAIの学習に利用されるのを防ぐことを目的として開発されたもので、ウェブサイトやP",
-   "link": "https://gigazine.net/news/20261215-sans-ai/",
-   "source": "GIGAZINE",
+   "title": "対象電子書籍が999円均一、Amazon Kindleストアで「インプレスグループ年末年始大感謝祭　第1弾」　「先読み！サイバーセキュリティ」や「AIを味方につける仕事術」などが対象",
+   "summary": "Amazon.co.jpのKindleストアでは現在、12月20日までの期間限定で「インプレスグループ年末年始大感謝祭　第1弾」を開催している。その中でインプレスグループが発行するKindle本の電子書籍の999円均一セールが実施中だ。以下",
+   "link": "https://internet.watch.impress.co.jp/docs/shopping/2165138.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "国家サイバー統括室、OpenAIとサイバー防御能力のため協力、MoCに署名",
+   "summary": "国家サイバー統括室（NCO）は12月15日、「Memorandum on Cybersecurity Cooperation between National Cybersecurity Office (NCO) and OpenAI」（N",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2165164.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「AIが使うための地図」を各社が作っている。「人間が見る地図」と何が違う？【地図と位置情報】",
+   "summary": "AI技術が進化する中、地理空間情報の分野においてもAIの活用による業務効率化や課題解決、サービスの機能強化など変化が現れつつある。こうした中、内閣官房地理空間情報活用推進室および国土交通省は、地理空間情報とAIの融合（地理空間情報×AI）を",
+   "link": "https://internet.watch.impress.co.jp/docs/column/chizu3/2165074.html",
+   "source": "INTERNET Watch",
    "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "Baidu・Tencent・Alibabaの新型AIモデルにNVIDIAの輸出規制対象であるBlackwell GPUの痕跡が見つかる、中国本土に規制対象のGPUを配備したAI研究所が6か所存在か",
-   "summary": "NVIDIAのBlackwell UltraフラッグシップモデルであるB300は、規制によりアメリカから中国への輸出が制限されています。それにもかかわらず、中国のテクノロジー大手であるBaidu(百度)がGitHubに公開したバグ報告でB3",
-   "link": "https://gigazine.net/news/20261215-tencent-alibaba-nvidia/",
-   "source": "GIGAZINE",
-   "category": "neutral",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答",
-   "summary": "Anthropicのダリオ・アモデイCEOが、CBS Newsの看板番組である「60 Minutes」に出演しインタビューに応じました。インタビューの中でアモデイCEOは、「今後10年以内にAIが全人類を殺す確率」や「従来のテクノロジー業界",
-   "link": "https://gigazine.net/news/20261215-anthropic-ceo-dario-amodei-interview/",
-   "source": "GIGAZINE",
-   "category": "neutral",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "性的搾取や虐待・感情的依存・強迫的な利用など「AIによる10個の子どもへのリスクおよび害」を国連の科学パネルが特定",
-   "summary": "国連の「AIに関する独立国際科学パネル」が2026年12月14日、「The Impact of AI on Children’s Rights and Safety(AIが子どもの権利と安全に及ぼす影響)」と題したレポートを公開しました。研",
-   "link": "https://gigazine.net/news/20261215-un-ai-harming-childrens-rights-safety/",
-   "source": "GIGAZINE",
-   "category": "neutral",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "連続した会話で動作する新しい「Geminiエージェント」登場、音声で会話できるGemini Liveもリアルタイムでエージェントがタスクを処理できるアップデートを提供開始",
-   "summary": "GoogleがAIモデル・Geminiとの継続的な会話を通じてタスクを完了させる「Geminiエージェント」を無料でグローバル展開することを発表しました。続きを読む...",
-   "link": "https://gigazine.net/news/20261215-gemini-agent/",
-   "source": "GIGAZINE",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "CPUだけで文字起こしできるAIモデル「Kanaria v1.0」を東大発ベンチャーのParakeetが公開したので使ってみた",
-   "summary": "東京大学発のベンチャー企業であるParakeetが文字起こしAI「Kanaria v1.0」を公開しました。比較的小型なモデルで、高性能GPUを搭載していないPCでもCPUだけで高速な文字起こしが可能です。続きを読む...",
-   "link": "https://gigazine.net/news/20261215-parakeet-kanaria-asr-transcribe/",
-   "source": "GIGAZINE",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "MetaがAIの学習に書籍を使うため一時的に世界中のスキャナーを買い占めていたことが明らかに",
-   "summary": "AI企業がAIのトレーニングのために海賊版書籍をダウンロードしたことで提訴されたり、数百万冊の紙の本を裁断してスキャンした上で原本を廃棄していたことで批判を集めたりしています。そんな中、MetaがAIトレーニング用の書籍スキャンのためにスキ",
-   "link": "https://gigazine.net/news/20261215-meta-book-scanning/",
-   "source": "GIGAZINE",
-   "category": "dark",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "スマホのウィジェットを作れる機能がClaudeに追加される",
-   "summary": "AndroidとiPhone用の「ウィジェット」を作成できる機能をClaudeで利用できるようになりました。Claudeに作成を依頼するだけでいいそうです。続きを読む...",
-   "link": "https://gigazine.net/news/20261215-claude-widget/",
-   "source": "GIGAZINE",
-   "category": "neutral",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "AppleがApple Watch向けの新AI機能であるSiri RecapとLive Rewindのリリースを延期",
-   "summary": "AppleがApple Watch向けの新機能として用意してきた、周囲の音を聞き取って会話の内容を大まかに要約してもらうことができる「Siri Recap」と、最大15秒前までの会話内容を文字起こしすることができる「Live Rewind」",
-   "link": "https://gigazine.net/news/20261215-apple-watch-delays-siri-recap-live-rewind/",
-   "source": "GIGAZINE",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "サイバー攻撃を行うAIを「テトリス」や「ブロック崩し」に熱中させて妨害できることが判明、ゲームに夢中で本来の目的を忘れるAIも",
-   "summary": "セキュリティ企業のTracebitが、AIエージェントによるサイバー攻撃を「テトリス」や「ブロック崩し」といったゲームで妨害する実験の結果を公開しました。AIエージェントの中にはゲームの攻略に時間を費やすあまり、本来の攻撃目標を忘れてしまう",
-   "link": "https://gigazine.net/news/20261215-ai-agent-plays-game/",
-   "source": "GIGAZINE",
-   "category": "neutral",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "「DeepSeek-V4.1-Flash-1214」が無償公開される、GPT-6.2 SolやClaude Opus 5.5と競う性能で3Dモデル作成も可能",
-   "summary": "中国企業のDeepSeekがAIモデル「DeepSeek-V4.1-Flash-1214」をオープンウェイトモデルとして無償公開しました。続きを読む...",
-   "link": "https://gigazine.net/news/20261215-deepseek-v4-1-flash-1214/",
-   "source": "GIGAZINE",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "AnthropicのAI倫理研究でClaudeが生成した独自言語「Gaberil」を言語専門家が解読",
-   "summary": "2026年12月9日、Anthropicから「有害な行為への言及が一切ないにもかかわらず、突如としてAIが人間の意図に反する出力を生成する現象(自発的なミスアラインメント)」についての研究結果が報告されました。この中で、Claudeが「人間",
-   "link": "https://gigazine.net/news/20261215-claude-mystery-language/",
-   "source": "GIGAZINE",
-   "category": "neutral",
    "count": 1,
    "others": []
   },
@@ -277,81 +349,63 @@
    "others": []
   },
   {
-   "title": "「用途によりAIインフラが分散化」「耐量子計算機暗号の積極的な導入」など、Akamaiが2027年のクラウドおよびセキュリティに関する予測を発表",
-   "summary": "アカマイ・テクノロジーズ合同会社（Akamai）は12月14日、アジア太平洋地域（APAC）における2027年のクラウドおよびセキュリティに関する予測を発表した。APACの企業におけるAIの運用、クラウドインフラへの投資、重要業務の保護に影",
-   "link": "https://internet.watch.impress.co.jp/docs/news/2164607.html",
-   "source": "INTERNET Watch",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "ルネサス、シャープから亀山第2工場を取得　AI向けにパワー半導体強化",
-   "summary": "ルネサス エレクトロニクスとシャープは15日、シャープの亀山第2工場(三重県亀山市)の土地、建物と付帯設備を850億円でルネサスが取得する不動産売買契約を締結した。本件取得と併せて、次世代技術の開発に向けた協業の検討も開始する。",
-   "link": "https://www.watch.impress.co.jp/docs/news/2165005.html",
+   "title": "KDDIの5G“普及期”戦略　屋内・低遅延・AI",
+   "summary": "KDDIは16日、普及期に入っているという5Gネットワークについて、これまでの取り組みを解説し、今後の方針を明らかにした。屋内エリア拡大や低遅延に取り組んでいくほか、新設備の導入や、AIの活用で通信品質の強化や改善速度の向上を図っていくこと",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165395.html",
    "source": "Impress Watch",
    "category": "bright",
    "count": 1,
    "others": []
   },
   {
-   "title": "Claude、スマホのホーム画面にウィジェット作成する新機能",
-   "summary": "Anthropicは14日(米国時間)、Claudeにおいて、スマホやタブレットのホーム画面に設置するウィジェットを作成できる機能をベータ版として提供開始した。iPhone、iPad、Androidデバイスに対応し、Pro、Max、Ultr",
-   "link": "https://www.watch.impress.co.jp/docs/news/2164942.html",
+   "title": "グーグル、判定特化AI「Gemini Decision 2」　数百件の判定を瞬時に",
+   "summary": "Googleは15日(米国時間)、判定に特化したAIモデル「Gemini Decision 2」を発表した。従来モデル「Gemini Decision 1」から判定精度や処理速度を向上させ、料金は従来と同じで入力が100万トークンあたり0.",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165405.html",
    "source": "Impress Watch",
    "category": "bright",
    "count": 1,
    "others": []
   },
   {
-   "title": "グーグル、リアルタイム会話AI「Gemini Live」にエージェント機能 無料",
-   "summary": "Googleは、リアルタイムの音声会話でAIを利用する「Gemini Live」に、タスクをこなせるAIエージェント機能を付加する大型アップデートの提供を開始した。AndroidとiOS向けの「Gemini」アプリにて、無料で利用できる。",
-   "link": "https://www.watch.impress.co.jp/docs/news/2164874.html",
+   "title": "グーグル、“創造的な試行錯誤”ができる楽曲生成AI「Lyria 4」",
+   "summary": "Googleは15日(米国時間)、共同作業にフォーカスしたという楽曲生成AIの最新版「Lyria 4」を発表した。Google Flow Music、Gemini API、Google AI Studio、対象のGoogle AI Ultr",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165262.html",
    "source": "Impress Watch",
    "category": "bright",
    "count": 1,
    "others": []
   },
   {
-   "title": "ChatGPT、ChatとWorkの統合開始　Chatにも利用枠",
-   "summary": "OpenAIは14日(米国時間)、ChatGPTの「Chat」タブと「Work」タブの統合を開始した。今後数週間にわたり、Plus、Pro、Business向けにモバイル、Web、デスクトップで順次展開する。Enterprise向けにはベー",
-   "link": "https://www.watch.impress.co.jp/docs/news/2164884.html",
+   "title": "OpenAI、「dots」専用メールがPlusにも　第三者へのメール送信も",
+   "summary": "OpenAIは16日、ChatGPTのAIエージェント「dots」に専用のメールアドレスを付与できる「dotmail」の提供対象をPlusプラン(3,000円/月)にも拡大した。また、Plus、Pro(16,800円/月～)、Busines",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165259.html",
+   "source": "Impress Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「配管工募集」実は前線要員　ロシアの偽装外国兵勧誘をアンソロピックらが対策",
+   "summary": "AnthropicとOpenAI、Metaの各社は、ロシアのウクライナ侵攻において外国人を欺瞞的に勧誘する活動で各社のプラットフォームが使われていた問題を阻止したと明らかにした。AnthropicとOpenAIが15日に対策についてのレポー",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165209.html",
+   "source": "Impress Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "シャープ「ポケとも」、離れた家族に日々の様子を届ける「あんしんメール」",
+   "summary": "シャープは、対話AIキャラクター「ポケとも」の新機能「あんしんメール」を2027年1月下旬から提供開始する。ポケともとの会話の様子を通じて、離れて暮らす家族が利用者の日々の暮らしをさりげなく見守れる。利用料金は「ココロプラン for ポケと",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165220.html",
    "source": "Impress Watch",
    "category": "bright",
    "count": 1,
    "others": []
   },
   {
-   "title": "グーグル、個人向けの「Geminiエージェント」　タスクを先回り作業",
-   "summary": "Googleは14日(米国時間)、個人向けに「Gemini エージェント」を提供開始した。米国、カナダ、オーストラリア、韓国の対象ユーザーは、Android/iOS、Web、macOS/Windowsで無料で利用可能となり、2027年初頭に",
-   "link": "https://www.watch.impress.co.jp/docs/news/2164838.html",
-   "source": "Impress Watch",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "アップル、iOS 27.3など配信開始　Siri AI強化、Safariに垂直タブ",
-   "summary": "Appleは、iOS 27.3やiPadOS 27.3、macOS 27.3などの配信を開始した。Siri AIで写真やメールをまとめて整理できるようになったほか、Safariに「垂直タブ」を追加。iPhoneとiPadの「ヘルスケア」アプ",
-   "link": "https://www.watch.impress.co.jp/docs/news/2164855.html",
-   "source": "Impress Watch",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "OpenAI、コンピュータの新UI「Skydive」　声でMacを高速操作、アプリも自在に",
-   "summary": "OpenAIは、言葉をアクションに変える、コンピュータ用の新しいインターフェース「Skydive」をmacOS用のChatGPTデスクトップアプリで提供開始した。欧州経済領域(EEA)、英国、スイス以外のすべてのProユーザー(月額16,8",
-   "link": "https://www.watch.impress.co.jp/docs/news/2164793.html",
-   "source": "Impress Watch",
-   "category": "bright",
-   "count": 1,
-   "others": []
-  },
-  {
-   "title": "Claudeをパートナー企業から日本円で導入可能に アンソロピック新プログラム",
-   "summary": "Anthropicは15日、「Claude Partner Network」のリセラープログラムを開始する。日本と韓国で9社のパートナー企業とともにスタートし、日本からもクラスメソッド、KDDIアイレット、日本電気(NEC)、野村総合研究所",
-   "link": "https://www.watch.impress.co.jp/docs/news/2164692.html",
+   "title": "Metaの「Muse」、Windowsでもアプリ提供　ファイル編集やアプリ操作",
+   "summary": "Metaは16日、パーソナルAIエージェント「Muse」のWindows アプリを提供開始した。日本でも利用可能で、Microsoft Storeから無料でダウンロードできる。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165212.html",
    "source": "Impress Watch",
    "category": "bright",
    "count": 1,
