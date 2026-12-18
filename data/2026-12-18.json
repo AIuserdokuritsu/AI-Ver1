@@ -1,0 +1,384 @@
+{
+ "date": "2026-12-18",
+ "groups": [
+  {
+   "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+   "summary": "Adobeは、「Photoshop」と「Lightroom」に生成AI機能を一括でオフにできる設定を追加したと発表した。環境設定でチェックを外すと「生成塗りつぶし」などが無効になるが、従来の非生成AI機能は引き続き使える。報道写真家などの要",
+   "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 3,
+   "others": [
+    {
+     "source": "GIGAZINE",
+     "link": "https://gigazine.net/news/20261217-adobe-generative-ai/"
+    },
+    {
+     "source": "Impress Watch",
+     "link": "https://www.watch.impress.co.jp/docs/news/2165600.html"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPTに「PayPayプラグイン」　会話に合わせてPayPayクーポン提案、ワンタップで獲得",
+   "summary": "例えば「渋谷でランチ」と相談すれば、渋谷周辺でランチに使えるPayPayクーポンがあれば表示する。PayPayアカウントと連携していればタップするだけで獲得できる。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 2,
+   "others": [
+    {
+     "source": "Impress Watch",
+     "link": "https://www.watch.impress.co.jp/docs/news/2165586.html"
+    }
+   ]
+  },
+  {
+   "title": "Google、「Gemini Live Duplex 1」発表　話しながら聞き、見て反応する全二重AIモデル",
+   "summary": "Googleは、リアルタイム音声・映像対話モデル「Gemini Live 1」と、同社初の全二重モデル「Gemini Live Duplex 1」を発表した。Duplex 1は話しながら聞き、映像も見て反応でき、第三者評価で1位を獲得。Li",
+   "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 2,
+   "others": [
+    {
+     "source": "GIGAZINE",
+     "link": "https://gigazine.net/news/20261217-gemini-live-duplex-1/"
+    }
+   ]
+  },
+  {
+   "title": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
+   "summary": "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
+   "summary": "JEITAは記者会見を開催し、フィジカルAIや業界横断のデータ連携、AI投資の持続性とルールづくりについて説明した。世界生産見通しを刷新した「デジタル経済調査レポート」も初公表した。",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
+   "summary": "三菱電機は2026年10月にグループのAI活用を支える「AIエージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得した。なぜ三菱電機は、製造業の中でも先行して「ISO",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る",
+   "summary": "AIの話題が大手メディアに載るようになって4年。今年はAIが職場に入り込み、日本語入力を変え、動画編集を肩代わりし、ついにはメガネにまで乗ってきた。そして個人向けのAIエージェントは、利用者の人となりを「夢」の中で分析し始めている。30年来",
+   "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
+   "summary": "Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやWebサイトで音声入力や文章編集ができるβ版機能「クイック入力」を追加したと発表した。無料プランでも利用できる。スマホアプリには50言語対応の対面リアルタイム翻訳",
+   "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "日本は「世界のデータセンター置き場」として勝てる？　カギは「半導体と電力」",
+   "summary": "AIデータセンターの建設地として、日本が有望視されている。半導体チップの確保では有利にみられているが、電力の確保では課題が残る。データセンターを巡る日本の取り組みを追う。",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「AIエージェント」の自律行動、その責任は誰が持つ？　権限設計と管理のポイント【無料資料】",
+   "summary": "AIエージェントに社内システムやデータへのアクセスを許可する場合、どこまで権限を渡せばよいのか。想定外の動作が起きた際の責任は誰が負うのか。こうした検討のポイントをまとめた資料を紹介する。",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった　Anthropicが指摘する“真の元凶”",
+   "summary": "企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントのID管理が「限界」に　大企業の3分の1がブロックチェーン導入へ【IDC予測】",
+   "summary": "IDCは、2030年までに大手企業CISOの3分の1がAIエージェントなどの非人間IDをブロックチェーン台帳で管理すると予測した。2029年には世界で10億を超えるAIエージェントが稼働する見込みだ。人のID管理でさえ追い付かない中、既存の",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう",
+   "summary": "5月に正式公開したExcel、PowerPoint、Wordとあわせ、4サービスで正式版がそろった。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
+   "summary": "Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIなどで提供を開始した。Video 2は4?30秒の音声付き動画を生成でき、人物や画風の一貫性を保った長編",
+   "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか",
+   "summary": "AIの進化により、製造業の製品に組み込まれたソフトウェアが短時間で解析／悪用される危険性が高まっている。仏タレス ソフトウェア収益化部門 バイスプレジデント兼ゼネラルマネジャーのダミアン・ブロット氏と、タレスDISジャパン ソフトウェアマネ",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html",
+   "source": "ITmedia AI+",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "スパコンの物理計算では間に合わない「目先の豪雨」をAIで予測　ウェザーニューズの開発者が語る、精度向上の難しさと工夫",
+   "summary": "スパコンでも難しい“目先”の気象予測。その壁に、AIで突破口が開きつつある。物理モデルが使えない領域で、AIはなぜ降雨を予測できるのか。実現には何が難しく、どんな工夫をしたのか。開発を担当した同社予報センターの藤野純平氏に聞いた。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000003930/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "大企業を襲う「AI疲れ」　生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態",
+   "summary": "テックタッチが「AI疲れ」に関する調査結果を発表した。業務で生成AIを日常的に利用する大手企業の従業員の約7割が業務時間の短縮を感じる一方、約4割が負担が増加したと回答した。",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "現在のAIは人間の「自律性」「集中力」「柔軟性」を損なっているという指摘",
+   "summary": "AIは人間の作業を効率化したり、さまざまな数学の難問を解決したりと、大きな成果をもたらしています。一方で、AIは多くの人々を不幸にしているとして、現在のAIの方向性が効果的な問題解決に関する数十年にわたる研究をいかに損なっているかをサンフラ",
+   "link": "https://gigazine.net/news/20261218-ai-miserable/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "無料でOpenAIのSkydiveと同じことがmacOS・Windows・Linuxでできるオープンソースツール「Opensky」、ChatGPTやGemini Liveを使って音声やテキストでデスクトップPCを操作しOllamaやWhisperを使えばオフラインでも動作",
+   "summary": "OpenskyはmacOS・Windows・Linuxで動作する無料のオープンソースAIデスクトップエージェントです。音声またはテキストで指示を与えることで「アプリケーションの起動」「ボタンの指定」「クリック」「スクロール」「ウィンドウをま",
+   "link": "https://gigazine.net/news/20261218-opensky/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計",
+   "summary": "ノーコードツールのようにAIへ丸投げするのではなく、プログラミング経験者が手持ちのAIツールを使いこなすために設計されたオープンソースのAIエージェント開発環境が「Orca」です。Orca本体は無料で利用でき、ユーザー自身が契約するClau",
+   "link": "https://gigazine.net/news/20261217-orca/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "使い込むほど成長するAIエージェント「Hermes Agent」の公式スマホアプリ「Hermes Mobile」が登場",
+   "summary": "オープンソースのAIエージェント「Hermes Agent」を開発するNous Researchが、iOSおよびAndroid向けの公式アプリ「Hermes Mobile」を公開しました。スマートフォンからAIエージェントに仕事を依頼したり",
+   "link": "https://gigazine.net/news/20261217-hermes-agent-mobile-app/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "意思決定モデル「Jev 1.16」が登場、24カ月のサポートが約束されたLTSafeモデル",
+   "summary": "ChatGPTの開発に大きく貢献したディオゴ・アルメイダ氏が率いるAI企業のTypeSafe AIが、意思決定モデル「Jev 1.16」をリリースしました。前バージョンのJev 1.14と比べてほぼすべてのユースケースで大幅な改善がなされて",
+   "link": "https://gigazine.net/news/20261217-jev-decision-model/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Googleがサイバー防御特化型AI「Gemini Titanium」を発表、Chromeの基盤から140件の未知の脆弱性を発見",
+   "summary": "Googleが日本時間の2026年12月17日に、サイバーセキュリティに特化したAIモデル「Gemini Titanium」を発表しました。Gemini Titaniumはソフトウェアの脆弱(ぜいじゃく)性の発見や修正などに優れており、競合",
+   "link": "https://gigazine.net/news/20261217-google-gemini-titanium/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Googleが1600億円超の支払いで連邦取引委員会と和解、学校や保護者がAI機能をアプトアウト可能に",
+   "summary": "「13歳未満の利用者に対してGeminiを親の同意なくデフォルトで有効化し、子ども向けの適切な保護策を講じていなかった」として連邦取引委員会(FTC)がGoogleを提訴していた件で、GoogleとFTCの間で和解が成立しました。和解条件と",
+   "link": "https://gigazine.net/news/20261217-google-ftc-settlement-to-pay-1-billion-usd/",
+   "source": "GIGAZINE",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIの計算に使われるGPUの排熱でお湯を沸かしながら収益も得られる給湯器が登場",
+   "summary": "AIの計算処理に伴って発生するGPUの排熱を利用してお湯を沸かす給湯器「Superheat I2C」が登場しました。Superheat I2CにはGeForce RTX 4090が2基搭載されており、AIの計算処理を請け負うことで収益を得る",
+   "link": "https://gigazine.net/news/20261217-superheat-i2c/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントの失敗原因を見つけて改善するツール「AutoFA」をNVIDIAが公開",
+   "summary": "NVIDIAがAIモデルやAIエージェントがタスクに失敗した原因を自動分析することができるオープンソースツールキット「AutoFA」の研究プレビュー版を公開しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261217-nvidia-autofa/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ゲームみたいに動ける世界を作れるAI「HappyOyster 1.5」が登場",
+   "summary": "中のキャラクターをリアルタイムで動かせる世界を生成するAI「HappyOyster 1.5」がリリースされました。前モデルに比べて映像品質と動きの自然さが向上しているとのことです。続きを読む...",
+   "link": "https://gigazine.net/news/20261217-happyoyster-1-5/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ComfyUI開発企業が初の独自開発モデル「Comfy Tatami」を公開、3DCGやゲーム制作に役立つPBRマテリアルをローカルで生成可能",
+   "summary": "画像生成AIや動画生成AIの実行アプリとして人気を集めているComfyUIの開発企業が、同社初の独自開発モデル「Comfy Tatami」を2026年12月16日に公開しました。Comfy Tatamiはテキストや画像を入力してPBRマテリ",
+   "link": "https://gigazine.net/news/20261217-comfy-tatami/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIに指の動きからスマホのパスコードを推測させたところGPT-6.3 Astraが5回中4回成功、Claude Opus 5.5はタスクを拒否",
+   "summary": "AIのパフォーマンスを評価する企業Intelligenceが、OpenAIやAnthropicなど各社のAIモデルを使って「スマートフォンのロック解除時の映像を見せてパスコードを推測させる」という実験を行いました。その結果が報告されています",
+   "link": "https://gigazine.net/news/20261217-ai-can-guess-pin/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」をリリース",
+   "summary": "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を現地時間の2026年12月16日にリリースしました。どちらもAIエージェントのMuseに指示して使用可能なほか、API経由でも実行できます。続きを",
+   "link": "https://gigazine.net/news/20261217-muse-video-image/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AI時代もユーザーの手元に「簡単、安心、快適」を！　横浜の新拠点で未来を見据える～エレコム　PCデスクから出発した同社が、通信機器でも追求する「手触り」の価値",
+   "summary": "エレコムは家庭向け・法人向けのPC周辺機器をはじめ、幅広い製品ラインアップを提供する。その出自は少々ユニークで、創業者の葉田順治氏（取締役会長）の家業は製材工場であり、1986年にOA家具メーカーとしてエレコムを創業して、まずPCデスクの販",
+   "link": "https://internet.watch.impress.co.jp/docs/special/30thinterview/2162265.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "“つながる体感5年連続No.1”の秘訣は「2.6GHz帯」と「低遅延」、KDDIが通信品質改善の取り組みを説明　AI制御の仮想化基地局など新施策も",
+   "summary": "KDDI株式会社は12月16日、同社のモバイル通信環境改善の取り組みに関する記者説明会を実施した。",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2165768.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIでサイバー攻撃の参入障壁が低下、攻撃規模も拡大へ ～ESETの2027年脅威予測",
+   "summary": "イーセットジャパン株式会社（ESET）は12月15日、同社の専門家がサイバーセキュリティの主要5分野について今後の見通しをまとめた「ESET 2027年脅威予測」を発表した。不正なAIエージェントが人をだますために、リアルタイムのディープフ",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2165299.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Meta、Museのボイスモードを日本で開始　アバターが動き声も選べる",
+   "summary": "Metaは18日より、パーソナルAIエージェント「Muse」のボイスモード(音声会話機能)を日本でも提供開始した。iOS/Android、Webブラウザー(muse.ai)、MacのMuseアプリを利用する際に、画面右上の電話アイコンをタッ",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165890.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントの時代。Muse・サイバー攻撃・革ジャン問題 2026年を振り返る【1】",
+   "summary": "Impress Watchシリーズの会員限定記事です。記事を全文読むには会員登録をお願いします(無料)。登録はこちらから。",
+   "link": "https://www.watch.impress.co.jp/docs/watchplus/2164730.html",
+   "source": "Impress Watch",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "グーグル、見る・聞く・話すを同時にできる「Gemini Live Duplex 1」",
+   "summary": "Googleは16日(米国時間)、リアルタイムの音声・映像による対話モデル「Gemini Live Duplex 1」と「Gemini Live 1」を発表した。Google AI StudioおよびLive Interactions AP",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165822.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "LINEヤフー、「LYPプレミアム」にAgent i専用プラン 月額480円で3倍使える",
+   "summary": "LINEヤフーは17日、月額制サービス「LYPプレミアム」において、AIエージェント「Agent i」を通常の3倍利用できる「Agent i+ プラン」を提供開始した。月額料金は480円で、LYPプレミアムの他プランへの加入状況にかかわらず",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165641.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Meta、「Muse Video 2」など動画・画像生成の新モデル　長尺動画に対応",
+   "summary": "Metaは16日(米国時間)、動画生成・編集モデル「Muse Video 2」と、画像生成・編集モデル「Muse Image 2」を発表した。AIエージェント「Muse」やAIアシスタント「Meta AI」での画像・動画生成機能を強化するほ",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165613.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "グーグル、サイバー防御のための最上位モデル「Gemini Titanium」",
+   "summary": "Googleは16日(米国時間)、サイバー防御のためのサイバーセキュリティモデル「Gemini Titanium」を発表した。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165491.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "アンソロピック、用途に適したモデルを自動選択する「モデルルーター(Auto)」",
+   "summary": "Anthropicは14日(米国時間)、タスクに応じて最適なモデルを自動で選択する「モデルルーター(Auto)」を、Claude Enterpriseの組織向けにベータ版として提供開始した。モデルルーターは、チャットとCoworkを統合した",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165475.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
