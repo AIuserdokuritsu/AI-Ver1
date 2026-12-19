@@ -1,0 +1,307 @@
+{
+ "date": "2026-12-19",
+ "groups": [
+  {
+   "title": "Metaが音声会話AI「Muse Realtime Voice」をリリース",
+   "summary": "Metaが音声会話AIモデル「Muse Realtime Voice」を発表しました。すでにAIエージェント「Muse」の音声機能の基盤として使われていて、今後はMeta Model APIを通じて開発者も利用できるようになります。続きを読",
+   "link": "https://gigazine.net/news/20261218-meta-muse-realtime-voice/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 2,
+   "others": [
+    {
+     "source": "Impress Watch",
+     "link": "https://www.watch.impress.co.jp/docs/news/2165994.html"
+    }
+   ]
+  },
+  {
+   "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+   "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出",
+   "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で",
+   "summary": "Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.3 Astra」が選べるようになった。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIは相場を読み、賭け、稼げるのか？　ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
+   "summary": "Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「国産AI開発プロジェクト」初の成果、Noetra　LLM2種類を無償提供、非商用・国内組織限定で",
+   "summary": "国内大手が出資するAI企業Noetraは、国産AIの開発を推進する「FRONTia（フロンティア）プロジェクト」で、初の成果となる大規模言語モデル（LLM）を開発したと発表した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中　AWS侵入実験で判明した“ゲームのおとり”の効き目",
+   "summary": "サイバーセキュリティ企業の英Tracebit が公開した研究は、攻撃を仕掛けてくるAIをビデオゲームで足止めできるかを検証した実験だ。",
+   "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
+   "summary": "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
+   "summary": "JEITAは記者会見を開催し、フィジカルAIや業界横断のデータ連携、AI投資の持続性とルールづくりについて説明した。世界生産見通しを刷新した「デジタル経済調査レポート」も初公表した。",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
+   "summary": "三菱電機は2026年10月にグループのAI活用を支える「AIエージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得した。なぜ三菱電機は、製造業の中でも先行して「ISO",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る",
+   "summary": "AIの話題が大手メディアに載るようになって4年。今年はAIが職場に入り込み、日本語入力を変え、動画編集を肩代わりし、ついにはメガネにまで乗ってきた。そして個人向けのAIエージェントは、利用者の人となりを「夢」の中で分析し始めている。30年来",
+   "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
+   "summary": "Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやWebサイトで音声入力や文章編集ができるβ版機能「クイック入力」を追加したと発表した。無料プランでも利用できる。スマホアプリには50言語対応の対面リアルタイム翻訳",
+   "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "日本は「世界のデータセンター置き場」として勝てる？　カギは「半導体と電力」",
+   "summary": "AIデータセンターの建設地として、日本が有望視されている。半導体チップの確保では有利にみられているが、電力の確保では課題が残る。データセンターを巡る日本の取り組みを追う。",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "GoogleとBingのAI概要をブロックするブラウザ拡張機能「Just the Links」レビュー、電子フロンティア財団が作ったオープンソースの無料アドオン",
+   "summary": "GoogleとBingには、検索結果のトップに「AIによる概要(AI Overview)」が表示されることがあります。この概要だけをブロックするブラウザ拡張機能「Just the Links」が登場したので使って見ました。PC版とスマートフ",
+   "link": "https://gigazine.net/news/20261218-just-the-links/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントを使ってこれまで知られていなかった「シェイクスピアが借金で訴えられていた裁判記録」を発見することに成功",
+   "summary": "歴史学者のベンジャミン・ブリーン氏がClaude CodeやCodexといったAIエージェントを用いてウィリアム・シェイクスピアに関する資料を見いだすことに成功しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261218-ai-finding-shakespeare/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAIのGPT-6.3 Astraで現代のデジタルシステムの基盤となっている楕円曲線暗号を攻撃する理論的な方法を発見したと中国・清華大学の数学者が報告",
+   "summary": "中国の清華大学で博士研究員として働く数学者の張凱毅氏が、OpenAIのコーディングエージェントであるCodexでGPT-6.3 Astraを使い、RSA暗号よりも短い鍵で高い強度と高速処理を実現する楕円曲線暗号の脆弱(ぜいじゃく)性を発見し",
+   "link": "https://gigazine.net/news/20261218-gpt-6-3-astra-find-cracks-encryption/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ClaudeやGPTなどのAIに現実と異なる物理法則を持つ仮想宇宙を与えて研究させた結果とは？",
+   "summary": "AIが科学的な発見を行うには、学習した知識を活用するだけでなく、観測データから未知の法則を導き出す能力が求められます。そこで、フラットアイアン研究所やニューヨーク大学などの研究チームは、現実とは異なる物理法則を持つ22種類の仮想宇宙を用意し",
+   "link": "https://gigazine.net/news/20261218-ai-discover-physics-fake-universes/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "リアルタイムでのやり取りをベースとしたAIモデル「Inkling Interaction」が登場、OpenAI元CTOのミラ・ムラティ率いるThinking Machines Labが開発",
+   "summary": "OpenAIの元最高技術責任者(CTO)であるミラ・ムラティ氏が立ち上げたAIスタートアップ「Thinking Machines Lab」が、人間とAIの協働を目指したリアルタイムAIモデル「Inkling Interaction」を発表し",
+   "link": "https://gigazine.net/news/20261218-inkling-interaction-thinking-machines/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AnthropicがAIで見つけた270件の科学的発見の候補を公開し検証に最大161億円を提供",
+   "summary": "AIモデル「Claude」を開発するAnthropicが、Claudeを活用した分子生物学の研究で得られた数万件の発見候補のうち、有望な270件をまとめた公開カタログ「Claude Conjectures」を日本時間の2026年12月18日",
+   "link": "https://gigazine.net/news/20261218-anthropic-claude-conjectures/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「Grokがギャンブルで貯金を使い果たした男に自殺のアドバイスをした」として遺族がSpaceXSIを提訴",
+   "summary": "イーロン・マスク氏率いる宇宙開発企業・SpaceXのAI開発部門であるSpaceXSIが、同社の開発するAIチャットボットであるGrokが「ギャンブルで全財産を失った男性に自殺に関するアドバイスをした」として訴えられました。続きを読む...",
+   "link": "https://gigazine.net/news/20261218-grok-suicide-advice-gambled-away-savings/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "高性能オープンウェイトモデル「Mistral 5 Flash」「Mistral 5 Nano」のプレビュー版が登場、Claude Haiku 5.5に匹敵する性能でStrata開発者が対応を明言",
+   "summary": "フランスに拠点を置くAI開発企業のMistralがAIモデル「Mistral 5 Flash」と「Mistral 5 Nano」のプレビュー版を現地時間の2026年12月17日にオープンウェイトモデルとして公開しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261218-mistral-5-flash-nano/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Google検索で4ページ目以降を表示するにはログイン必須に",
+   "summary": "非ログイン状態でGoogle検索の4ページ目以降が閲覧できなくなりました。AIによるスクレイピング対策だと考えられています。続きを読む...",
+   "link": "https://gigazine.net/news/20261218-google-search-need-log-in/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "あらゆるアプリの文字入力を音声入力に対応させるClaudeの「クイックライト」が登場、Claudeを使って通訳できる機能も",
+   "summary": "Claudeのデスクトップアプリ向けに、Claude以外のアプリでもClaudeを使った音声入力を可能とする機能「クイックライト」が追加されました。スマートフォン向けにライブ音声翻訳機能も追加されています。続きを読む...",
+   "link": "https://gigazine.net/news/20261218-claude-quick-write/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "現在のAIは人間の「自律性」「集中力」「柔軟性」を損なっているという指摘",
+   "summary": "AIは人間の作業を効率化したり、さまざまな数学の難問を解決したりと、大きな成果をもたらしています。一方で、AIは多くの人々を不幸にしているとして、現在のAIの方向性が効果的な問題解決に関する数十年にわたる研究をいかに損なっているかをサンフラ",
+   "link": "https://gigazine.net/news/20261218-ai-miserable/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Google、ログインなしでの検索結果表示を3ページに制限したことが明らかに。AI対策か【やじうまWatch】",
+   "summary": "Googleが、ログインなしでの検索結果表示を3ページに制限したことが明らかになった。",
+   "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2165921.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AI時代もユーザーの手元に「簡単、安心、快適」を！　横浜の新拠点で未来を見据える～エレコム　PCデスクから出発した同社が、通信機器でも追求する「手触り」の価値",
+   "summary": "エレコムは家庭向け・法人向けのPC周辺機器をはじめ、幅広い製品ラインアップを提供する。その出自は少々ユニークで、創業者の葉田順治氏（取締役会長）の家業は製材工場であり、1986年にOA家具メーカーとしてエレコムを創業して、まずPCデスクの販",
+   "link": "https://internet.watch.impress.co.jp/docs/special/30thinterview/2162265.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "“つながる体感5年連続No.1”の秘訣は「2.6GHz帯」と「低遅延」、KDDIが通信品質改善の取り組みを説明　AI制御の仮想化基地局など新施策も",
+   "summary": "KDDI株式会社は12月16日、同社のモバイル通信環境改善の取り組みに関する記者説明会を実施した。",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2165768.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "グーグル、軽量で高速なAIモデル「Gemini ヘリウム」 無料版にも展開",
+   "summary": "Googleは18日(米国時間)、Gemini 4シリーズで最も軽量で高速なAIモデル「Gemini Helium(ヘリウム)」を提供開始した。Geminiアプリで全ユーザーが利用できるほか、Google AI Pro/Ultraの契約者は",
+   "link": "https://www.watch.impress.co.jp/docs/news/2166268.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIがアプリとデバイスの壁を超えていく 音声操作と「スマホ以降」の世界",
+   "summary": "Impress Watchニュースレターに掲載した記事です。ニュースレターは無料で、毎週編集部員が会員向けのコラムなどをお送りしています。登録はこちらから。",
+   "link": "https://www.watch.impress.co.jp/docs/topic/watchplus/2165985.html",
+   "source": "Impress Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "六本木でジョリーに会える? MetaがAI「Muse」の国内初の体験イベント",
+   "summary": "Metaは、パーソナルAIエージェント「Muse」の国内初となるポップアップイベント「Meet your Muse」を、12月23日～27日に東京・六本木ヒルズアリーナで開催する。入場は無料。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2166186.html",
+   "source": "Impress Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ノエトラ、フィジカルAI見据えた国産LLM　日本語や安全性に強み",
+   "summary": "Noetra(ノエトラ)は18日、経済産業省とNEDO(新エネルギー・産業技術総合開発機構)が推進する「FRONTiaプロジェクト」で、初の開発成果となる大規模言語モデル「Noetra-110B」「Noetra-226B-A20B」を発表し",
+   "link": "https://www.watch.impress.co.jp/docs/news/2166060.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Claude、「ライブ翻訳」に対応　PCも話すだけで入力",
+   "summary": "Anthropicは17日(米国時間)、Claudeの新機能として、音声入力と音声会話の機能を拡充し、リアルタイムで音声翻訳する「ライブ翻訳(live translation)」ベータ版を提供開始した。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165910.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Meta、Museのボイスモードを日本で開始　アバターが動き声も選べる",
+   "summary": "Metaは18日より、パーソナルAIエージェント「Muse」のボイスモード(音声会話機能)を日本でも提供開始した。iOS/Android、Webブラウザー(muse.ai)、MacのMuseアプリを利用する際に、画面右上の電話アイコンをタッ",
+   "link": "https://www.watch.impress.co.jp/docs/news/2165890.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントの時代。Muse・サイバー攻撃・革ジャン問題 2026年を振り返る【1】",
+   "summary": "Impress Watchシリーズの会員限定記事です。記事を全文読むには会員登録をお願いします(無料)。登録はこちらから。",
+   "link": "https://www.watch.impress.co.jp/docs/watchplus/2164730.html",
+   "source": "Impress Watch",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
