@@ -1,0 +1,433 @@
+{
+ "date": "2026-12-23",
+ "groups": [
+  {
+   "title": "AIエージェントプラットフォーム「Google Antigravity」のスマホアプリがAndroidとiOS向けに登場",
+   "summary": "AIでソフトウェアの開発を行うためのプラットフォーム「Google Antigravity」のモバイル向けアプリが登場しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261222-google-antigravity-mobile/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 2,
+   "others": [
+    {
+     "source": "Impress Watch",
+     "link": "https://www.watch.impress.co.jp/docs/news/2166814.html"
+    }
+   ]
+  },
+  {
+   "title": "METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
+   "summary": "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業",
+   "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「AIによる投票禁止」音楽ナタリーが注意喚起　背景に「Museで懸賞大量応募」の動き？",
+   "summary": "ネット懸賞への応募や投票を、AIエージェントに代行させる動きは広がっている。こうした用途によく使われているとみられるのが、米MetaのパーソナルAIエージェント「Muse」だ。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004321/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
+   "summary": "人月計算で見積もるITサービスの値付けが、AIの登場で変わり始めた。成果に払うのか、使った分だけ払うのか。ベンダーの価格モデル転換と、値上げや従量課金に向き合うユーザーの視点から、2027年に向けたIT調達のヒントを探る。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ",
+   "summary": "Databricksのイベントに楽天、みずほのキーパーソンが登壇。AI向けデータ基盤構築の全貌を語った。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開",
+   "summary": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明か",
+   "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "大和総研、課長も課員もAIの「Quality-AI課」創設　品質管理部門でAIをどう生かす？",
+   "summary": "システム開発の進捗評価を、課長も課員もAIエージェントの「課」が担う――。大和総研が品質管理部門に新設した組織は、開発部門への初回報告を9営業日早めた。AIが担う業務と人が担う判断を、同社はどう分けたのか。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "問うべきは「AIを信頼できるか」ではない　AWS幹部らが語る、エージェント活用に必要な“発想の転換”",
+   "summary": "企業でAIエージェントを安全に活用するには、どうすれば良いのか。AWSの幹部らが年次イベント「AWS re:Invent 2026」で語った。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004304/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Anthropic、AIの自己改善への“速度制限”を試行　新モデルを14日間、能力向上研究に使わず",
+   "summary": "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減",
+   "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「人間は作業禁止」の企業現る　「3つの仕事」以外はAIで　国内AI開発企業",
+   "summary": "メタリアルが、同社とロゼッタの全従業員を対象に「作業禁止令」を導入。人間の仕事を3つに限り、それ以外の作業はAIに任せる。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "鴻池組、音声AIで仕上検査を33％短縮　自社の現場用語を辞書化し「言い方のクセ」を吸収",
+   "summary": "準大手ゼネコンの鴻池組は、話すだけで仕上検査の指摘事項を記録できる音声入力AI機能を共同開発した。自社の蓄積用語を辞書に使うことで、「汚れ」と「シミ」のような言い方の違いもAIが吸収する。実証実験では、検査時間を従来機能より平均33％短縮し",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news026.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "“AI覆面調査員”が探るサイバー犯罪者取引　横浜国大セキュリティ研究で見えた闇市場の実態",
+   "summary": "水道やダム、病院の水処理プラントなどの重要施設で、管理画面などが外部から見えていた例が1000件以上確認された。発見したのは横浜国大の研究チームだ。同チームが観測する犯罪者SNSでは、企業への侵入経路や漏えいデータも売買されている。情シスが",
+   "link": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "データセンターのために「人工太陽」をつくるのか？　細田守監督と核融合ベンチャーCEOが描く、人類の次章",
+   "summary": "生成AIの普及によって世界のデータセンター電力消費量が2030年に倍増すると予測される中「核融合」に熱い視線が注がれている。2030年代の発電実証を目指すHelical Fusionの田口昂哉CEOは「データセンターに電力を捧げるためだけな",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/23/news017.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AI「Muse」からメルカリに出品できる　専用コネクタ追加",
+   "summary": "Museのコネクタ設定画面でメルカリにログインし、アクセス権限を付与すれば、Museから出品したり、出品した商品を管理したりできる。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「Claude Codeを使いこなす社内FDE」を育てるには？　具体策をまとめた無料資料",
+   "summary": "AIで業務改善を進めたいという各部署の要望に、情報システム部門だけで応えるには限界がある。解決策になり得るのが、現業部門の従業員を“開発の担い手”に育てることだ。その進め方をまとめた資料の内容とは。",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news043.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新　チームの規模も半分に",
+   "summary": "大手保険ブローカーのMarshに所属する社員らが発表した論文「Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industri",
+   "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "年末年始は「Claude」の利用枠が2倍に　「Opus 5.6を楽しんで」　有料ユーザー向け",
+   "summary": "米Anthropicが、AIサービス「Claude」の利用枠を2倍にする期間限定キャンペーンを開催中だ。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "エージェンティックAIで72％が予算超過　見落とされがちな「推論以外」のコストとは",
+   "summary": "エージェンティックAIへの支出が過去12カ月間で予算を超過した組織は72％に上ることを、IDCが明らかにした。推論コストは支出の一部にとどまり、品質評価やレッドチーミング、人材の確保にかかる費用を予算計画に計上していない組織が多いという。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "大塚商会が「AI社員」にAIエージェントを組み込み　メール処理1日100件超、通話分析も自動化",
+   "summary": "大塚商会の営業支援センターは、RPAなどにも社員IDを割り振り、「AI社員」として業務の一部を担わせている。その第4段階としてAIエージェントの開発を進め、既存システムとの連携やAI社員の管理方法を整備している。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Amazon、AIアシスタント「Instinct」と買い物で提携　決済はAmazonで",
+   "summary": "Amazonは、Spear Street TechnologyのAIアシスタント「Instinct」と提携したと発表した。米国ユーザー向けに、iMessageやRCSでの買い物の相談に対し「Alexa for Shopping」を通じて商品",
+   "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェント向けスキルの人気ランキングを悪意あるスキルで占拠する大規模攻撃が発覚、Windowsからパスワードなどを窃取",
+   "summary": "AIエージェント向けのスキルを検索・取得できるサービス「skills.sh」で悪意あるスキルを大量に登録して人気ランキングの上位を占拠し、ユーザーのPCをマルウェアに感染させる攻撃が確認されました。セキュリティ企業のJFrogは2026年1",
+   "link": "https://gigazine.net/news/20261223-skills-sh-leaderboard-infostealer/",
+   "source": "GIGAZINE",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Claudeに自分の家系図を調べさせようとしたら安全上の理由で拒否される事態に",
+   "summary": "AnthropicのAIモデル「Claude Opus 5.6」に自分の家系図を調べさせようとしたところ、安全対策が作動して回答がブロックされたという報告がソーシャルニュースサイトのHacker Newsに投稿されました。投稿にはAIを使っ",
+   "link": "https://gigazine.net/news/20261223-claude-opus-block-research/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "日本語音声会話AI「LLM-jp-Moshi-v1.1」が登場、国立情報学研究所が作った全二重モデルで無償ダウンロード可能",
+   "summary": "国立情報学研究所 大規模言語モデル研究開発センター(LLMC)のLLM-jp対話ワーキンググループが日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開しました。音声の入出力を同時に実行できる全二重モデル(Full-duplex",
+   "link": "https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Metaが閉鎖された海賊版サイト「Anna’s Archive」を通じて82TiBもの海賊版書籍を共有していた可能性、2000台のAWSサーバーを運用か",
+   "summary": "個人向けAIエージェントの「Muse」や大規模言語モデル「LLaMA」を開発するMetaが、2026年12月に閉鎖された海賊版サイト「Anna's Archive」を通じて約82テビバイト(TiB)もの海賊版書籍を共有していた可能性があると",
+   "link": "https://gigazine.net/news/20261223-meta-annas-archives-seeded-pirated-books/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "無料でAIエージェントを使ってアプリ作成だけでなくメールなどの自動処理やゲーム制作まで複数人で同時・安全にできる「Pi Roam」リリース",
+   "summary": "Pi Roamは場所や参加者を問わずあらゆるものを共同で開発できる共有型開発環境です。従来のコーディング環境の枠を超え、個人のワークフローに合わせてコーディングエージェントを調整する、パートナーとエージェント型メール・カレンダーワークステー",
+   "link": "https://gigazine.net/news/20261223-pi-roam/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "中国は内モンゴル自治区に34GW規模のデータセンターを展開予定",
+   "summary": "AI・半導体産業に関する調査を行っているSemiAnalysisが、中国の「ウエストテキサス」と表現する内モンゴル自治区のデータセンター事情のレポートを公開しました。運用中のデータセンター規模はおよそ4GWにとどまりますが、4GW分が建設中",
+   "link": "https://gigazine.net/news/20261222-inner-monglia-data-center/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "全ユーザーのGeminiチャットタイトルをリアルタイムで取得する方法が発見される",
+   "summary": "知らないユーザーのGeminiチャットのタイトルを取得する方法を発見したとセキュリティ研究者が報告しました。既にGoogleに報告済みで、修正も済んでいるとのことです。続きを読む...",
+   "link": "https://gigazine.net/news/20261222-gemini-chat-title-leak/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIに自動販売機を1年間経営させるベンチマーク「Vending-Bench 3」でGPT-6.3 Astraが2位のClaude Fable 5.2に5倍以上の差をつけて圧勝",
+   "summary": "AIの評価を手がけるAndon Labsが、AIエージェントに仮想空間で自動販売機事業を1年間経営させ、その経営能力を評価するベンチマーク「Vending-Bench 3」を公開しました。19種類のAIモデルを対象にテストした結果、Open",
+   "link": "https://gigazine.net/news/20261222-vending-bench-3/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントのログを提供しオープンモデルの開発を加速させる「commontraces」",
+   "summary": "AIエージェントのトレースを集めたクラウドソーシングコレクション「commontraces」が登場しました。コントリビューターはAIエージェントのトレースをパブリックドメインでアップロードし、ユーザーは誰でも無料でダウンロードして利用するこ",
+   "link": "https://gigazine.net/news/20261222-commontraces/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ブラウザでローカル動作する文字起こしAI「chibi-asr」が登場、読み上げモデルと組み合わせてローカル動作する音声会話AIキャラをウェブサイトに実装可能",
+   "summary": "ウェブサイトに組み込んでブラウザ上でローカル実行できる音声認識モデル「chibi-asr」が登場しました。音声合成モデル「chibi-tts」などと組み合わせることでブラウザ上で動作する音声会話AIを作ることができます。続きを読む...",
+   "link": "https://gigazine.net/news/20261222-chibi-asr-llm/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Anthropicの自社AIを利用したAI開発を制限する方針にMistral AIのCEOが「他人から学んだのに」と痛烈批判",
+   "summary": "AIエージェントのClaudeを開発するAnthropicは2026年12月、AIの研究開発にClaudeを利用する際の制限を強化すると発表しました。これに対しフランスのAI開発企業・Mistral AIのアーサー・メンシュCEOが、Xで「",
+   "link": "https://gigazine.net/news/20261222-mistral-ai-ceo-anthropic-against/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIチップの中国向け輸出規制を強化する法案がアメリカ議会両院を通過",
+   "summary": "人工知能向けに用いられる半導体の対中輸出規制を強化する内容の「2026年輸出規制近代化法」法案が、アメリカ上院での満場一致での可決に続いて、下院も331対0の満場一致で可決しました。法案はドナルド・トランプ大統領に回され、大統領が署名すると",
+   "link": "https://gigazine.net/news/20261222-house-passes-export-controls-modernization-act/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Epic Gamesが自社製品をAIに学習させる行為を禁止へ、フォートナイトなど自社ライセンス製品に適用予定",
+   "summary": "ゲーム「フォートナイト」などを開発するEpic Gamesがサービス利用規約を更新し、AI学習に関する条項を盛り込んだことが分かりました。Epic Gamesは以前から積極的にAIの導入を進めているため、一部では「自分たちはAIを使うのに他",
+   "link": "https://gigazine.net/news/20261222-epic-games-ai-training-tos/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「Anthropicを有利に扱わない」「他AIの不正行為を人間に報告する」などAnthropicがClaudeの「憲法」を改訂",
+   "summary": "AIエージェントのClaudeを開発するAnthropicが2026年12月21日、Claudeの行動指針や価値観を定義した「Claude’s constitution(Claudeの憲法)」を改訂しました。内容およびアプローチは2026年",
+   "link": "https://gigazine.net/news/20261222-anthropic-updating-claudes-constitution/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "中国製AI「Kimi K3.2 Flash」が登場、コスパ重視モデルながらKimi K3.1 Proと同等の性能を発揮し近日中にオープンウェイトモデルとしても公開予定",
+   "summary": "中国企業のMoonshot AIがAIモデル「Kimi K3.2 Flash」を発表しました。Kimiシリーズで初のコスト効率を重視したFlashモデルです。続きを読む...",
+   "link": "https://gigazine.net/news/20261222-kimi-k3-2-flash/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Googleが「AI検索により元記事のクリック数が大幅に減少」したことを認める記事を削除、理由は編集上のミス",
+   "summary": "Googleが検索に「AIによる概要」や「AIモード」といったAI機能を統合するにつれ、ウェブサイトの運営者からはトラフィックの減少が報告されていますが、Googleの検索責任者は「AI機能の導入後も検索クリックの総量は安定している」と主張",
+   "link": "https://gigazine.net/news/20261222-google-blames-editorial-lapse-deleted-blog-ai-search-traffic-declines/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "国産AIモデル「edama-petit-0.1」が無償公開される、日本でフルスクラッチ開発されたモデルでGGUF公開済みなので手軽に試せる",
+   "summary": "日本企業のThird IntelligenceがAIモデル「edama-petit-0.1-31b-a3b」をオープンウェイトモデルとして公開しました。既存モデルのファインチューニングではなく、事前学習も含めてフルスクラッチで開発された独自",
+   "link": "https://gigazine.net/news/20261222-third-intelligence-edama-petit/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "MetaがAIエージェントのMuse同士が連携できる「Muse Network」と「Shared Spaces」を発表",
+   "summary": "Metaが個人向けAIエージェント「Muse」同士が直接やり取りできる「Muse Network」と、Museで作成したSpacesを他のユーザーと共有できる「Shared Spaces」を2026年12月21日に発表しました。家族や友人、",
+   "link": "https://gigazine.net/news/20261222-meta-muse-network-shared-spaces/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Microsoftのサティア・ナデラCEOが「AI研究所がサイバーセキュリティ危機を引き起こし金儲けに利用している」と非難",
+   "summary": "AIの急速な進化に伴い、サイバー攻撃による被害が急増しています。これを受け、AI企業のトップからも「AI開発を減速させるべき」という意見が上がっていますが、Microsoftのサティア・ナデラCEOはAI研究所がサイバーセキュリティの危機を",
+   "link": "https://gigazine.net/news/20261222-microsoft-ceo-blasts-ai-labs-cybersecurity-cashing/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAIが科学的発見を加速させるモデル「GPT-Ada」を発表＆研究者向け最先端モデル公開プログラム「OpenAI Voyager」も開始",
+   "summary": "OpenAIが、企業や研究機関をAIの最前線へとつなぐ新しいプログラム「OpenAI Voyager」を発表しました。このプログラムを通じて最初に提供されるモデル「GPT-Ada」も公開されています。続きを読む...",
+   "link": "https://gigazine.net/news/20261222-openai-voyager-gpt-ada/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "“場所の意味”をAIに理解させるための新技術も。地理空間データ活用の近未来、TomTomのCEOらが語る【地図と位置情報】",
+   "summary": "グローバル向けに地理空間データを提供するTomTom（トムトム）が顧客企業やパートナー企業、報道関係者などを対象としたプライベートイベント「TomTom Discover」を12月10日に都内で開催した。今年4月にCEOに就任したマイク・ス",
+   "link": "https://internet.watch.impress.co.jp/docs/column/chizu3/2166533.html",
+   "source": "INTERNET Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「AI検索の普及で、情報元のサイトへアクセスする人は減少している」とのブログ記事をGoogleが掲載するも即削除【やじうまWatch】",
+   "summary": "ウェブサイトの運営側にとって、検索エンジンにおけるAI要約の導入以降、情報元ソースであるウェブサイトへのアクセスが激減しているのは共通の認識だが、Googleはこれを認めず、「AI検索の導入後もウェブサイトへのトラフィックは安定している」と",
+   "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2166795.html",
+   "source": "INTERNET Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "アマゾン、AIエージェントの「Instinct」からショッピング可能に",
+   "summary": "Amazonは21日(米国時間)、AIエージェントサービスを展開するInstinctとの連携を米国で開始すると発表した。Instinctに買い物の相談をすると、ニーズや好みを把握しながら、Amazonの商品ラインナップから適した商品を提案す",
+   "link": "https://www.watch.impress.co.jp/docs/news/2166909.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAI、最先端モデル提供は研究機関に限定 半導体設計もできる「GPT-Ada」",
+   "summary": "OpenAIは、企業や研究機関に最先端のAIモデルや開発中の機能を提供する新プログラム「OpenAI Voyager」を発表した。同プログラムの最初のモデルとして「GPT-Ada」を提供する。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2166888.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "メルカリ、Museから商品を出品・検索可能に",
+   "summary": "メルカリは22日、MetaのパーソナルAIエージェント「Muse」との連携機能を提供開始した。会話を通じて「メルカリ」への商品出品や出品中の商品管理が可能。商品検索・閲覧に加え、AIとの会話だけで出品内容の作成から実際の出品まで進められる。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2166872.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ソフトバンクと大和ハウス工業、建設業のフィジカルAI実装へ協業",
+   "summary": "ソフトバンクと大和ハウス工業は、建設業界に特化したフィジカルAIの社会実装に向けて協業を開始した。建設業界の人手不足や技能継承などの課題解決と、建設現場の安全性・生産性の向上を目指す取り組み。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2166836.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "JCBとグーグル、AIが商品探しから決済まで行なう“安全な”買物体験で協業",
+   "summary": "ジェーシービー(JCB)とグーグル・クラウド・ジャパンは、Agentic AI/Agentic Commerce領域における協業検討に関する基本合意書(MOU)を締結した。AIエージェントが商品の探索から購買・決済に関与する時代を見据えた決",
+   "link": "https://www.watch.impress.co.jp/docs/news/2166829.html",
+   "source": "Impress Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
