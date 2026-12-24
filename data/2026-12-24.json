@@ -1,0 +1,437 @@
+{
+ "date": "2026-12-24",
+ "groups": [
+  {
+   "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
+   "summary": "OpenAIのサム・アルトマンCEOは、最先端AIを監督する米連邦機関の新設をXで提案した。能力上限の設定や「safety case」の提出義務、検査権限を持たせ、将来的には人間に対するAIの「賢さ」にも上限が必要と主張。国際標準の策定も主",
+   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Claude Code開発者「今の私の使い方」12選を紹介　「1年前から大きく変わった」",
+   "summary": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く",
+   "summary": "「AI活用がなぜ成果につながらないのか」という問いに対し、「AI人材の不足」を挙げる企業は多い。では、AI活用を外販事業につなげている企業はAI人材をどのように確保しているのか。矢崎総業の丹下 博氏にその考え方と手法を聞いた。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増",
+   "summary": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して",
+   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "フィジカルAIが「どうせPoCだけ」と言われる理由　成否を分けるのはロボットだけではなかった",
+   "summary": "フィジカルAIを現場に入れようとすると、「どうせPoCだけではないのか」「人件費の方が安いのではないか」といった疑問が出るという。導入を前に進めるには何から始め、効果をどう示せばよいのか。エヌビディア、日立製作所、日立ヴァンタラの担当者の議",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "フィジカルAIでも「ベンダーロックイン」は起きるのか？　手術ロボット市場に見る“教訓”",
+   "summary": "フィジカルAIの社会実装が先鋭的な形で進む手術ロボット業界では、機械を売り切るモデルから、データとソフトウェアで価値を提供し続けるモデルへの転換が進んでいる。IT部門や経営層が持ち帰れる教訓を探る。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "細田守監督が語る「なぜ、AIの企画は面白くないのか」　アイデアの質が悪いのではなく……",
+   "summary": "「AIに企画を頼むといくつも出してくれる。でも、全く面白くない」。『サマーウォーズ』の細田守監督は、アイデアの質ではなく「自分の動機と結びつかないから空回りする」と指摘する。市場規模4兆4491億円に達したアニメ業界は人手不足でAI活用が進",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIが「6000ページの資料」を作る時代　なぜ最先端企業ほど「昭和の会話」に戻るのか？",
+   "summary": "AIが資料づくりや情報共有、根回しまで担うようになった会社で、人間同士が直接話す機会が増えているという。AI開発会社のLaboro.AIで起きている変化から、AI時代の会議や組織、人間の仕事のあり方を考える。",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "日経225で「AIエージェント」本番運用はわずか18社　「AIチャット」止まりの実態が浮き彫りに",
+   "summary": "生成AIを導入しても検索や文書作成の補助にとどまり、業務全体の自動化に至らない企業は多い。日経平均構成225社を対象にした調査では、生成AIを本番運用する企業は149社に上った一方、AIエージェントを本番運用する企業は18社にとどまった。",
+   "link": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「ホロライブ」運営のカバー、情報漏えいか　Notion AI事案に起因　「公表までに時間を要した」理由は？",
+   "summary": "VTuber事務所「ホロライブプロダクション」を運営するカバーは、同社が利用するクラウド型ワークスペース「Notion」のAI機能「Notion AI」で扱った一部の情報が漏えいした可能性があると発表した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "個人向けAI「Muse」、日本では何に使われている？　上位3つの用途は",
+   "summary": "MetaのAIエージェント「Muse」は、日本で何に使われているのか。日本法人代表が語った。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "個人向けAI「Muse」、日本でビジネス利用も開拓へ　freeeなど7社と連携",
+   "summary": "米Meta日本法人のFacebook Japanは12月23日、個人向けAIエージェント「Muse」が新たに7社のサービスと連携すると発表した。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIが賢くなっても、使う人が賢くなるとは限らない――素人の「マルナゲドン」で起きる悲劇と対策",
+   "summary": "素人がAIにタスクを丸投げすることでどのような弊害があるのか。どうすればAIを使いながら良いアウトプットが出せるのか。架空のストーリーを基に解説する。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
+   "summary": "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業",
+   "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「AIによる投票禁止」音楽ナタリーが注意喚起　背景に「Museで懸賞大量応募」の動き？",
+   "summary": "ネット懸賞への応募や投票を、AIエージェントに代行させる動きは広がっている。こうした用途によく使われているとみられるのが、米MetaのパーソナルAIエージェント「Muse」だ。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004321/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
+   "summary": "人月計算で見積もるITサービスの値付けが、AIの登場で変わり始めた。成果に払うのか、使った分だけ払うのか。ベンダーの価格モデル転換と、値上げや従量課金に向き合うユーザーの視点から、2027年に向けたIT調達のヒントを探る。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ",
+   "summary": "Databricksのイベントに楽天、みずほのキーパーソンが登壇。AI向けデータ基盤構築の全貌を語った。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開",
+   "summary": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明か",
+   "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Cloudflareのサイバー攻撃対策チームへの問い合わせ件数が3000％増加",
+   "summary": "AIを活用したサイバー攻撃が急増しており、セキュリティ企業は顧客の受け入れを拒否せざるを得ない状況に陥っています。新たに、Cloudflareが「12月以降、Cloudflareのサイバー攻撃対応チームへの問い合わせ件数が3000％も増加し",
+   "link": "https://gigazine.net/news/20261224-cloudflare-reports-3000-jump-cyberattack-response-calls/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「吾輩」「麻布十番」「〆切」などを正しく読める日本語音声合成AI「LongTail-TTS」をSakana AIが無償公開",
+   "summary": "日本のAI企業であるSakana AIが日本語音声合成モデル「LongTail-TTS」を公開しました。「吾輩」「麻布十番」「〆切」といった書き言葉を正しく読めるのが特徴です。続きを読む...",
+   "link": "https://gigazine.net/news/20261224-sakana-ai-longtail-tts/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Windows標準搭載の「フォト」をAIエージェントで高速化・高機能化した際に得た教訓をMicrosoftが解説",
+   "summary": "MicrosoftはAIエージェントを活用してWindowsの写真管理アプリ「フォト」のフロントエンドをゼロから書き直したことを2026年11月に発表しました。AIエージェントを活用した開発過程で得られた知見について、Microsoftが公",
+   "link": "https://gigazine.net/news/20261224-microsoft-photos-ai/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAIがIntel搭載MacでのChatGPTとCodexのサポートを終了",
+   "summary": "OpenAIがIntel搭載MacにおけるChatGPTのデスクトップアプリおよびCodex CLI、Codex IDE拡張機能のサポートを終了すると発表しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261224-intel-mac-support-chatgpt-codex-end/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功",
+   "summary": "OpenAIのGPT-6.3 Astraにスマートフォンで録音した筆記音を分析させ、紙に何と書いたのかを推測させる実験の結果が2026年12月21日に公開されました。GPT-6.3 Astraは無作為に選ばれた英単語20個のうち11個を正し",
+   "link": "https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AnthropicがOSSの脆弱性をスキャンして2万1000件以上の修正パッチを提出したことを報告",
+   "summary": "Anthropicが提供している無料AIセキュリティスキャンサービスの「OSS Scanner」が、リリースから2カ月で594のプロジェクトに使われたことが分かりました。合計で2万1337件のパッチ適用に役立ったそうです。続きを読む...",
+   "link": "https://gigazine.net/news/20261224-oss-scanner-report/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "中国製高性能AIモデル「GLM-5.4」がオープンウェイトモデルとして無償公開される",
+   "summary": "中国企業のZ.aがAIモデル「GLM-5.4」をオープンウェイトモデルとして公開しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261224-glm-5-4-open-weight/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "どのAIサブスクがオトクかが分かる「AI subscription picker」",
+   "summary": "「AI subscription picker」はAIサブスクリプションプランと直接API価格を比較・分析するツールであり、AIの利用コストを理解し最適なプランを選択するのに必要な情報を提供することを目的としています。続きを読む...",
+   "link": "https://gigazine.net/news/20261224-calculate-ai-cost/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "無料でAIコーディングエージェントの動作を検証・分析し問題点を特定できるオープンソースCLI「Gauge」",
+   "summary": "開発したツールやAIに作業手順を伝えるSkillをAIコーディングエージェントに正しく使わせるには、実行時の挙動を確認し続ける作業が欠かせません。そこでローカルの仮想環境Dockerと手元のエージェントを組み合わせ、コマンドラインからアカウ",
+   "link": "https://gigazine.net/news/20261223-gauge/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
+   "summary": "AIモデルの性能評価を手がけるVals AIが、OpenAIの「GPT-Ada」で動作する200体のCodexエージェントを使い、学習を一切行わずに1億パラメータ規模の言語モデル「Loch Ericht」を構築することに成功したと発表しまし",
+   "link": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "NVIDIAのジェンスン・フアンCEOが「なぜオープンソースがAIサイバーセキュリティに重要なのか」を語る、不倫騒動の後悔と教訓も",
+   "summary": "NVIDIAのジェンスン・フアンCEOがポッドキャスト番組「No Priors」に出演し、「不倫騒動についての後悔や教訓」「NVIDIAと国家安全保障」「なぜオープンソースがAIサイバーセキュリティにおいて重要なのか」などについて語りました",
+   "link": "https://gigazine.net/news/20261223-jensen-huang-nvidia-no-priors/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "アメリカ軍への攻撃に使用されたイラン製ドローンの残骸からNVIDIA製AIチップ発見",
+   "summary": "中東地域にあるアメリカ軍施設の攻撃に用いられたイラン製ドローンの残骸を調査したところ、NVIDIA製AIチップファミリーの「Jetson Orin」や「Jetson Thor」が搭載されていたことがわかりました。続きを読む...",
+   "link": "https://gigazine.net/news/20261223-iranian-drones-nvidia-chips/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "小型高速AIモデル「LFM3」をさらに高速化する投機的デコーディング用ドラフトモデル「LFM3-DFlash2」が登場、スマホで200tok/s超えを実現",
+   "summary": "Liquid AIがLFM3シリーズを投機的デコーディングで高速化するためのドラフトモデル「LFM3-DFlash2」を公開しました。Galaxy S26 UltraでLFM3-1.7BやLFM3-VL-2Bの4ビット量子化版を実行して毎秒",
+   "link": "https://gigazine.net/news/20261223-lfm3-dflash2/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "400万トークを扱える低コスト推論モデル「SubQ Savant 1.5」が登場",
+   "summary": "現地時間の2026年12月21日、アメリカのAI研究企業であるSubquadraticが400万トークンの長大コンテキストウィンドウを備えた低コスト推論モデルの「SubQ Savant 1.5」を発表しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261223-subq-savant-1-5/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ローカルAIをエージェントとして使える「Bionic」のiPhoneアプリ版が登場、外出先から自宅で動作中のAIモデルにアクセス可能",
+   "summary": "Bionicはオープンウェイトモデルをローカルで実行してエージェントとして活用できるアプリです。新たにBionicのiOSアプリ版が登場しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261223-bionic-lm-studio-iphone/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "1枚の画像から3D世界を生成するAI「Martel」が登場、動画ではなく立方体の集まりとして世界を表現",
+   "summary": "AMD傘下のAI企業World Labsが、世界を3Dモデルで構築する世界モデル「Martel」を発表しました。1枚の画像から世界を構築できます。続きを読む...",
+   "link": "https://gigazine.net/news/20261223-martel/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Claude Codeの生みの親が「ソフトウェアのシンギュラリティ」に突入しつつあると指摘、AIによる開発が計画よりも速くなる時代に",
+   "summary": "AIの進化によってソフトウェアの開発速度が飛躍的に向上しています。AnthropicのAIコーディングツール「Claude Code」の生みの親であるボリス・チェルニー氏は2026年12月21日に公開したブログ記事で、ソフトウェアを開発する",
+   "link": "https://gigazine.net/news/20261223-software-singularity/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIハッキングの急増に伴い対応能力の限界に達したサイバーセキュリティ企業が顧客の受け入れを拒否する状況に陥っている",
+   "summary": "AIの進化に伴いサイバー攻撃の件数は劇的に増加しており、AIを利用したハッキングが2026年7月から11月にかけて91倍に増加したとも報告されています。あまりにサイバー攻撃に関する報告が相次いだ結果、サイバーセキュリティ企業が顧客の受け入れ",
+   "link": "https://gigazine.net/news/20261223-ai-cyberattacks-overwhelming-cyber-defense-firms/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「どの科学者が最先端のAIを使えるかを少数のAI企業だけが決めるのは極めて非科学的で危険」としてMistralが「Mistral Discovery」を発足、科学の進歩を加速するAIのオープンな開発へ",
+   "summary": "フランスのAIスタートアップ・Mistralが、オープンなAI開発を掲げた新しい研究チーム「Mistral Discovery」を発足しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261223-mistral-discovery/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Anthropicが未公開の最先端AI「モデル8」の学習完了を公表、AIの自己改善を抑える14日間の利用制限も試験実施",
+   "summary": "Anthropicが2026年12月21日、未公開の内部AIモデル「モデル8」の学習が完了したことを明らかにしました。さらに新たなAIモデルの学習完了から14日間は次世代AIの性能向上を目的とした研究への利用を制限する取り組みを試験的に実施",
+   "link": "https://gigazine.net/news/20261223-anthropic-speed-limit/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Anthropicは自己改善型AIが2027年夏までに登場すると予想、ホワイトカラーの仕事をこなせるAIモデルをAI自身が開発可能に",
+   "summary": "AI企業のAnthropicが、AIによってより高性能なAIを開発する「再帰的自己改善(RSI)」が早ければ2027年夏までに実現し、ホワイトカラーの仕事をこなせるAIモデルを開発できるようになると予測していることが、Financial T",
+   "link": "https://gigazine.net/news/20261223-anthropic-recursive-self-improvement/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "特定のAIモデルで出力されたことを証明する「FlashProve」をAnthropicがアップデート、アーキテクチャの隠ぺいや効率性向上など",
+   "summary": "高性能AI「Claude」の開発で知られるAnthropicは、特定のAIモデルで出力が生成されたことを証明する仕組み「FlashProve」を開発しています。新たにAnthropicが、FlashProveの安全対策や効率性を向上させるア",
+   "link": "https://gigazine.net/news/20261223-anthropic-flashprove-update/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "英警察、現場で好評だったAIによる供述書作成ツールの採用を見送り。その理由とは【やじうまWatch】",
+   "summary": "供述書作成を支援する警察向けのAIツールが、節約できる作成時間よりも誤りをチェックする時間がかかるとして、英国で採用が見送られたことが明らかになった。",
+   "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2167590.html",
+   "source": "INTERNET Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AI駆動型セキュリティ人材拠点「WISH」、IPAが立ち上げ。“攻撃者視点での対策”を実施",
+   "summary": "独立行政法人情報処理推進機構（IPA）は12月22日、「AI駆動型サイバーセキュリティ人材拠点」（WISH：White-hat Innovation &amp; Security Hub）の立ち上げを発表した。",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2167434.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Meta、六本木でパーソナルAIエージェント「Muse」のポップアップイベント開催、12月27日まで　クッキーがもらえてグッズも当たる！　ストアで「1日を除いて首位を維持」の人気",
+   "summary": "Metaは、パーソナルAIエージェント「Muse」の期間限定ポップアップイベント「Meet your Muse」を、12月23日～27日まで六本木ヒルズ アリーナ（東京都港区六本木6-10-1）で開催している。入場は無料で、開催時間は11時",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2167374.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "子どもの写真、SNSに載せて大丈夫?　AI時代に親が知っておくべきリスク",
+   "summary": "クリスマスに帰省、お正月の初詣と、年末年始は子どもの写真を撮る機会が一気に増える時期です。久しぶりに会った祖父母との一枚を、SNSに載せたくなる人も多いでしょう。ただ、生成AIの普及によって、写真1枚でできることはこの数年で大きく変わりまし",
+   "link": "https://www.watch.impress.co.jp/docs/topic/2166555.html",
+   "source": "Impress Watch",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Meta「Muse」の“ジョリー”が六本木に　ポップアップに行ってきた",
+   "summary": "Metaは、パーソナルAIエージェント「Muse」の国内初となるポップアップイベント「Meet your Muse」を、12月23日～27日の5日間、東京・六本木ヒルズアリーナで開催する。入場は無料。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2167384.html",
+   "source": "Impress Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Meta「Muse」日本で本格展開　TimeTree・freee・アソビュー!など連携",
+   "summary": "Metaは23日、パーソナルAIエージェント「Muse」の日本における利用動向や今後の展開について説明会を開催した。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2167361.html",
+   "source": "Impress Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "対面でリアルタイム翻訳「AI翻訳イヤホン」　iFLYTEK",
+   "summary": "iFLYTEK JAPAN AI SOLUTIONSは、60言語の双方向リアルタイム翻訳に対応した「iFLYTEK AI翻訳イヤホン」を発売した。価格は64,800円。公式ストアやAmazon.co.jp、楽天市場のほか、ヨドバシカメラとビ",
+   "link": "https://www.watch.impress.co.jp/docs/news/2167263.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAI「dots」、会議の文字起こし・議事録作成に対応",
+   "summary": "OpenAIは22日、ChatGPTのAIエージェント「dots」に、Web会議の文字起こしや議事録作成などを行なう機能を追加した。macOS版ChatGPTアプリのBusinessおよびEnterpriseユーザー向けに順次展開している。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2167229.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
