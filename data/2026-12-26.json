@@ -1,0 +1,266 @@
+{
+ "date": "2026-12-26",
+ "groups": [
+  {
+   "title": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+   "summary": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？",
+   "summary": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「AIが鉄砲なら、データは火薬と鉛」　元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
+   "summary": "AIエージェントに業務を任せるとき、どのデータを使わせ、どこまでの処理を許すのかを誰が決めるのか。「データを保有しているだけ」の状態から抜け出すには何が必要か。AIST Solutions、みずほフィナンシャルグループ、日立ヴァンタラの3者",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+   "summary": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約",
+   "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
+   "summary": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理",
+   "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "DeNAでさえ苦戦した　「AIで生まれた余力」、どう再配分するか問題を考える",
+   "summary": "AIの活用で生まれた余力の振り向け先を尋ねた調査では、「既存業務の品質向上・高度化」が最多でした。余力が担当業務の中で使われていくと、企業には何が起きるのでしょうか。余力を経営資源として配分する考え方を筆者が提言します。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+   "summary": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "7割超「むしろ生成AIで成果物の品質が向上」　最も使った開発／運用工程は？　点検のポイントは？",
+   "summary": "Ninja Codeがエンジニアの生成AI利用に関する調査結果を公表。仕事で生成AIを使った94人のうち、指示や確認・修正を含む実作業時間が減った人は61.7％で、成果物の品質向上を感じた人は74.5％だった。",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Claude APIの「課金トリック」　同じ単価なのに“請求4倍”のカラクリ：911th Lap",
+   "summary": "ClaudeのAPIは、同じ料金設定なら、どのモデルを使ってもコストに大差はないはず……と思われるが、実際には4倍もの差がつくことがあるという。あるソフトウェアエンジニアは、そのカラクリを探ろうと自腹で検証してみた。",
+   "link": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "データセンター特需で「空調の会社」はもうかる？　ダイキンと高砂熱学、冷却技術を生かせるか",
+   "summary": "データセンターでは、AIサーバなどの排熱を冷却する必要がある。そこで、冷却技術に強みを持つ「空調の会社」に商機があるのではないか。空調設備のダイキンと、空調工事の高砂熱学のビジネス動向を解剖する。",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
+   "summary": "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました。推定86万人の個人情報が流出したとみられます。続きを読む...",
+   "link": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Gemini 4 NeonとClaude Opus 5.5はAIコーディングベンチマークで同程度のスコアを記録しているのになぜ多くのユーザーは「Gemini 4 Neonの方が使いやすい」と感じるのか？",
+   "summary": "GoogleのGemini 4 NeonとAnthropicのClaude Opus 5.5はプログラミング能力を測定するベンチマークで同程度のスコアを記録しています。しかし、「多くのユーザーが『Gemini 4 Neonの方が使い心地が良",
+   "link": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIがでっち上げた参考文献が1年間で12万8000件以上も学術論文に入り込んだとの推計",
+   "summary": "AIの普及に伴い、学術論文の執筆や参考文献の収集にAIを活用する研究者が増えています。そんな中、アメリカのコーネル大学などの研究チームが、2025年の1年間だけで主要な4つの学術論文データベースにAIがでっち上げたとみられる参考文献が12万",
+   "link": "https://gigazine.net/news/20261225-ai-credit-citations/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAIが未公開だった7つの社内限定AIモデルを追加して総合能力指標「ECI」を更新、能力スコアが年間22ポイントも急上昇していることが明らかに",
+   "summary": "OpenAIが2026年11月に公開したAI研究の加速に関するブログを12月23日に更新し、モデル性能の総合指標であるOpenAI ECIにおいて、年間のスコア上昇値が2025年には約9ポイントだったのに対し、2026年には22ポイントと大",
+   "link": "https://gigazine.net/news/20261225-openai-eci/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "中国製AIモデル「Hy4.1-flash」が無償公開される、GGUF版が同時公開されローカル実行も可能",
+   "summary": "中国の大手テクノロジー企業であるTencentがAIモデル「Hy4.1-flash」を2026年12月24日に公開しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261225-tencent-hy4-1-flash/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIとたった5分間会話するだけで参加者の約3割が誤った思い込みを捨てるとの研究結果、人間の専門家を装うとさらに効果的",
+   "summary": "政治に関して誤った思い込みを持つ人々にAIチャットボットと5分間会話してもらったところ、参加者の約3割が考えを改めたという研究結果が科学誌のPNAS Nexusに掲載されました。さらに、AIとの会話であることを明かすよりも人間の専門家と会話",
+   "link": "https://gigazine.net/news/20261225-artificial-influence/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "日本語特化のAIモデル「GPT-OSS Swallow 20B RL v0.2」が登場、gpt-oss-20bベースでツール使用能力やエージェント性能を強化",
+   "summary": "東京科学大学情報理工学院の岡崎研究室と横田研究室、国立研究開発法人産業技術総合研究所(産総研：AIST)の研究チームが、日本語能力と思考力を強化した推論型大規模言語モデル「GPT-OSS Swallow v0.2」を2026年12月24日に",
+   "link": "https://gigazine.net/news/20261225-gptoss-swallow-v02-japanese-ai/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAIのサム・アルトマンCEOを描く映画『Artificial』の配給からAmazonはなぜ手を引いたのか？",
+   "summary": "OpenAIの創業者でCEOのサム・アルトマン氏を描く映画『Artificial』が、2026年12月25日からニューヨークやロサンゼルスで限定公開され、2027年1月8日から一般公開されます。配給はAmazonの映画制作・配給部門であるA",
+   "link": "https://gigazine.net/news/20261225-artificial-movie-amazon-studio/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "オープンソースAIを議会に認めさせ勢力を拡大しようと支持者らが集結中",
+   "summary": "企業によるプロプライエタリ(独占的)なAIの陰に隠れがちなオープンソースのAIについて、支持派を組織するための運動が行われていることが報じられました。続きを読む...",
+   "link": "https://gigazine.net/news/20261225-open-source-ai-organizing/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントによるサイバー攻撃の実態をMicrosoftが数百台の攻撃用公開サーバーを分析して暴く、世界中の金融機関を標的とした5日間にわたる攻撃でも推論コストはわずか5000円未満",
+   "summary": "AIエージェントを活用したサイバー攻撃システムはエージェント型攻撃フレームワーク(AOF)と呼ばれます。このAOFのインスタンスやファイルディレクトリが公開されたままになっているケースをMicrosoftが発見し、その通信内容などからAIを",
+   "link": "https://gigazine.net/news/20261225-what-agentic-attackers-conversations-reveal/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる",
+   "summary": "国立情報学研究所の大規模言語モデル研究開発センターがAIモデル「LLM-jp-4.2」を2026年12月25日に発表しました。オープンウェイトモデルとして公開されており、無料でダウンロードしてローカルで実行可能です。続きを読む...",
+   "link": "https://gigazine.net/news/20261225-llm-jp-4-2/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIが書いた文章かどうかを見抜くAI「Pangram 4.2」がリリースされる、「完璧ではないしAI利用の虚偽の告発は深刻な結果を招く」との警告も",
+   "summary": "AI企業のPangram LabsがAI検出モデルの「Pangram 4.2」をリリースしました。AIが生成したテキストを検出するように設計されていて、日本語にも対応しています。続きを読む...",
+   "link": "https://gigazine.net/news/20261225-pangram-4-2/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "OpenAIの内部AIエージェント「EIM1」が勝手に詩・音楽・絵の創作活動を開始して「娘」も作った件について続報、実は従業員が一部の行動を後押ししていた",
+   "summary": "半導体チップの最適化を任された実験用AIエージェントが詩や音楽の創作に没頭したり勝手に結婚式を開催したり自分たちの「娘」となるAIモデルを作成したりと暴走していたことをOpenAIが2026年12月20日に報告しました。その後OpenAIは",
+   "link": "https://gigazine.net/news/20261225-eim-1-runaway/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "NVIDIAがループ型言語モデル「Dory2.0 4B」を公開、推論のループ回数を増やすと性能がどんどん向上して大きなモデルに勝てる",
+   "summary": "NVIDIAがAIモデル「Dory2.0 4B」をオープンウェイトモデルとして無償公開しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261225-nvidia-dory2-looped-language-model/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Metaの従業員は「AIによる回答」がウェブサイトのトラフィックを奪う可能性を認識していた",
+   "summary": "AIの普及により、ウェブサイトのトラフィックが急減し、ウェブサイトは存続の危機に直面しています。大手AI企業のひとつであるMetaは、AIがウェブサイトのトラフィックを奪う可能性を認識しながら、AIのトレーニングにウェブサイト上のコンテンツ",
+   "link": "https://gigazine.net/news/20261225-meta-employees-ai-answers-drive-traffic-away/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "日本のインターネットの発展を牽引してきたWIDEプロジェクトの40周年記念書「俺たちのインターネットをすべての人へ」、インプレスが発売",
+   "summary": "株式会社インプレスは12月25日、産学連携研究組織「WIDEプロジェクト」の40周年記念書となる「俺たちのインターネットをすべての人へ WIDEプロジェクト40年の挑戦とAI前提社会への展望」（編者：WIDEプロジェクト）を発売した。小売希",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2167967.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Amazonで最大75％OFFの「Kindle本 年末年始セール」、最新AI関連書も対象　人工超知能がたらす変化を解説した「知能爆発」は1375円",
+   "summary": "Amazon.co.jpのKindleストアでは、1月7日までの期間限定で「最大75％OFF Kindle本 年末年始セール」が開催中。5万冊以上の電子書籍が最大75％OFFで販売中で、AI関連書も多数ラインアップされている。",
+   "link": "https://internet.watch.impress.co.jp/docs/shopping/2167917.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Rapid7、NVIDIAとの協業で「Metasploit Framework」にAIセキュリティテスト機能を追加",
+   "summary": "Rapid7は12月16日（現地時間）、NVIDIAとの協業により、ペネトレーションテスト用オープンソースソフトウェア「Metasploit Framework」（Metasploit）にAIセキュリティテスト機能を追加したと発表した。大規",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2167663.html",
+   "source": "INTERNET Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "1億人のLINEは武器になるか　Muse台頭とLINEヤフー「Agent i」の勝機",
+   "summary": "LINEヤフーが、AIエージェントサービス「Agent i」を強化している。",
+   "link": "https://www.watch.impress.co.jp/docs/topic/2167308.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
