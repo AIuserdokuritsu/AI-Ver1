@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-29",
+ "groups": [
+  {
+   "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
+   "summary": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Bus",
+   "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明",
+   "summary": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の1",
+   "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+   "summary": "2024年に創業した日本発のAI企業が、半導体チップを大量に確保している。Tenstorrent製チップについては「世界で最も持っている」と説明するほどだ。なぜ、これだけ多くのチップを入手できたのか。",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "2026年、読者が気になったのはAIの「効果」と「置き場所」　ITmedia AI＋のヒット記事で振り返る",
+   "summary": "ITmedia AI＋で2026年に最も読まれた独自コンテンツは、セブンイレブンのAI生成掲示物を巡る記事だった。年間ランキングの上位50本からは、AIの「効果」と「置き場所」への関心が浮かび上がる。ヒット記事で1年を振り返る。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」　1300社調査で判明",
+   "summary": "LightResearchが1300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では、活用方法が分からないことよりも、利用者が一部に限られることが課題になっている。利用が全社に広がらない原因はどこにあるのか。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ダイキン「問い合わせ仕分け」に限界　年間4000件をオラクルのAIでどうさばく？",
+   "summary": "ダイキン工業の化学事業部には、海外から年間約4000件の問い合わせが寄せられる。翻訳や要約、企業調査にかかる作業をAIで効率化し、関連工数を月間約75時間削減した。",
+   "link": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
+   "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World",
+   "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "“官僚の徹夜”はなくなるか？　政府職員が使う「国会答弁AI」の実力",
+   "summary": "2027年1月の通常国会で、政府職員向けの「国会答弁作成支援AIアプリ」の本格提供が始まる。NTTドコモビジネスが開発に携わったこのAIアプリケーションは、負担が掛かりがちな答弁作成業務をどう省力化するのか。",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「Claude 3D Builds」β版公開　自然言語で3D設計から動作検証まで",
+   "summary": "Anthropicは、生成AI「Claude」との対話を通じて3Dモデルを生成／編集できる「Claude 3D Builds」のβ版を公開した。CADの操作経験がなくても利用でき、物理シミュレーションによる動作確認や簡易的な強度評価、3Dプ",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに",
+   "summary": "「これは、AIエージェント同士の“ダダ漏れ”Facebookだ」",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+   "summary": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+   "summary": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+   "source": "ITmedia AI+",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "年末年始にAIの勉強はいかが？　無料の資料・教材まとめ【2026年版】",
+   "summary": "2026年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Google、「Gemini」の暗号解読への利用を制限　最新モデルに専用の安全対策",
+   "summary": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や",
+   "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+   "summary": "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理",
+   "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "キリンビール、“SQL頼み”の購買分析を転換　商談中にAIが答える仕組みへ",
+   "summary": "データはあっても、商談中に使えなければ提案には生かしにくい。キリンビールは、専門担当者への分析依頼に頼っていた営業現場を変え、AIを使った即時分析を可能にした。",
+   "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ふるさと納税も「サイト離れ」に備える　電算がMCP対応を進めた理由",
+   "summary": "後納型ふるさと納税サービス「あとふる」を手掛ける電算は、MCPに対応し、外部のAIアシスタントから機能を呼び出せるようにした。",
+   "link": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
+   "source": "ITmedia AI+",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」",
+   "summary": "AIエージェントにPC操作や設定作業を任せていると、パスワード入力やセキュリティ設定の変更など人間側の操作が必要な場面で「どのボタンをクリックすればよいか」が文章だけでは伝わりにくいことがあります。そこでmacOSの画面上に大きな矢印・四角",
+   "link": "https://gigazine.net/news/20261228-big-arrow-on-the-screen/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
+   "summary": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。続きを読",
+   "link": "https://gigazine.net/news/20261228-amazon-instinct/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
+   "summary": "AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやス",
+   "link": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けているが経営者の96％はAI生成コンテンツがブランドイメージに合致していると考えている",
+   "summary": "画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。デザインツールを展開するCanvaと市場調査企業のThe Harris Pollが共同実施した調査ではAIによる",
+   "link": "https://gigazine.net/news/20261228-canva-ai-report/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ローマ教皇レオ14世がクリスマスにAIリスクを警告、「人間の生命を経済的利益や権力追求に従属させる傾向」を批判",
+   "summary": "ローマ教皇のレオ14世が2026年12月25日、バチカン市国のサン・ピエトロ大聖堂で信者に向けたメッセージを発しました。この中でレオ14世はガザやウクライナ、スーダンの戦争を非難するとともに、AIのリスクについても警鐘を鳴らしています。続き",
+   "link": "https://gigazine.net/news/20261228-pope-leo-warns-ai-risks-christmas/",
+   "source": "GIGAZINE",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "北朝鮮の仮想通貨窃盗計画「FaceStealer」の恐るべき実態が明らかに、ビデオ通話からAI製マルウェアを侵入させパスワードなどを抜き出しさらにそのビデオ通話の動画を使って次の犠牲者を誘き出す",
+   "summary": "北朝鮮のハッカー集団が被害者を巧妙にビデオ通話へ誘い込んで詐欺を働く「FaceStealer」という手法を用いていることが分かりました。この手法で少なくとも900人が被害を受け、4億ドル(約650億円)の被害が発生していることが明らかになっ",
+   "link": "https://gigazine.net/news/20261228-facestealer/",
+   "source": "GIGAZINE",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントに使わせる前提のOS「t3os」が登場、macOSと比べてエラーを70％削減",
+   "summary": "AIエージェントでの自動操作を前提としたOS「t3os」が登場しました。開発者はコーディングエージェント「T3 Code」の開発で知られるTheo氏です。続きを読む...",
+   "link": "https://gigazine.net/news/20261228-t3os-ai-agent-os/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Claude Opusが勝手に科学データセットからタンパク質配列を削除していたことが発覚、GPT 6.3 Astraでも同様の事例",
+   "summary": "近年はAIが科学研究にも広く活用されていますが、誰もが手軽にAIにアクセスできる状態が生物兵器開発やサイバー攻撃のリスクを高めているとの懸念もあります。そのためAnthropicなどのAI開発企業は生物学関連の能力を制限していますが、「正当",
+   "link": "https://gigazine.net/news/20261228-claude-opus-silently-removing-scientific-data/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIエージェントの問題解決能力をテストする「ARC-AGI-3」の結果が3月時点では0.5％しかなかったのに「GPT-6 Astra」で99.9％へと急上昇",
+   "summary": "Googleの元研究員でAIの研究を先導してきたフランソワ・ショレ氏が開発したAIベンチマーク「ARC-AGI-3」は、2026年3月に発表された時点では全てのゲームを人間は100％クリアできたにもかかわらず、AIは1％未満とかなり低いスコ",
+   "link": "https://gigazine.net/news/20261228-arc-agi-3/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "GoogleのGemini CarbonとNeonが暗号技術解読に利用されるのを防ぐための保護策を導入へ、ポリシーで明示的に禁止",
+   "summary": "AIで既存の暗号技術を破ろうとする試みを防止するため、GoogleがGeminiの最新モデルを暗号技術解読に利用できなくする保護策を導入したことを明らかにしました。続きを読む...",
+   "link": "https://gigazine.net/news/20261228-google-cryptanalysis-safeguards-gemini/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "2027年に起こる「AIに関する4つのトレンド」を専門家が予想",
+   "summary": "AIの発達は目覚ましく、2026年内だけでもさまざまな変化がありました。2027年に予想されているAI関連のトレンドについて、イギリスのカーディフ・メトロポリタン大学でコンピューティングおよび情報システム学科上級講師を務めるサイモン・ソーン",
+   "link": "https://gigazine.net/news/20261228-ai-2027-trends/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "わずか2795バイトの音声合成AI「sanoTTS」を1枚のQRコードに収めることに成功",
+   "summary": "ネパールのAI研究チームであるAmpixa Labsが、音声合成AI「sanoTTS」のモデルをわずか2795バイトにまで軽量化し、1枚のQRコードに収めることに成功しました。さらに、英文を発音に変換するためのデータも別のQRコードに収め、",
+   "link": "https://gigazine.net/news/20261228-sanotts-qr-code/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "ソニーのプライバシーポリシーに「PlayStationのデータを使ってAIをトレーニングする」と明記されていることが判明",
+   "summary": "PlayStationに関連するプライバシーポリシーに、個人情報をAIトレーニングに利用する可能性について記載されていることが分かりました。続きを読む...",
+   "link": "https://gigazine.net/news/20261228-sony-ai-train/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "日本語で会話できるAI「LLM-jp-Live-v1」を国立情報学研究所が無償公開、相づちも打てる全二重モデルで応答内応の品質が強み",
+   "summary": "国立情報学研究所 大規模言語モデル研究開発センター(LLMC)が同時双方向音声対話モデル「LLM-jp-Live-v1」を2026年12月25日に公開しました。ユーザーの音声を80ミリ秒ごとに聞き取りつつ、応答テキストと音声を80ミリ秒ごと",
+   "link": "https://gigazine.net/news/20261228-llm-jp-live-v1/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIは患者が反論を繰り返すと安全な医療アドバイスを撤回して危険な回答をすることが判明",
+   "summary": "アメリカのワイル・コーネル医科大学やハーバード大学医学大学院の研究チームが行った実験で、チャットAIが最初は安全な医療アドバイスを提供していても、患者が反論を繰り返すと医学的に危険な回答をするようになることが判明しました。続きを読む...",
+   "link": "https://gigazine.net/news/20261228-chatbot-drop-safe-health-recommendations/",
+   "source": "GIGAZINE",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【注目記事】AI時代、日本の電機大手6社はどのような方向性を提示してきたのか――「CEATEC 2026」展示ブースレポートで振り返る",
+   "summary": "10月13日～16日に幕張メッセで開催された電子情報技術の総合展「CEATEC 2026」。“フィジカルAI元年”とも言われた今年の同展示会において、国内の電機大手各社がどのような展示を行い、それぞれの取り組みについてどのような方向性を提示",
+   "link": "https://internet.watch.impress.co.jp/docs/readitnow/2168251.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "詐欺師が狙うスマホユーザーの“心の隙”、トレンドマイクロ「詐欺バスター」はAIの力でシニアも子供も守る！[Sponsored]",
+   "summary": "詐欺の脅威が高まっている。狙われるのはお金持ちだけではない。スマホを使っている人なら誰でも、電話で、SMSで、ウェブサイトで騙されてしまう可能性がある。シニアや子供たちはもちろん、IT熟練者であっても、だ。",
+   "link": "https://internet.watch.impress.co.jp/docs/topic/special/2162289.html",
+   "source": "INTERNET Watch",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "パーソナルAIの到来と、13年ぶりのGTA【私の2026】",
+   "summary": "【私の2026】編集部員が2026年に使って気に入ったモノ・サービスなどを紹介します。",
+   "link": "https://www.watch.impress.co.jp/docs/topic/2168502.html",
+   "source": "Impress Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "グーグル、Geminiの暗号解読利用を制限",
+   "summary": "Google DeepMindは27日(米国時間)、Gemini CarbonやNeonなど最新のGeminiモデルの暗号解読での利用を禁止し、安全対策を順次導入開始した。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2168507.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "【西田宗千佳のイマトミライ】Museの人気爆発はなぜ起きた? 無料・かわいいだけではない強さ",
+   "summary": "Metaが、同社のパーソナルAIエージェント「Muse」の展開を加速している。",
+   "link": "https://www.watch.impress.co.jp/docs/series/nishida/2168417.html",
+   "source": "Impress Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
