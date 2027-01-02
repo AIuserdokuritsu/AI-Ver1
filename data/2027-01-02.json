@@ -1,0 +1,77 @@
+{
+ "date": "2027-01-02",
+ "groups": [
+  {
+   "title": "膨らむ“AIコスト“にご用心　「4つの問い」で分かるAI投資の判断軸とは",
+   "summary": "ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。",
+   "link": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+   "summary": "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+   "source": "ITmedia AI+",
+   "category": "dark",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+   "summary": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。",
+   "link": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+   "source": "ITmedia AI+",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
+   "summary": "Claude CodeやCodexなどのAIコーディングエージェントで開発を進めていると利用上限に達して作業が止まったりAPI利用料がかさんだりすることがあります。そこで既存の定額プラン・割安API・無料枠の3段階を自動で切り替え、AIとの",
+   "link": "https://gigazine.net/news/20270101-9router/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好",
+   "summary": "SpaceX Super Intelligence(SpaceXSI)がAIモデル「Grok 5」を現地時間の2026年12月31日に発表しました。OpenAIやAnthropicのフラッグシップモデルと競合する性能を備えており、記事作成時",
+   "link": "https://gigazine.net/news/20270101-grok-5-beta/",
+   "source": "GIGAZINE",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "Google、テスト環境への不正アクセスにより「Gemini 4 Hydrogen/Carbon」のソースが窃取される",
+   "summary": "Googleは12月29日、Geminiモデルのテスト環境に不正アクセスを受け、同社のAIモデル（基盤モデル）「Gemini 4 Hydrogen」および「Gemini 4 Carbon」のコードのコピーが持ち出されたと発表した。",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2168816.html",
+   "source": "INTERNET Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "AIボイスレコーダーの「PLAUD」に不正アクセス 一部録音データなどに",
+   "summary": "AIボイスレコーダー「PLAUD」を展開するPlaudは31日、一部利用者が持つ録音データ、文字起こしデータなどに不正なアクセスがあったと発表した。",
+   "link": "https://www.watch.impress.co.jp/docs/news/2168852.html",
+   "source": "Impress Watch",
+   "category": "neutral",
+   "count": 1,
+   "others": []
+  },
+  {
+   "title": "「Grok 5」発表　SpaceXやテスラの開発でGPT-6.3 Astra超え",
+   "summary": "SpaceXSIは31日(米国時間)、最新の大規模言語モデルとなる「Grok 5」をベータ版として発表した。SpaceXとTeslaのエンジニアリングベンチマークでは、「GPT-6.3 Astra」などの他社のフロンティアモデルを上回ってお",
+   "link": "https://www.watch.impress.co.jp/docs/news/2168844.html",
+   "source": "Impress Watch",
+   "category": "bright",
+   "count": 1,
+   "others": []
+  }
+ ]
+}
